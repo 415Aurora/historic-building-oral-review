@@ -28,11 +28,30 @@ const $=id=>document.getElementById(id), main=$('main'), dlg=$('dialog'), icon=k
 const nav=[['home','复习首页'],['note','知识梳理'],['page','中英对照'],['quiz','模拟口试'],['word','术语闪卡']];
 const topics=['保护原则与结构鉴定','传统木结构','砌体结构','钢筋混凝土','历史铁与钢结构','历史建筑迁移','建筑饰面与水刷石','易错点核对','看现象，找原因'],english=['Conservation & assessment','Traditional timber structures','Masonry structures','Reinforced concrete','Historic iron and steel','Building relocation','Architectural finishes','Reading the original slides','From symptoms to evidence'],symbols=['Landmark','Trees','BrickWall','Building2','Factory','Truck','Paintbrush','CircleAlert','ScanLine'],groups=[...new Set(Q.map(x=>x.t))],first=[1,6,13,22,27,34,38],short=['保护与鉴定流程','传统木构抗震','砌体两种破坏','灰缝弯拉试验','纵横墙连接','楼板与支承墙','钢筋锈蚀机理','铁与钢的鉴别','整体迁移传力','同济校门看图'];
 const byKey=Object.fromEntries(P.map(x=>[x.key,x])),byQ=Object.fromEntries(Q.map(x=>[x.num,x])),planIds=[[1,14,23,38],[1,8,14,17,18,19,23,27,34,38],[2,8,19,34,3,23,15,33,39,21,26,41]],plans=['四题快速热身','十题覆盖七个专题','三组综合模拟'],descs=['每题先说 45 秒，再用 20 秒回答追问。最后重讲最卡的两题。','优先完成 10 题，重点复述 Q17–19 的连接与试验问题。','先用 15 分钟读笔记，再练课件发问。按传力、证据、方案权衡三组完成 12 题，最后回看原页。'];
-const cards=[vocab[1],vocab[2],vocab[0]],cardnames=['专业术语','缩写与读音','应答句型','口答示范'],keyName='rehab.study.2';
-let st={lang:'both',done:[],saved:[],known:[],plan:0,q:'Q01',page:'01-001',note:0,word:'0-0',mode:'all',limit:45},temp=false;
+const cards=[vocab[1],vocab[2],vocab[0]],cardnames=['专业术语','缩写与读音','应答句型','口答示范'],keyName='rehab.study.2',lastPageKey='rehab.study.last-page';
+let st={lang:'both',done:[],saved:[],known:[],plan:0,q:'Q01',page:null,note:0,word:'0-0',mode:'all',limit:45},temp=false;
 try{const data=localStorage.getItem(keyName);if(data)Object.assign(st,JSON.parse(data));else st.saved=JSON.parse(localStorage.getItem('heritage.oral.v1')||'[]').filter(x=>byQ[x])}catch{temp=true}
 let toastID,clock=null,rest=st.limit,deadline=0,scrolls={},route='',course=0,pageQuery='',wordDir=false;
 function save(){try{localStorage.setItem(keyName,JSON.stringify(st))}catch{temp=true}}
+function lastCoursePage() {
+  try {
+    const key = localStorage.getItem(lastPageKey);
+    if (key && Object.hasOwn(byKey, key)) return byKey[key];
+  } catch {
+    temp = true;
+  }
+  return Object.hasOwn(byKey, st.page) ? byKey[st.page] : null;
+}
+
+function rememberCoursePage(page) {
+  st.page = page.key;
+  try {
+    localStorage.setItem(lastPageKey, page.key);
+  } catch {
+    temp = true;
+  }
+}
+
 function toast(m){clearTimeout(toastID);$('msg').textContent=m;toastID=setTimeout(()=>$('msg').textContent='',2600)}
 function halt(){clearInterval(clock);clock=null;if('speechSynthesis'in window)speechSynthesis.cancel()}
 function speak(s){try{speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(s);u.lang='en-US';let v=speechSynthesis.getVoices().find(v=>v.localService&&v.lang.startsWith('en'));if(v)u.voice=v;u.rate=.91;u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))toast('朗读不可用，请检查浏览器英文语音。')};speechSynthesis.speak(u)}catch{toast('此浏览器不支持朗读。')}}
@@ -50,9 +69,19 @@ const qlink=(x,mode='all',name=x.z)=>tiny('quiz/'+mode+'/'+x.num,x.num,name);
 const refs=ls=>'<div class="links">'+ls.map(k=>link(N[byKey[k].i]+' p.'+byKey[k].j,'','page/'+k,'ref')).join('')+'</div>';
 function goto(t){if(location.hash==='#'+t)render();else location.hash=t}
 function home(){
+const previous = lastCoursePage();
+const readingAction = previous
+  ? link('继续复习', 'BookOpen', 'page/' + previous.key, 'btn primary resume-reading')
+  : link('浏览中英对照', 'BookOpen', 'page');
+const readingPosition = previous
+  ? '<p class="resume-location">上次阅读　' + esc(N[previous.i]) + ' · 第 ' + previous.j + ' 页</p>'
+  : '';
+const quizAction = link(st.done.length ? '继续模拟口试' : '开始模拟口试', 'Mic', 'quiz',
+  previous ? 'btn' : 'btn primary');
+const homeActions = previous ? readingAction + quizAction : quizAction + readingAction;
 let topicList=groups.map((g,i)=>{let set=Q.filter(x=>x.t===g),done=set.filter(x=>st.done.includes(x.num)).length;
 return row('note/'+i,'<div class="ico t'+i+'">'+icon(symbols[i])+'</div>',topics[i],english[i],'<span class="meta">'+(done?done+'/'+set.length+' 已练':set.length+' 道题')+'</span>')}).join('');
-main.innerHTML='<section class="hero">'+$('drawing').innerHTML+'<div class="intro"><div class="eyebrow">英文口试复习　/　ORAL EXAM</div><h1 class="display">历史建筑修复与加固</h1><p class="subtitle">Rehabilitation and Strengthening of Historic Buildings</p><div class="row actions">'+link(st.done.length?'继续模拟口试':'开始模拟口试','Mic','quiz','btn primary')+link('浏览中英对照','BookOpen','page')+'</div></div></section>'+
+main.innerHTML='<section class="hero">'+$('drawing').innerHTML+'<div class="intro"><div class="eyebrow">英文口试复习　/　ORAL EXAM</div><h1 class="display">历史建筑修复与加固</h1><p class="subtitle">Rehabilitation and Strengthening of Historic Buildings</p><div class="row actions">'+homeActions+'</div>'+readingPosition+'</div></section>'+
 '<div class="homegrid"><div>'+titleRow('专题复习','<small>7 个专题　·　42 道口试题</small>')+'<div class="panel">'+topicList+'</div><div class="row space">'+link('看现象，找原因','ScanLine','note/8')+link('核对课件易错点','CircleAlert','note/7')+'</div></div>'+
 '<div>'+titleRow('考前速练','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,42)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+'<div class="links space">'+link('复习术语','Layers','word','lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>10 份课件　/　451 页　/　42 道主问题与追问</span></div>';plan(st.plan)}
 function progress(t,n,total){return '<div class="row"><span class="grow">'+t+'</span><b>'+n+' <small>/ '+total+'</small></b></div><div class="track"><i style="width:'+100*n/total+'%"></i></div>'}
@@ -65,8 +94,6 @@ let next=(i+1)%9;
 main.innerHTML=head('知识梳理','从结构机制、检测证据到修复方案。点页码查看原图。',btn('搜索知识点','Search','findAll(\'note\')'))+'<div class="split">'+menu+'<article class="panel section"><div class="row"><div class="grow"><div class="kicker">'+english[i]+'</div><h2>'+topics[i]+'</h2></div>'+(i<7?link('练习本专题','Mic','quiz/t'+i,'btn primary'):'')+'</div><div class="reading">'+body+'</div>'+(ref.length?'<div class="divider"><h3>课件定位</h3></div>'+refs(ref):'')+(items.length?'<div class="divider"><h3>试着用英文回答</h3></div>'+items.map(x=>qlink(x,'t'+i,x.q)).join(''):'')+'<div class="foot">'+link('回首页','LayoutGrid','home','lite')+link(topics[next]+' →','','note/'+next,'btn')+'</div></article></div>'}
 function reader(key) {
   const page = byKey[key] || P[0];
-  st.page = page.key;
-  save();
   if ((course && course !== page.i) || !matchPage(page, pageQuery)) {
     course = page.i;
     pageQuery = '';
@@ -94,7 +121,7 @@ function reader(key) {
   $('query').onkeydown = event => {
     if (event.key === 'Enter') openChoice();
   };
-  filterPages(false, true);
+  filterPages(false, true, page.key);
 }
 const matchPage=(p,q)=>!q||[p.key,p.title,p.zh,...p.en,p.extra].join(' ').toLowerCase().includes(q.trim().toLowerCase());
 let results=[],pageOrigin='';
@@ -103,9 +130,9 @@ function languages(){return '<div class="seg lang">'+[['both','中英对照'],['
 
 function clearFilter(){course=0;pageQuery='';$('query').value='';$('course').value='0';filterPages(false,true)}
 function openChoice(){if(results.length)goto('page/'+$('choice').value)}
-function filterPages(immediate,keep=false){
+function filterPages(immediate,keep=false,preferredKey=st.page){
 results=P.filter(x=>(!course||x.i===course)&&matchPage(x,pageQuery));
-let idx=keep?results.findIndex(x=>x.key===st.page):0;
+let idx=keep?results.findIndex(x=>x.key===preferredKey):0;
 if(!results.length){document.querySelector('.title .square').hidden=true;$('pagebar').innerHTML='';$('pagebody').innerHTML=empty('没有匹配的课件页。试试更短的关键词。',btn('显示所有页','','clearFilter()'));return}
 idx=Math.max(0,idx);let x=results[idx];if(immediate&&st.page!==x.key){goto('page/'+x.key);return}
 $('pagebar').innerHTML='<div class="row">'+square('ChevronLeft','上一页','stepPage(-1)')+'<select id="choice" aria-label="选择页面" class="grow" onchange="openChoice()">'+results.map(r=>option(r.key,r.key+'　'+r.title,x.key)).join('')+'</select>'+square('ChevronRight','下一页','stepPage(1)')+'<small>'+(idx+1)+' / '+results.length+'</small></div>';
@@ -192,6 +219,7 @@ function zoom(key) {
   dlg.addEventListener('close', () => observer.disconnect(), {once: true});
 }
 function showPage(page) {
+  rememberCoursePage(page);
   const questions = Q.filter(question => question.refs.includes(page.key));
   const topicIndex = [0, 1, 1, 2, 2, 2, 2, 3, 4, 5, 6][page.i];
   const coursePages = P.filter(entry => entry.i === page.i).length;
@@ -278,10 +306,17 @@ $('hits').textContent=arr.length+' 条结果';$('matches').innerHTML=arr.map(([t
 function saved(){let qs=Q.filter(x=>st.saved.includes(x.num));main.innerHTML=head('我的收藏','收藏的课件、问题和闪卡保存在当前浏览器中。',qs.length?link('练习收藏题','Mic','quiz/saved','btn primary'):'')+(st.saved.length?'<div class="panel">'+st.saved.slice().reverse().map(id=>{
 let x=byQ[id],p=byKey[id],card=cards[id[1]]?.[+id.slice(3)];
 return '<div class="item tight">'+bookmark(id)+'<div class="grow">'+(x?qlink(x,'saved',x.q):p?tiny('page/'+id,id,N[p.i]+' · '+p.title):card?tiny('word/'+id.slice(1),'闪卡',card[0]+'　'+card[1]):'')+'</div></div>'}).join('')+'</div>':empty('还没有收藏。使用题目、课件或闪卡右上角的书签，留待考前复习。',link('开始口试练习','Mic','quiz','btn primary')))}
-function render(){halt();if(dlg.open)dlg.close();let [tab,a,b]=location.hash.slice(1).split('/');tab=tab||'home';if(tab==='page'&&route!=='page')pageOrigin=route==='quiz'?'quiz/'+st.mode+'/'+st.q:route==='note'?'note/'+st.note:'';route=tab;
+function render(){halt();if(dlg.open)dlg.close();let [tab,a,b]=location.hash.slice(1).split('/');tab=tab||'home';const previousRoute=route;if(tab==='page'&&previousRoute!=='page')pageOrigin=route==='quiz'?'quiz/'+st.mode+'/'+st.q:route==='note'?'note/'+st.note:'';route=tab;
 $('nav').innerHTML=nav.map(([k,t])=>link(t,'',k,'navlink '+(k===tab?'active':''))).join('');document.querySelector('.tools .square').classList.toggle('active',tab==='saved');
 if(tab==='note')note(topics[a]?+a:st.note);
-else if(tab==='page'){if(!a){course=0;pageQuery=''}reader(a||st.page)}
+else if(tab==='page'){
+  const page = a ? byKey[a] : lastCoursePage();
+  if (!a || previousRoute !== 'page') {
+    course = page?.i || 0;
+    pageQuery = '';
+  }
+  reader(page?.key);
+}
 else if(tab==='quiz')quiz(a||st.mode,a?b:st.q);
 else if(tab==='word')word(a||st.word);
 else if(tab==='saved')saved();

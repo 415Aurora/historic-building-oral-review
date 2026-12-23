@@ -153,3 +153,15 @@ main{padding:30px 0 60px}.hero{background:linear-gradient(105deg,#f4eee2,#f3eddf
     align-self: end;
   }
 }
+
+.resume-location {
+  margin-top: 10px;
+  color: #66584f;
+  font-size: 14px;
+  line-height: 1.45;
+}
+@media (max-width: 740px) {
+  .resume-location {
+    font-size: 13px;
+  }
+}
