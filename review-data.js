@@ -14,7 +14,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "先价值和建造史，再病因、需求、相容性、复检。",
       "a": "I would first establish what is significant and how the building carries loads. Then I would review alterations, map the damage and test the most plausible causes. I would compare options against the required performance and the amount of original material they retain. After a small trial, I would document the work and plan inspections.",
       "u": "What would make you change your proposal?",
-      "v": "Evidence that the damage is still progressing would make me reconsider the cause and the timing of repair."
+      "v": "Evidence that the damage is still progressing would make me reconsider the cause and the timing of repair.",
+      "focus": {
+        "level": "A",
+        "rank": 10,
+        "name": "修缮决策顺序",
+        "zh": "先说明什么值得保留、荷载怎么传，再用证据找病因，比较方案并安排复查。",
+        "en": "I would first identify what matters and how the building carries loads, then test the likely causes of damage."
+      }
     },
     {
       "num": "Q02",
@@ -30,7 +37,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "先说目标，再举同一构件的两个例子。",
       "a": "Repair addresses damage and helps recover lost performance. Strengthening increases capacity or changes the way loads are resisted to meet a defined demand. For a corroded beam, treating the steel and replacing unsound cover are repairs. Adding a properly anchored carbon fibre laminate to increase flexural capacity is strengthening. A project may need both.",
       "u": "Would sealing a crack count as strengthening?",
-      "v": "Only if a structural contribution is demonstrated. Surface sealing alone primarily limits ingress."
+      "v": "Only if a structural contribution is demonstrated. Surface sealing alone primarily limits ingress.",
+      "focus": {
+        "level": "B",
+        "rank": 15,
+        "name": "修复与加固",
+        "zh": "同一根梁，补回剥落的保护层是修复，增贴碳纤维提高抗弯能力是加固。",
+        "en": "Repair restores lost performance. Strengthening increases capacity to meet a specified demand."
+      }
     },
     {
       "num": "Q03",
@@ -46,7 +60,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "基线、固定测点、环境、趋势、行动阈值。",
       "a": "I would map the crack, photograph it with a scale and install a gauge at a fixed location. I would repeat readings under recorded temperature, humidity and loading conditions. A seasonal opening that closes again differs from a progressive increase. I would define what change should trigger a review.",
       "u": "What if several cracks appear near one corner?",
-      "v": "I would add level and tilt measurements to investigate differential settlement."
+      "v": "I would add level and tilt measurements to investigate differential settlement.",
+      "focus": {
+        "level": "B",
+        "rank": 16,
+        "name": "裂缝是否活跃",
+        "zh": "固定测点，记录温湿度和荷载。区分季节性开合与持续变宽。",
+        "en": "I would compare readings under similar conditions to distinguish seasonal movement from progressive widening."
+      }
     },
     {
       "num": "Q04",
@@ -63,7 +84,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "存活证据、目标使用期、时变抗力。",
       "a": "If a member survived a known load, that is evidence about its resistance at that time. We can update the resistance distribution by conditioning it on survival. We still need to examine deterioration and define the future service period. A longer period gives more opportunities for an extreme load to occur.",
       "u": "What does a higher target reliability index mean?",
-      "v": "For the same reference period and model, it corresponds to a lower target probability of failure."
+      "v": "For the same reference period and model, it corresponds to a lower target probability of failure.",
+      "focus": {
+        "level": "C",
+        "rank": 31,
+        "name": "服役史与可靠度",
+        "zh": "曾承受某次荷载只能说明当时的抗力。往后还要考虑劣化和目标使用期。",
+        "en": "Survival tells us about past resistance. Future reliability also depends on deterioration and the time at risk."
+      }
     },
     {
       "num": "Q05",
@@ -80,7 +108,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "分层、成对比较、检验、归一、按等级加权。",
       "a": "I would group members by floor, then compare their importance in pairs. After checking the consistency of the judgments, I would combine local weights with floor weights. Summing the weights of members in each safety grade gives a basis for the system rating. The location of a damaged member matters.",
       "u": "Why can a simple count be misleading?",
-      "v": "One critical column and one secondary component may have very different consequences of failure."
+      "v": "One critical column and one secondary component may have very different consequences of failure.",
+      "focus": {
+        "level": "C",
+        "rank": 32,
+        "name": "层次分析法 AHP",
+        "zh": "构件两两比较后检验一致性，把局部权重乘以楼层权重，再按安全等级汇总。",
+        "en": "I would check the consistency of pairwise comparisons before combining member and floor weights."
+      }
     },
     {
       "num": "Q06",
@@ -97,7 +132,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "柱径、柱距、水平构件、用途。",
       "a": "Tai-liang frames use substantial columns at wider intervals, with beams supporting the roof structure above. They suit large open spaces such as palace halls. Chuan-dou frames use more closely spaced slender columns connected by horizontal ties. They are common in houses. I would look at the framing arrangement before naming the system.",
       "u": "Could masonry appear in a timber frame?",
-      "v": "Yes. A timber frame may include masonry or timber panel infill."
+      "v": "Yes. A timber frame may include masonry or timber panel infill.",
+      "focus": {
+        "level": "B",
+        "rank": 17,
+        "name": "抬梁与穿斗",
+        "zh": "看柱距和连接。抬梁式柱粗、间距大，穿斗式柱细密，穿枋串联。",
+        "en": "Tai-liang frames have wider bays, while Chuan-dou frames have closely spaced columns connected by horizontal ties."
+      }
     },
     {
       "num": "Q07",
@@ -113,7 +155,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "正交各向异性，横纹受压、劈裂。",
       "a": "Timber behaves differently along and across the grain. In the lecture example, tensile strength along the grain was much higher than across it. At a joint, local bearing may crush the wood across the grain, while transverse tension may initiate splitting. I would check the force direction and the remaining section around the mortise.",
       "u": "What would you look for in a straight tenon test?",
-      "v": "Tenon fracture, splitting and bending failure of the wooden peg."
+      "v": "Tenon fracture, splitting and bending failure of the wooden peg.",
+      "focus": {
+        "level": "C",
+        "rank": 33,
+        "name": "木材纹理与破坏",
+        "zh": "先标出力与木纹的方向。横纹受压可能压溃，横纹受拉容易劈裂。",
+        "en": "Across the grain, compression can crush timber and tension can split it."
+      }
     },
     {
       "num": "Q08",
@@ -131,7 +180,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "斗拱、浮柱脚、填墙各讲一种机制和局限。",
       "a": "Several mechanisms can work together. Sliding at bracket contacts can dissipate energy through friction. A column resting on a stone base may rock or slide. Infill walls can add lateral and torsional resistance. Their contribution depends on contact, restraint and condition. I would check for excessive movement and local crushing before judging the response.",
       "u": "What is the role of the ang in a bracket set?",
-      "v": "It acts as a lever supporting the projecting eave purlin."
+      "v": "It acts as a lever supporting the projecting eave purlin.",
+      "focus": {
+        "level": "A",
+        "rank": 7,
+        "name": "传统木构抗震",
+        "zh": "斗拱滑移摩擦耗能，浮放柱脚可摇摆，填充墙提供侧向约束。效果取决于接触和损伤。",
+        "en": "Friction in bracket sets can dissipate energy, column bases may rock, and infill walls can resist lateral loads."
+      }
     },
     {
       "num": "Q09",
@@ -148,7 +204,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "坐标、斜率、峰值、环面积、滑移。",
       "a": "First I check the axes, units and displacement amplitude. The slope gives a measure of stiffness, and the peak force indicates resistance. The area enclosed by a complete cycle represents energy dissipated in that cycle. A narrow waist can suggest slip or opening and closing of joints. I would compare cycles at the same amplitude.",
       "u": "What observation might support a slip interpretation?",
-      "v": "Relative movement between beam layers would support it."
+      "v": "Relative movement between beam layers would support it.",
+      "focus": {
+        "level": "B",
+        "rank": 18,
+        "name": "读滞回曲线",
+        "zh": "同一振幅下，斜率看刚度，峰值看承载力，闭合环面积看每圈耗能。",
+        "en": "The slope indicates stiffness, the peak shows resistance, and the loop area measures energy dissipated per cycle."
+      }
     },
     {
       "num": "Q10",
@@ -165,7 +228,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "环境激励、优缺点、实测范围、排除混杂。",
       "a": "I would use it to establish a baseline with minimal disturbance. Wind and traffic provide the excitation. It is quick and economical, although the signal can be weak. The first frequencies reported for the Yingxian Pagoda were around zero point six to zero point six four hertz. Forced vibration can help identify higher modes.",
       "u": "Does a lower frequency prove damage?",
-      "v": "No. A change in mass, restraint or environmental conditions can also shift the frequency."
+      "v": "No. A change in mass, restraint or environmental conditions can also shift the frequency.",
+      "focus": {
+        "level": "C",
+        "rank": 34,
+        "name": "木塔环境振动",
+        "zh": "风和交通提供激励，适合低干扰地建立基线。频率变化也可能源于质量变化。",
+        "en": "Ambient vibration gives a baseline, but a frequency change can reflect a change in mass or stiffness."
+      }
     },
     {
       "num": "Q11",
@@ -183,7 +253,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "湿源、声波筛查、微钻验证、保留健康木材。",
       "a": "I would look for persistent moisture and map visible decay. Sonic tomography can screen the section for unusual wave paths. A limited resistance-drilling profile could then check a suspected void. I would assess the remaining sound wood and the bearing area before choosing local replacement or another repair. The moisture source also needs attention.",
       "u": "Why is resistivity alone inconclusive?",
-      "v": "Moisture and ion content can both change the reading."
+      "v": "Moisture and ion content can both change the reading.",
+      "focus": {
+        "level": "B",
+        "rank": 19,
+        "name": "木柱脚腐朽",
+        "zh": "先找湿源，用声波筛查，再用局部阻力微钻验证，评估剩余健康截面。",
+        "en": "I would trace the moisture source, screen the section with sound waves and check suspect areas by resistance drilling."
+      }
     },
     {
       "num": "Q12",
@@ -200,7 +277,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "填缝目的、跨缝传力、试验边界。",
       "a": "I would first ask whether the split interrupts force transfer. The filling treatment shown in the lecture was given no mechanical benefit. Long self-tapping screws can bridge a split, restrain its growth and share load. Their effectiveness depends on the failure mode and layout. Results from an isolated column do not automatically apply to a whole frame.",
       "u": "How did the three frames perform?",
-      "v": "The reported recovery was 50, 86 and 125 percent for the bare, windowed and fully infilled frames respectively."
+      "v": "The reported recovery was 50, 86 and 125 percent for the bare, windowed and fully infilled frames respectively.",
+      "focus": {
+        "level": "C",
+        "rank": 35,
+        "name": "填缝与自攻螺钉",
+        "zh": "先问裂缝是否阻断传力。课件填缝例未计强度提升，跨缝螺钉可约束开裂并分担荷载。",
+        "en": "In this example, filling only closes the gap. Screws can bridge the split and transfer load."
+      }
     },
     {
       "num": "Q13",
@@ -216,7 +300,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "水溶盐随水迁移，蒸发结晶，先控湿。",
       "a": "Water can dissolve salts and carry them towards the surface. As the water evaporates, the salts crystallise and leave a white deposit called efflorescence. I would investigate rainwater disposal and other moisture sources. After dealing with the source, I would test a gentle cleaning method and consider a poultice to reduce soluble salts.",
       "u": "How would you check the result?",
-      "v": "I would compare mapped areas over time and look for renewed deposits or surface loss."
+      "v": "I would compare mapped areas over time and look for renewed deposits or surface loss.",
+      "focus": {
+        "level": "B",
+        "rank": 20,
+        "name": "清水砖墙泛盐",
+        "zh": "水带盐迁移，蒸发后留下盐晶。先控湿，再试清洗或敷贴脱盐。",
+        "en": "Water carries dissolved salts to the surface, where evaporation leaves crystals called efflorescence."
+      }
     },
     {
       "num": "Q14",
@@ -232,7 +323,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "平行墙面剪切，垂直墙面弯曲，楼墙界面。",
       "a": "For shaking parallel to a wall, the wall can resist load in its plane and develop diagonal or stepped shear cracks. A perpendicular wall bends out of its plane and may overturn if restraint is poor. The same earthquake can produce both mechanisms in different walls. I would check corners and floor supports first.",
       "u": "Why does the top restraint matter?",
-      "v": "It changes the effective span and the way lateral inertia forces reach the floor system."
+      "v": "It changes the effective span and the way lateral inertia forces reach the floor system.",
+      "focus": {
+        "level": "A",
+        "rank": 2,
+        "name": "砌体面内与面外破坏",
+        "zh": "沿墙面推，关注剪切和斜裂缝。垂直墙面推，关注弯曲、倒出和顶部拉结。",
+        "en": "In-plane shaking can cause shear cracks. Out-of-plane shaking bends the wall and may overturn it if restraint is weak."
+      }
     },
     {
       "num": "Q15",
@@ -247,7 +345,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "间接量、校准、砖与砌体不可混淆。",
       "a": "A rebound reading is an indirect indicator. In the lecture case, grey bricks gave about 8.35 megapascals by rebound and 6.1 in laboratory compression. The rebound estimate was roughly 37 percent higher. I would calibrate it using representative samples and investigate the mortar and bond separately before assessing the wall.",
       "u": "What was the corresponding red brick comparison?",
-      "v": "About 12.72 megapascals by rebound versus 9.1 in the laboratory."
+      "v": "About 12.72 megapascals by rebound versus 9.1 in the laboratory.",
+      "focus": {
+        "level": "B",
+        "rank": 21,
+        "name": "砖回弹与校准",
+        "zh": "回弹间接反映表面硬度，需要取样校准。评估整墙还要看砂浆与黏结。",
+        "en": "Rebound readings need calibration against representative samples. Wall strength also depends on mortar and bond."
+      }
     },
     {
       "num": "Q16",
@@ -264,7 +369,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "墙、砖、砂浆分开，试验局部性。",
       "a": "I would start with the property I need. A flat-jack arrangement can investigate compressive behaviour. A bed-joint shear test targets sliding resistance, while a penetration test gives an indirect indication of mortar strength. For a diagonal compression test I would record the crack path and use a conversion appropriate to the setup.",
       "u": "What affects a penetration result?",
-      "v": "Joint width, moisture and the choice of testing position can affect it."
+      "v": "Joint width, moisture and the choice of testing position can affect it.",
+      "focus": {
+        "level": "C",
+        "rank": 36,
+        "name": "砌体原位试验选型",
+        "zh": "扁顶看受压，灰缝剪切试验看滑移，贯入法间接估计砂浆强度。",
+        "en": "I would choose a flat jack for compression, a bed-joint shear test for sliding and penetration for mortar strength."
+      }
     },
     {
       "num": "Q17",
@@ -279,7 +391,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "明确界面，扳手法或自平衡侧向加载，破坏弯矩，适用性。",
       "a": "I would first identify the interface and the direction of tension. For a suitable accessible joint, a bond wrench can apply a measured bending moment. I would record the failure load, lever arm, effective section and failure plane. If the floor restraint prevents that setup, I would investigate a self-balancing lateral loading arrangement that represents the actual boundary conditions.",
       "u": "What if the brick breaks first?",
-      "v": "The result reflects failure of the unit. It cannot be reported as a direct measurement of joint bond strength."
+      "v": "The result reflects failure of the unit. It cannot be reported as a direct measurement of joint bond strength.",
+      "focus": {
+        "level": "A",
+        "rank": 4,
+        "name": "灰缝弯拉试验",
+        "zh": "先说拉应力垂直于水平灰缝。记录破坏荷载与力臂，求破坏弯矩，再结合有效截面判断强度。",
+        "en": "A bond wrench applies a bending moment. I would use the failure moment and effective section to estimate flexural tensile strength."
+      }
     },
     {
       "num": "Q18",
@@ -296,7 +415,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "查咬槎与裂缝、角部拉结、圈梁和构造柱、锚入可靠处。",
       "a": "I would check whether the walls are bonded at the corner and whether the joint has opened. Depending on the substrate, ties across the junction or a continuous ring beam connected to tie columns could help the walls work together. The corner detail at Southwest Dormitory No. 1 is a useful example. I would verify anchorage in sound masonry.",
       "u": "Could local strengthening introduce a new problem?",
-      "v": "Yes. A very stiff local detail may concentrate stress in adjacent weak masonry."
+      "v": "Yes. A very stiff local detail may concentrate stress in adjacent weak masonry.",
+      "focus": {
+        "level": "A",
+        "rank": 6,
+        "name": "纵横墙连接",
+        "zh": "查转角咬槎和开裂。拉结件或圈梁把相交墙体连起来，锚固要落在可靠砌体中。",
+        "en": "I would inspect the corner bond and anchor ties into sound masonry so the two walls can act together."
+      }
     },
     {
       "num": "Q19",
@@ -314,7 +440,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "支承长度、滑移、锚固、楼盖传力、增加自重。",
       "a": "I would inspect bearing length, existing anchors and signs of sliding. The floor needs a continuous path for horizontal forces as well as vertical support. Ties or an anchored ring beam may provide restraint. For a timber floor I would also check diaphragm action. Replacing it with a concrete slab changes the mass and stiffness, so I would reassess the walls.",
       "u": "Would strengthening the floor alone solve the problem?",
-      "v": "The interface still has to transfer the force. A strong floor can separate from a poorly anchored wall."
+      "v": "The interface still has to transfer the force. A strong floor can separate from a poorly anchored wall.",
+      "focus": {
+        "level": "A",
+        "rank": 3,
+        "name": "楼板与支承墙连接",
+        "zh": "竖向看支承长度，水平看楼盖传力和锚固。约束不足时墙可能向外倒塌。",
+        "en": "The floor must transfer horizontal forces and restrain the wall against out-of-plane movement. I would check bearing and anchorage."
+      }
     },
     {
       "num": "Q20",
@@ -330,7 +463,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "洞边、独立墙、整片墙分别说。",
       "a": "Around a new opening, steel angles can help redirect forces around the missing masonry. Around the freestanding wall, the angles provide restraint against collapse. A reinforced mortar overlay works over a larger wall area and can improve shear resistance if it is properly connected. I would distinguish these three purposes when describing the photographs.",
       "u": "What would you check behind the overlay?",
-      "v": "The condition of the original brickwork, surface preparation and the connections between layers."
+      "v": "The condition of the original brickwork, surface preparation and the connections between layers.",
+      "focus": {
+        "level": "B",
+        "rank": 22,
+        "name": "西南一楼加固识图",
+        "zh": "洞边角钢绕洞传力，独立墙角钢提供侧向约束，网筋砂浆面层改善整墙抗剪。",
+        "en": "Angles redirect forces around openings or restrain a free wall. A bonded reinforced overlay improves wall shear resistance."
+      }
     },
     {
       "num": "Q21",
@@ -345,7 +485,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "高宽比和洞高分开说，剪切转弯曲。",
       "a": "As the height-to-width ratio increased, the tested walls carried less load but reached larger ultimate displacements. Failure shifted from shear towards bending. Taller openings also reduced shear capacity and energy dissipation, and bending of the side piers became more important. These observations help explain why the strengthening layout should follow the failure mode.",
       "u": "What did the X-shaped strips achieve?",
-      "v": "In the reported tests they improved seismic performance. The effect of vertical strips still required investigation."
+      "v": "In the reported tests they improved seismic performance. The effect of vertical strips still required investigation.",
+      "focus": {
+        "level": "C",
+        "rank": 37,
+        "name": "空斗墙几何与破坏",
+        "zh": "试验中高宽比增大，承载力降低，破坏从剪切转向弯曲。洞口越高，墙肢弯曲越重要。",
+        "en": "The taller, narrower test walls carried less load and tended to fail in bending."
+      }
     },
     {
       "num": "Q22",
@@ -361,7 +508,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "体系、光圆钢筋、锚固、冲切。",
       "a": "An early floor may have plain bars, unfamiliar anchorage or a proprietary arrangement. I would compare historical drawings with a reinforcement survey and selective opening-up. In a beam-supported floor I would trace the load through the beams. In a flat slab I would examine the slab–column region for punching shear.",
       "u": "Why are mushroom heads relevant?",
-      "v": "They enlarge the support region and affect the way shear is transferred to the column."
+      "v": "They enlarge the support region and affect the way shear is transferred to the column.",
+      "focus": {
+        "level": "B",
+        "rank": 23,
+        "name": "历史楼盖与冲切",
+        "zh": "先辨认梁板或无梁楼盖，再查配筋与锚固。无梁楼盖重点检查板柱区冲切。",
+        "en": "In a flat slab, loads pass directly to the columns, so I would check punching shear around each column."
+      }
     },
     {
       "num": "Q23",
@@ -377,7 +531,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "高碱钝化、两条失钝路径、水氧、锈胀。",
       "a": "The alkaline pore solution normally keeps steel passive. Carbonation lowers the pH. Chlorides can break down the passive film locally even when the concrete is still alkaline. With sufficient moisture and oxygen, corrosion can continue. Expanding corrosion products can crack the cover and cause spalling. I would compare the depth of carbonation and chloride profiles with the actual cover.",
       "u": "What does phenolphthalein tell you?",
-      "v": "It indicates a pH transition. It does not directly measure the corrosion rate or chloride content."
+      "v": "It indicates a pH transition. It does not directly measure the corrosion rate or chloride content.",
+      "focus": {
+        "level": "A",
+        "rank": 8,
+        "name": "碳化、氯盐与钢筋锈蚀",
+        "zh": "碳化降低碱度，氯盐可局部破坏钝化膜。水氧充足时锈蚀发展，锈胀使保护层开裂剥落。",
+        "en": "Carbonation lowers the pH, while chlorides can break down the passive film locally. Expanding rust can split the cover."
+      }
     },
     {
       "num": "Q24",
@@ -395,7 +556,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "表面、内部、直接样本验证。",
       "a": "I would first map visible defects. Rebound readings help compare surface hardness, and ultrasonic pulse velocity can reveal differences in uniformity or possible discontinuities. I would then select representative cores from typical and suspect areas to check the interpretation. Sampling locations should avoid damaging important reinforcement or heritage features.",
       "u": "When could a load test help?",
-      "v": "When a specific behaviour remains uncertain and a specialist can define loading stages, measurements and stop criteria."
+      "v": "When a specific behaviour remains uncertain and a specialist can define loading stages, measurements and stop criteria.",
+      "focus": {
+        "level": "B",
+        "rank": 24,
+        "name": "无损检测与钻芯",
+        "zh": "回弹比较表面，超声筛查内部差异。正常区和异常区都要有代表性芯样来验证。",
+        "en": "I would map variations with rebound and ultrasonic tests, then check my interpretation with representative cores."
+      }
     },
     {
       "num": "Q25",
@@ -412,7 +580,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "贴面或开槽，基材、净保护层、端部，防火。",
       "a": "Externally bonded sheets or plates are attached to the prepared surface. Near-surface mounted strips sit in grooves within the concrete cover. Grooves can give some physical protection, but I would first locate the reinforcement and check the available cover. Both systems depend on a sound substrate, force development and anchorage. Fire and temperature exposure also matter.",
       "u": "What is a reason to reject grooves?",
-      "v": "They might cut existing bars or remove a significant historic surface."
+      "v": "They might cut existing bars or remove a significant historic surface.",
+      "focus": {
+        "level": "B",
+        "rank": 25,
+        "name": "FRP 外贴与嵌贴",
+        "zh": "外贴靠表面黏结，嵌贴要在保护层开槽。两者都要验证基底、传力和锚固。",
+        "en": "Externally bonded FRP sits on the surface. Near-surface mounted strips need enough cover for grooves."
+      }
     },
     {
       "num": "Q26",
@@ -428,7 +603,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "低强基底、破坏顺序、长期效应。",
       "a": "The beam series used concrete with a reported strength of 10.1 megapascals. The figures show concrete peeling, partial fibre rupture, cover separation and concrete crushing. The peak force alone would hide these differences. I would check how the laminate is anchored and whether the substrate can develop the force. Under sustained load, deflection and steel stress may govern.",
       "u": "Why add a U-shaped strip?",
-      "v": "It can help transfer force near the laminate end and restrain separation. Its effectiveness still requires verification."
+      "v": "It can help transfer force near the laminate end and restrain separation. Its effectiveness still requires verification.",
+      "focus": {
+        "level": "C",
+        "rank": 38,
+        "name": "低强梁加固破坏",
+        "zh": "区分混凝土剥落、保护层分离、纤维断裂和混凝土压碎。只看峰值会漏掉破坏位置。",
+        "en": "I would identify what failed first, because a weak substrate may separate before the fibres reach their capacity."
+      }
     },
     {
       "num": "Q27",
@@ -445,7 +627,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "年代、形态、连接都只是线索，成分金相验证。",
       "a": "I would combine the date, section shape, surface and connection details. Mould lines and integral ends suggest casting. Hammer marks or forge welds may indicate wrought iron. Rivets occur in both wrought iron and steel. I would confirm a critical identification with representative chemical and metallographic tests, and test mechanical properties where necessary.",
       "u": "Can the material change within one frame?",
-      "v": "Yes. A cast iron column can support a wrought iron beam, and a later repair may introduce steel."
+      "v": "Yes. A cast iron column can support a wrought iron beam, and a later repair may introduce steel.",
+      "focus": {
+        "level": "A",
+        "rank": 5,
+        "name": "铸铁、熟铁与钢鉴别",
+        "zh": "合模线提示铸造，锤痕提示锻造。熟铁和钢都能铆接，关键判断需成分和金相验证。",
+        "en": "Rivets alone cannot distinguish wrought iron from steel. I would check the manufacturing marks and confirm with material tests."
+      }
     },
     {
       "num": "Q28",
@@ -462,7 +651,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "搭接缝、包埋端、锈胀、排水与剩余厚度。",
       "a": "I would inspect crevices between built-up plates, sheltered ledges and metal ends embedded in masonry. Trapped moisture promotes corrosion. Expanding rust can separate plates or crack the surrounding masonry. I would trace the entry route, restore drainage and measure the remaining sound section before specifying a coating.",
       "u": "Can you rely on the external profile of cast iron?",
-      "v": "No. Graphitic residues can preserve the outline even after metal has been lost."
+      "v": "No. Graphitic residues can preserve the outline even after metal has been lost.",
+      "focus": {
+        "level": "A",
+        "rank": 11,
+        "name": "铁件积水与锈胀",
+        "zh": "看叠板缝、遮蔽处和埋入砌体的端部。找进水路径，恢复排水，再测剩余有效截面。",
+        "en": "Water trapped between plates promotes corrosion. I would restore drainage and measure the remaining sound section."
+      }
     },
     {
       "num": "Q29",
@@ -478,7 +674,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "开口、铁磁、内部反射和校准。",
       "a": "For a surface-breaking crack I could use dye penetrant testing on a clean, compatible surface. For ferromagnetic material, magnetic particles can reveal leakage fields around surface or near-surface flaws. For internal interfaces or remaining thickness I would consider calibrated ultrasound. Geometry and material structure affect the interpretation.",
       "u": "Why investigate the paint first?",
-      "v": "It may conceal defects, preserve significant evidence or contain hazardous pigments."
+      "v": "It may conceal defects, preserve significant evidence or contain hazardous pigments.",
+      "focus": {
+        "level": "B",
+        "rank": 26,
+        "name": "金属缺陷检测",
+        "zh": "渗透查表面开口，磁粉查铁磁材料近表面缺陷，校准超声查内部或测厚。",
+        "en": "Penetrant reveals surface-breaking cracks. Magnetic particles require ferromagnetic material, and ultrasound can measure thickness."
+      }
     },
     {
       "num": "Q30",
@@ -494,7 +697,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "跨过缺陷，传入健全部位，局部应力与余厚。",
       "a": "A bridging plate takes force through fasteners on one side of the defect, carries it across the break and transfers it back on the other side. Metal stitching uses locks or pins that engage the casting mechanically. Both require enough sound material around the holes. I would also check local tension because cast iron has limited tensile ductility.",
       "u": "Why might you avoid welding?",
-      "v": "Thermal gradients and restraint can produce cracking, especially when the material and weldability are uncertain."
+      "v": "Thermal gradients and restraint can produce cracking, especially when the material and weldability are uncertain.",
+      "focus": {
+        "level": "A",
+        "rank": 12,
+        "name": "铸铁冷修传力",
+        "zh": "盖板通过紧固件在健全部位接力，跨过裂口后把力传回。要查孔边余厚与局部拉应力。",
+        "en": "A bridging plate takes force from sound metal on one side, carries it across the crack and transfers it back on the other side."
+      }
     },
     {
       "num": "Q31",
@@ -510,7 +720,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "现有传力、临时支承、分步参与、检查。",
       "a": "I would trace the forces through the existing joint and identify what restraint would be lost. Temporary supports or bracing may be needed before releasing a connection. I would plan a staged sequence, verify that each replacement can engage, and monitor movement before proceeding. The condition of the holes and plates also needs recording.",
       "u": "Will a new member automatically take the existing dead load?",
-      "v": "Its share depends on stiffness and on the load present when it is engaged."
+      "v": "Its share depends on stiffness and on the load present when it is engaged.",
+      "focus": {
+        "level": "A",
+        "rank": 13,
+        "name": "换铆钉时的施工稳定",
+        "zh": "先找松开节点会失去的约束，再说明临时支撑、分步替换及每步复查。",
+        "en": "I would identify the restraint lost during removal, provide temporary support and verify each stage before proceeding."
+      }
     },
     {
       "num": "Q32",
@@ -527,7 +744,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "保护旧层证据、基面、三层各司其职、验膜厚。",
       "a": "I would investigate the old paint, exposure and moisture source. After a cleaning trial I would check cleanliness and surface profile. The primer contacts the metal, intermediate coats build protection, and the finish resists exposure and provides colour. I would check compatibility, stripe-coat difficult edges and record wet and dry film thickness.",
       "u": "Can a rust converter recover lost capacity?",
-      "v": "It can treat some remaining corrosion products. It cannot replace missing metal."
+      "v": "It can treat some remaining corrosion products. It cannot replace missing metal.",
+      "focus": {
+        "level": "C",
+        "rank": 39,
+        "name": "钢构涂层验收",
+        "zh": "底漆接触金属，中间层提供屏障，面漆耐候。查基面、边角和干湿膜厚。",
+        "en": "The primer bonds to the metal, intermediate coats build protection, and the finish resists exposure."
+      }
     },
     {
       "num": "Q33",
@@ -544,7 +768,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "四点弯曲、夏比吸能、数值假设、现场复检。",
       "a": "Four-point bending compares the flexural response of notched cast iron specimens. Charpy tests compare absorbed impact energy. Those results help evaluate aramid fibre reinforcement under test conditions. At bridge scale, impact mass, velocity, contact, supports and bond behaviour enter the model. I would check field preparation and curing, then monitor the interface against a baseline.",
       "u": "Would you claim the bridge is impact-proof?",
-      "v": "No. The tests address specific scenarios and leave uncertainty about other impacts and long-term bond quality."
+      "v": "No. The tests address specific scenarios and leave uncertainty about other impacts and long-term bond quality.",
+      "focus": {
+        "level": "A",
+        "rank": 14,
+        "name": "Corona 桥的证据边界",
+        "zh": "四点弯曲比较抗弯，夏比试验比较冲击吸能。推到整桥还要核实支承、撞击条件和黏结。",
+        "en": "Specimen tests compare bending and impact response. Bridge performance also depends on supports, impact conditions and bond quality."
+      }
     },
     {
       "num": "Q34",
@@ -561,7 +792,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "原承重件→平台→滚轴→轨道→托梁与地基。",
       "a": "Before the move I would check the structure, the soil along the route and the receiving foundation. During a roller move, the platform picks up loads from the original walls or columns. The loads pass through rollers to tracks, supporting beams and the ground. The platform also distributes horizontal forces. I would monitor differential movement throughout the transfer.",
       "u": "Why must the platform be stiff?",
-      "v": "Unequal support movement can distort the superstructure and crack brittle finishes."
+      "v": "Unequal support movement can distort the superstructure and crack brittle finishes.",
+      "focus": {
+        "level": "A",
+        "rank": 9,
+        "name": "整体迁移的传力路径",
+        "zh": "沿墙柱、托换平台、滚轴、轨道、托梁一路指到地基。移动时监测差异位移。",
+        "en": "The platform picks up the wall loads and transfers them through rollers, tracks and support beams to the ground."
+      }
     },
     {
       "num": "Q35",
@@ -578,7 +816,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "支承方式与驱动力分两组。",
       "a": "Rollers give low resistance but may deform under high bearing loads. Sliding can be steady and smooth, although friction is higher. Wheeled transport is useful over longer routes, with specialised modular transporters for very heavy loads. I would choose the support system separately from the driving method, which can involve pushing or pulling.",
       "u": "Why is pushing difficult over a long distance?",
-      "v": "The reaction arrangement behind the jack has to be renewed as the building advances."
+      "v": "The reaction arrangement behind the jack has to be renewed as the building advances.",
+      "focus": {
+        "level": "B",
+        "rank": 27,
+        "name": "滚动、滑动与轮式",
+        "zh": "滚轴阻力小，滑动较平稳，轮式便于长距离运输。支承方式和推拉方式要分开讲。",
+        "en": "Rollers reduce resistance, sliding gives steady motion, and wheeled transport suits longer routes."
+      }
     },
     {
       "num": "Q36",
@@ -595,7 +840,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "F=kfG，乘出600 kN。先分清启动和运行。",
       "a": "Using the lecture model, I multiply the correction factor by the friction coefficient and the building weight. One point five times zero point zero four times ten thousand gives six hundred kilonewtons. This is an estimate. I would check whether the selected coefficient represents starting or running conditions before adding any allowance.",
       "u": "Why might a laboratory coefficient be too low?",
-      "v": "Field tracks and rollers differ in flatness, diameter, contact pressure and friction conditions."
+      "v": "Field tracks and rollers differ in flatness, diameter, contact pressure and friction conditions.",
+      "focus": {
+        "level": "C",
+        "rank": 40,
+        "name": "启动牵引力估算",
+        "zh": "按课件算例，F = kfG = 1.5 × 0.04 × 10,000 = 600 kN。先辨明启动还是运行。",
+        "en": "The estimated force is six hundred kilonewtons. I would check whether the coefficient applies to starting or running."
+      }
     },
     {
       "num": "Q37",
@@ -612,7 +864,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "直移与转向，不同半径不同路程。",
       "a": "The main hall of the Jade Buddha Temple moved 30.66 metres north and was raised by 1.05 metres. The Xiamen terminal had to turn through ninety degrees. A point farther from the centre of rotation travels a longer arc. The challenge is to coordinate all supports so the building follows the intended geometry without distortion.",
       "u": "Does synchronisation mean equal travel at all points?",
-      "v": "For rotation, the points follow the same angular movement but their linear travel depends on radius."
+      "v": "For rotation, the points follow the same angular movement but their linear travel depends on radius.",
+      "focus": {
+        "level": "C",
+        "rank": 41,
+        "name": "玉佛寺与厦门车站迁移",
+        "zh": "玉佛寺大殿直移并抬高，厦门车站转向 90°。转向时各点半径不同，行程也不同。",
+        "en": "During rotation, the outer supports travel farther than the inner ones, so their movements must be coordinated."
+      }
     },
     {
       "num": "Q38",
@@ -627,7 +886,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "身份、材质、现象、方法说明、许可。",
       "a": "I would check the heritage register and records before claiming a protected status. The photograph suggests a grey finish, but I would inspect the layers and aggregate before naming it. I would map staining, cracks and possible detachment, then investigate moisture. My method statement would describe trials, compatible repairs and acceptance checks. I would confirm the permissions required before physical work.",
       "u": "Can the photograph prove that this is Shanghai plaster?",
-      "v": "No. I would look for exposed aggregate, binder and layer evidence, and check the repair history."
+      "v": "No. I would look for exposed aggregate, binder and layer evidence, and check the repair history.",
+      "focus": {
+        "level": "A",
+        "rank": 1,
+        "name": "同济校门看图五问",
+        "zh": "先核实保护身份，再说材料、病害、修复方案和许可。照片难以证实的部分，说明如何验证。",
+        "en": "I would check the heritage status, identify the finish, map defects, prepare a repair method statement and confirm the required permissions."
+      }
     },
     {
       "num": "Q39",
@@ -643,7 +909,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "历史事件、工艺、分层、局部试验。",
       "a": "Yes. A later layer may record an important event, a change of use or a traditional repair technique. I would investigate the sequence of layers and compare it with documentary evidence. Before exposing an earlier finish, I would weigh the information gained against the evidence lost and consider a small investigation area.",
       "u": "Give an example of preventive conservation.",
-      "v": "Keeping gutters and downpipes clear can reduce repeated wetting of a historic façade."
+      "v": "Keeping gutters and downpipes clear can reduce repeated wetting of a historic façade.",
+      "focus": {
+        "level": "B",
+        "rank": 28,
+        "name": "后加抹灰的价值",
+        "zh": "后加层也能记录事件与工艺。先辨分层并核对档案，权衡揭露旧层会损失什么。",
+        "en": "A later finish may preserve evidence of use or repair. I would investigate the layers before removing any of them."
+      }
     },
     {
       "num": "Q40",
@@ -660,7 +933,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "胶凝料、骨料、初凝前洗浆、三层与例外。",
       "a": "Shanghai plaster is an exposed-aggregate finish. A mineral binder holds stone or glass particles. Before the initial set, the surface paste is washed away to reveal the aggregate. A typical system has a base coat, a bonding layer and a top coat over the substrate. Local examples can have fewer layers, which may help us understand their history.",
       "u": "How does it differ from terrazzo?",
-      "v": "Washing exposes the aggregate in Shanghai plaster. Grinding and polishing expose it in terrazzo."
+      "v": "Washing exposes the aggregate in Shanghai plaster. Grinding and polishing expose it in terrazzo.",
+      "focus": {
+        "level": "B",
+        "rank": 29,
+        "name": "水刷石的成形",
+        "zh": "无机胶凝料包裹石粒或玻璃，初凝前洗去表层浆体，露出骨料。",
+        "en": "Shanghai plaster is an exposed-aggregate finish. The surface paste is washed away before the binder sets."
+      }
     },
     {
       "num": "Q41",
@@ -677,7 +957,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "先判风险与原因，稳定、注浆、局补、验证相容。",
       "a": "I would map the hollow area, check its stability and trace water entry or corrosion. If the original layer can be retained, the case proposal considers local restraint and compatible injection. Detached pieces may be reinstated. For a missing patch I would match the aggregate, binder and texture on a trial panel and verify compatibility with the base coat.",
       "u": "Why might a stronger patch be undesirable?",
-      "v": "A stiff patch can concentrate stress in the adjacent weaker historic material."
+      "v": "A stiff patch can concentrate stress in the adjacent weaker historic material.",
+      "focus": {
+        "level": "B",
+        "rank": 30,
+        "name": "水刷石空鼓处理",
+        "zh": "测绘空鼓范围，查稳定性、进水与锈蚀。能保留的原层优先局部约束和相容注浆。",
+        "en": "I would map the detachment, investigate moisture and consider compatible grout to retain the original finish."
+      }
     },
     {
       "num": "Q42",
@@ -693,7 +980,14 @@ const { Q, P, N, notes, vocab, more } = {
       "h": "通用方法和特定基材分开，古锈、清洁试验、盐。",
       "a": "A general list of cleaning methods is only a starting point. On weathered exposed aggregate, a strong jet may remove weakened binder or alter the historic surface. The consulate proposal favoured steam and a modified poultice to reduce dirt and soluble salts while retaining the patina. I would judge a trial by material loss as well as cleanliness.",
       "u": "What should be addressed before cleaning?",
-      "v": "Water entry, blocked gutters, vegetation and the causes of biological growth."
+      "v": "Water entry, blocked gutters, vegetation and the causes of biological growth.",
+      "focus": {
+        "level": "C",
+        "rank": 42,
+        "name": "压力水洗的适用性",
+        "zh": "强水流可能冲掉风化胶凝料。小样同时比较清洁效果、材料损失和历史表面保留。",
+        "en": "A strong jet may remove weakened binder. I would judge a cleaning trial by both cleanliness and surface loss."
+      }
     }
   ],
   "P": [

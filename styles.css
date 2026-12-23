@@ -165,3 +165,70 @@ main{padding:30px 0 60px}.hero{background:linear-gradient(105deg,#f4eee2,#f3eddf
     font-size: 13px;
   }
 }
+
+/* Oral exam priorities */
+.focus-wrap { max-width: 1040px; margin: 0 auto; }
+.focus-top .bar { margin-bottom: 14px; }
+.focus-tabs, .focus-layout { display: grid; grid-template-columns: minmax(0,1.9fr) minmax(314px,1fr); gap: 20px; align-items: start; }
+.focus-tip { color: var(--muted); font-size: 14px; margin: 12px 0 18px; }
+.focus-tabs .seg { border: 1px solid var(--bd); flex-wrap: nowrap; }
+.focus-tabs .on { color: #fff; background: var(--rust); }
+.focus-index .bar { margin-bottom: 6px; }
+.tier { display:inline-flex; align-items:center; white-space:nowrap; font:600 12px/1.6 "Segoe UI","Microsoft Yahei",sans-serif; padding:3px 8px; border-radius:6px; }
+.tier-A { background: #fae9de; color:#95391e; }
+.tier-B { background: #e6f1ec; color:#2c6352; }
+.tier-C { background: #eef1f4; color:#476079; }
+.point-row { display:flex; align-items:center; gap:9px; min-height:49px; font-size:14px; padding:10px 0; }
+.point-row + .point-row { border-top:1px solid #eceeeb; }
+.point-row .icon { width:15px; color:#778583; }
+.point-row small { color:var(--green); font-size:12px; }
+.point-row.current { color:var(--rust); font-weight:700; }
+.point-row.current .icon { color:var(--rust); stroke-width:3; }
+.note-points { margin:18px 0; padding:13px 17px 4px; background:#faf9f6; border-radius:10px; }
+.note-points b, .point-answer b { color:var(--green); font-size:14px; }
+.point-pos { margin-left:auto; font-size:13px; font-variant-numeric:tabular-nums; color:var(--muted); }
+.focus-card h2 { font-size:25px; line-height:1.4; margin:16px 0 6px; }
+.point-question { font: 20px/1.45 Georgia,serif; margin-bottom:15px; }
+.focus-card .prompt { margin:12px auto; }
+.focus-card .prompt img { max-height:195px; border-radius:7px; }
+.point-answer { background:#f1f6f3; padding:16px 19px; border-radius:10px; margin:15px 0; }
+.point-answer .bar { margin-bottom:7px; }
+.point-answer .lite { color:var(--green); }
+.point-answer .en { margin-top:10px; color:#214d41; }
+.point-eval { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:4px; }
+.point-eval .btn { min-height:46px; }
+.point-turn { display:flex; justify-content:space-between; align-items:center; margin:13px 0; }
+.point-turn .lite:last-child { flex-direction:row-reverse; }
+.focus-guide { color:var(--muted); font-size:14px; margin:18px auto; }
+.focus-guide p { margin:10px 0; }
+.focus-card details:last-child { padding-bottom:0; }
+.focus-card .links { margin-top:12px; }
+.focus-index { max-height: min(75vh,830px); overflow-y:auto; }
+@media(max-width:1000px) and (min-width:741px) {
+ nav { gap:13px; }
+ .top { gap:13px; }
+ .navlink { font-size:13px; }
+ .focus-layout,.focus-tabs { gap:14px; grid-template-columns:minmax(0,1fr) 295px; }
+}
+@media(max-width:740px) {
+ .focus-layout,.focus-tabs { grid-template-columns:minmax(0,1fr); gap:12px; }
+ .focus-tabs { gap:7px; }
+ .focus-top .bar { margin-bottom:10px; }
+ .focus-tip { font-size:13px; margin:8px 0 12px; }
+ .focus-card h2 { font-size:21px; margin:10px 0 4px; }
+ .focus-card .prompt img { max-height:145px; }
+ .focus-card .en, .point-question { font-size:18px; line-height:1.42; }
+ .point-answer { padding:12px 14px; margin:10px 0; }
+ .point-answer .en { margin-top:6px; }
+ .point-question { margin-bottom:10px; }
+ .focus-index { max-height:none; }
+ .point-turn small { font-size:12px; }
+ .focus-card details { padding:11px 0; }
+ .focus-card .row small { font-size:12px; }
+ nav { gap:5px; }
+ .navlink { font-size:clamp(12px,3.42vw,14px); }
+}
+@media(max-width:330px) {
+ .navlink { font-size:11.5px; }
+ .point-turn .lite .icon { display:none; }
+}

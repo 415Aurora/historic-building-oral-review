@@ -25,9 +25,9 @@ function questionImage(key) {
 }
 
 const $=id=>document.getElementById(id), main=$('main'), dlg=$('dialog'), icon=k=>'<svg class="icon" aria-hidden="true"><use href="#ic'+k+'"/></svg>',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),two=n=>String(n).padStart(2,'0'),option=(v,t,sel)=>'<option value="'+v+'" '+(sel==v?'selected':'')+'>'+esc(t)+'</option>';
-const nav=[['home','复习首页'],['note','知识梳理'],['page','中英对照'],['quiz','模拟口试'],['word','术语闪卡']];
-const topics=['保护原则与结构鉴定','传统木结构','砌体结构','钢筋混凝土','历史铁与钢结构','历史建筑迁移','建筑饰面与水刷石','易错点核对','看现象，找原因'],english=['Conservation & assessment','Traditional timber structures','Masonry structures','Reinforced concrete','Historic iron and steel','Building relocation','Architectural finishes','Reading the original slides','From symptoms to evidence'],symbols=['Landmark','Trees','BrickWall','Building2','Factory','Truck','Paintbrush','CircleAlert','ScanLine'],groups=[...new Set(Q.map(x=>x.t))],first=[1,6,13,22,27,34,38],short=['保护与鉴定流程','传统木构抗震','砌体两种破坏','灰缝弯拉试验','纵横墙连接','楼板与支承墙','钢筋锈蚀机理','铁与钢的鉴别','整体迁移传力','同济校门看图'];
-const byKey=Object.fromEntries(P.map(x=>[x.key,x])),byQ=Object.fromEntries(Q.map(x=>[x.num,x])),planIds=[[1,14,23,38],[1,8,14,17,18,19,23,27,34,38],[2,8,19,34,3,23,15,33,39,21,26,41]],plans=['四题快速热身','十题覆盖七个专题','三组综合模拟'],descs=['每题先说 45 秒，再用 20 秒回答追问。最后重讲最卡的两题。','优先完成 10 题，重点复述 Q17–19 的连接与试验问题。','先用 15 分钟读笔记，再练课件发问。按传力、证据、方案权衡三组完成 12 题，最后回看原页。'];
+const nav=[['home','复习首页'],['focus','重点'],['note','知识梳理'],['page','中英对照'],['quiz','模拟口试'],['word','术语闪卡']];
+const topics=['保护原则与结构鉴定','传统木结构','砌体结构','钢筋混凝土','历史铁与钢结构','历史建筑迁移','建筑饰面与水刷石','易错点核对','看现象，找原因'],english=['Conservation & assessment','Traditional timber structures','Masonry structures','Reinforced concrete','Historic iron and steel','Building relocation','Architectural finishes','Reading the original slides','From symptoms to evidence'],symbols=['Landmark','Trees','BrickWall','Building2','Factory','Truck','Paintbrush','CircleAlert','ScanLine'],groups=[...new Set(Q.map(x=>x.t))];
+const byKey=Object.fromEntries(P.map(x=>[x.key,x])),byQ=Object.fromEntries(Q.map(x=>[x.num,x])),planIds=[[1,14,23,38],[1,8,14,17,18,19,23,27,34,38],[2,8,19,34,3,23,15,33,39,21,26,41]];
 const cards=[vocab[1],vocab[2],vocab[0]],cardnames=['专业术语','缩写与读音','应答句型','口答示范'],keyName='rehab.study.2',lastPageKey='rehab.study.last-page';
 let st={lang:'both',done:[],saved:[],known:[],plan:0,q:'Q01',page:null,note:0,word:'0-0',mode:'all',limit:45},temp=false;
 try{const data=localStorage.getItem(keyName);if(data)Object.assign(st,JSON.parse(data));else st.saved=JSON.parse(localStorage.getItem('heritage.oral.v1')||'[]').filter(x=>byQ[x])}catch{temp=true}
@@ -87,27 +87,160 @@ function goto(t){if(location.hash==='#'+t)render();else location.hash=t}
 function home(){
 const previous = lastCoursePage();
 const readingAction = previous
-  ? link('继续复习', 'BookOpen', 'page/' + previous.key, 'btn primary resume-reading')
+  ? link('继续复习', 'BookOpen', 'page/' + previous.key, 'btn resume-reading')
   : link('浏览中英对照', 'BookOpen', 'page');
 const readingPosition = previous
   ? '<p class="resume-location">上次阅读　' + esc(N[previous.i]) + ' · 第 ' + previous.j + ' 页</p>'
   : '';
-const quizAction = link(st.done.length ? '继续模拟口试' : '开始模拟口试', 'Mic', 'quiz',
-  previous ? 'btn' : 'btn primary');
-const homeActions = previous ? readingAction + quizAction : quizAction + readingAction;
+const focusAction = link('考前重点复习', 'Clock3', 'focus', 'btn primary');
+const homeActions = focusAction + readingAction;
 let topicList=groups.map((g,i)=>{let set=Q.filter(x=>x.t===g),done=set.filter(x=>st.done.includes(x.num)).length;
 return row('note/'+i,'<div class="ico t'+i+'">'+icon(symbols[i])+'</div>',topics[i],english[i],'<span class="meta">'+(done?done+'/'+set.length+' 已练':set.length+' 道题')+'</span>')}).join('');
 main.innerHTML='<section class="hero">'+$('drawing').innerHTML+'<div class="intro"><div class="eyebrow">英文口试复习　/　ORAL EXAM</div><h1 class="display">历史建筑修复与加固</h1><p class="subtitle">Rehabilitation and Strengthening of Historic Buildings</p><div class="row actions">'+homeActions+'</div>'+readingPosition+'</div></section>'+
 '<div class="homegrid"><div>'+titleRow('专题复习','<small>7 个专题　·　42 道口试题</small>')+'<div class="panel">'+topicList+'</div><div class="row space">'+link('看现象，找原因','ScanLine','note/8')+link('核对课件易错点','CircleAlert','note/7')+'</div></div>'+
-'<div>'+titleRow('考前速练','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,42)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+'<div class="links space">'+link('复习术语','Layers','word','lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>10 份课件　/　' + P.length + ' 页　/　42 道主问题与追问</span></div>';plan(st.plan)}
+'<div>'+titleRow('考前重点','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,42)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+'<div class="links space">'+link('复习术语','Layers','word','lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>10 份课件　/　' + P.length + ' 页　/　42 道主问题与追问</span></div>';plan(st.plan)}
 function progress(t,n,total){return '<div class="row"><span class="grow">'+t+'</span><b>'+n+' <small>/ '+total+'</small></b></div><div class="track"><i style="width:'+100*n/total+'%"></i></div>'}
-function plan(i){st.plan=i;save();let l=planIds[i],mode='p'+i;
-$('plan').innerHTML='<div class="seg">'+[10,30,90].map((n,j)=>btn(n+' 分钟','','plan('+j+')',i===j?'on':'')).join('')+'</div><h3>'+plans[i]+'</h3><p>'+descs[i]+'</p><div class="space">'+l.slice(0,4).map(n=>qlink(Q[n-1],mode,short[planIds[1].indexOf(n)]||Q[n-1].z)).join('')+'</div>'+link('开始练习 · '+l.length+' 题','Play','quiz/'+mode,'btn primary')}
+// Focus ratings are self-assessments, independent of completed quizzes.
+const ranked = [...Q].sort((a,b) => a.focus.rank - b.focus.rank);
+const tiers = {A:'必会', B:'巩固', C:'拓展'};
+const focusPlans = {
+  10: ['10 分钟', '5 个核心点，每个约 2 分钟。先说短答，再补一条证据。'],
+  30: ['30 分钟', '覆盖七个专题的 A 级重点。每个约 2 分钟，最后重讲卡住的题。'],
+  90: ['90 分钟', '先 A 后 B，每个约 3 分钟。脱稿主答，再练追问。'],
+  A: ['A 必会', '课件明确发问，以及跨专题的传力、病害与鉴定机制。'],
+  B: ['B 巩固', '练习解释原因、比较方法，准备考官追问。'],
+  C: ['C 拓展', '时间充裕时再看具体算例、试验细节与个案差异。'],
+  weak: ['待加强', '只练自己标记的难点。能独立说出后，它会移出这组。']
+};
+st.ratings ??= {};
+st.cursors ??= {};
+function focusList(mode) {
+  if (mode === 'weak') return ranked.filter(x => st.ratings[x.num] === 'weak');
+  if (mode === '10') return ranked.slice(0,5);
+  if (mode === '90') return ranked.filter(x => x.focus.level !== 'C');
+  return ranked.filter(x => x.focus.level === (mode === '30' ? 'A' : mode));
+}
+const badge = x => `<span class="tier tier-${x.focus.level}">${x.focus.level} ${tiers[x.focus.level]}</span>`;
+const focusLink = (mode,x) => 'focus/'+mode+'/'+x.num;
+const focusStatus = x => ({weak:'待加强',ready:'能脱稿'})[st.ratings[x.num]] || '';
+function focusRow(x,mode,active=false) {
+  return `<a class="point-row${active?' current':''}" href="#${focusLink(mode,x)}" ${active?'aria-current="step"':''}>
+    ${badge(x)}<span class="grow">${esc(x.focus.name)}</span>
+    <small>${focusStatus(x)}</small>${icon('ChevronRight')}</a>`;
+}
+function focusTimeTabs(mode,home=false) {
+  return '<div class="seg">'+['10','30','90'].map((t,j)=>home
+    ? btn(focusPlans[t][0],'','plan('+j+')',t===mode?'on':'')
+    : link(focusPlans[t][0],'','focus/'+t,t===mode?'on':'off')).join('')+'</div>';
+}
+function plan(i) {
+  st.plan=i;save();
+  const mode=['10','30','90'][i], list=focusList(mode);
+  const known=list.filter(x=>st.ratings[x.num]==='ready').length;
+  $('plan').innerHTML=focusTimeTabs(mode,true)+
+    `<h3>${list.length} 个知识点 · 已掌握 ${known}</h3><p>${focusPlans[mode][1]}</p>`+
+    link('进入重点复习','Play','focus/'+mode,'btn primary')+
+    link('直接模拟口试','Mic','quiz/f'+mode,'btn');
+}
+function focusTabs(mode) {
+  const weak=focusList('weak').length;
+  return `<div class="focus-top">
+    <div class="bar"><h1>考前重点</h1>
+    ${link('待加强 '+weak,'RotateCcw','focus/weak',mode==='weak'?'btn primary':'btn')}</div>
+    <div class="focus-tabs">${focusTimeTabs(mode)}<div class="seg">
+    ${Object.keys(tiers).map(t=>link(focusPlans[t][0],'','focus/'+t,mode===t?'on':'off')).join('')}</div></div>
+    <p class="focus-tip">${focusPlans[mode][1]}</p></div>`;
+}
+function ratePoint(status) {
+  const mode=main.querySelector('.focus-wrap').dataset.mode, list=focusList(mode), id=st.cursors[mode];
+  const index=list.findIndex(x=>x.num===id);
+  if(index<0)return;
+  st.ratings[id]=status;
+  if(status==='weak') st.cursors.weak=id;
+  const rest=[...list.slice(index+1),...list.slice(0,index)];
+  const next=mode==='weak'
+    ? list[index+1] || null
+    : rest.find(x=>!st.ratings[x.num]);
+  st.cursors[mode]=next?.num || 'end';
+  save();
+  history.replaceState(null,'','#focus/'+mode+'/'+st.cursors[mode]);
+  render();
+}
+function focusReview(request,id) {
+  const mode=[request,st.focusMode].find(m=>Object.hasOwn(focusPlans,m)) || '10';
+  if (['10','30','90'].includes(mode)) st.plan=['10','30','90'].indexOf(mode);
+  const list=focusList(mode);
+  const ready=list.filter(x=>st.ratings[x.num]==='ready').length;
+  const weak=list.filter(x=>st.ratings[x.num]==='weak').length;
+  const pending=list.filter(x=>!st.ratings[x.num]);
+  if (mode !== 'weak') st.focusMode=mode;
+  const savedKey=st.cursors[mode];
+  const key=id || (pending.length && st.ratings[savedKey] ? null : savedKey);
+  const end=key==='end' && !pending.length && (mode!=='weak' || id==='end');
+  const x=end ? null : list.find(q=>q.num===key) || pending[0] || list.find(q=>st.ratings[q.num]==='weak') || list[0];
+  st.cursors[mode]=x?.num || 'end';
+  save();
+  const content=x ? focusCard(x,mode,list) : focusSummary(mode,list,ready,weak);
+  const progressText=mode==='weak' ? `还有 ${weak} 个待加强` : `能脱稿 ${ready}　待加强 ${weak}　未自测 ${pending.length}`;
+  const directory=`<aside class="panel pad focus-index">
+    <div class="bar"><h3>${focusPlans[mode][0]} · ${list.length} 个</h3></div>
+    <small>${progressText}</small>
+    ${list.length && mode!=='weak'?'<div class="track"><i style="width:'+100*ready/list.length+'%"></i></div>':''}
+    ${list.map(q=>focusRow(q,mode,q===x)).join('')}
+  </aside>`;
+  main.innerHTML=`<div class="focus-wrap" data-mode="${mode}">${focusTabs(mode)}
+    <div class="focus-layout">${content}${directory}</div>
+    <details class="focus-guide"><summary>分级依据与练习方法 · 复习建议</summary>
+    <p>A 级包括课件报告题、课堂讨论、看图原题，以及每个专题的核心机制。B 级侧重检测、方法比较和追问，C 级侧重算例和个案细节。分级是复习建议，不能预测考试范围。</p>
+    <p>先读题，试着用英语说出机制和一条证据。自评会自动前进，所有时间档共用掌握记录。计时口试的已练记录单独保存。</p></details></div>`;
+}
+function currentFocusRoute() {
+  const mode=main.querySelector('.focus-wrap').dataset.mode;
+  return 'focus/'+mode+'/'+st.cursors[mode];
+}
+function focusSummary(mode,list,ready,weak) {
+  const retry=list.find(x=>st.ratings[x.num]==='weak');
+  const nextMode=mode==='weak'?'10':mode==='10'?'30':mode==='30'||mode==='A'?'B':mode==='C'?'A':'C';
+  return `<section class="panel section">
+    <h2>${list.length?'本轮自测完成':'暂时没有待加强的知识点'}</h2>
+    <p class="space">${list.length?'能脱稿说出 '+ready+' 个，待加强 '+weak+' 个。':'练习时点「待加强」，就能在这里集中复习。'}</p>
+    <div class="row space">
+      ${retry?link('重练难点','RotateCcw',focusLink('weak',retry),'btn primary'):''}
+      ${list.length?link('从头回看','BookOpen',focusLink(mode,list[0])):''}
+      ${link('进入 '+focusPlans[nextMode][0],'ChevronRight','focus/'+nextMode,retry?'btn':'btn primary')}
+    </div></section>`;
+}
+function focusCard(x,mode,list) {
+  const p=x.focus,i=list.indexOf(x);
+  const turn=(step,ic,label)=>list[i+step]
+    ?link(icon(ic)+'<span>'+label+'</span>','',focusLink(mode,list[i+step]),'lite')
+    :'<span></span>';
+  const audio=(field,label)=>btn(label,'Volume2',"speak(byQ['"+x.num+"']."+field+")",'lite');
+  return `<article class="panel section quiz focus-card">
+    <div class="row">${badge(x)}<small>${x.num} · ${x.t} · ${x.kind==='自拟'?'模拟题':x.kind}</small>
+    <span class="point-pos">${i+1} / ${list.length}</span></div>
+    <h2>${esc(p.name)}</h2>
+    <p class="point-question" lang="en">${esc(x.q)}</p>
+    ${/看图/.test(x.kind)?questionImage(x.refs[0]):''}
+    <div class="point-answer"><div class="bar"><b>口试短答</b>${audio('focus.en','听短答')}</div>
+    <p>${esc(p.zh)}</p><p class="en" lang="en">${esc(p.en)}</p></div>
+    <details><summary>展开英文示范与追问</summary>
+      <p lang="en" class="en">${esc(x.a)}</p>${audio('a','听主答')}
+      <p class="en" lang="en"><strong>${esc(x.u)}</strong></p><p class="en" lang="en">${esc(x.v)}</p>
+    </details>
+    <div class="point-eval">${btn('待加强','RotateCcw',"ratePoint('weak')")}
+      ${btn('能脱稿说','CircleCheck',"ratePoint('ready')",'btn primary')}</div>
+    <div class="point-turn">${turn(-1,'ChevronLeft','上一个')}<small>${focusStatus(x)||'自评后自动前进'}</small>${turn(1,'ChevronRight','下一个')}</div>
+    <details><summary>回看课件与计时练习</summary>${refs(x.refs)}
+    <div class="row space">${link('专题笔记','BookOpen','note/'+groups.indexOf(x.t),'lite')}
+    ${link('限时口试','Mic','quiz/all/'+x.num,'lite')}</div></details>
+  </article>`;
+}
 function note(i){
 st.note=i;save();let [body,ref]=notes[[1,2,3,4,5,6,7,8,0][i]],list=topics.map((n,j)=>[j,n,symbols[j],'note/'+j]);
-let items=Q.filter(x=>x.t===groups[i]);let menu=side(list,i);
+let items=ranked.filter(x=>x.t===groups[i]);let menu=side(list,i);
 let next=(i+1)%9;
-main.innerHTML=head('知识梳理','从结构机制、检测证据到修复方案。点页码查看原图。',btn('搜索知识点','Search','findAll(\'note\')'))+'<div class="split">'+menu+'<article class="panel section"><div class="row"><div class="grow"><div class="kicker">'+english[i]+'</div><h2>'+topics[i]+'</h2></div>'+(i<7?link('练习本专题','Mic','quiz/t'+i,'btn primary'):'')+'</div><div class="reading">'+body+'</div>'+(ref.length?'<div class="divider"><h3>课件定位</h3></div>'+refs(ref):'')+(items.length?'<div class="divider"><h3>试着用英文回答</h3></div>'+items.map(x=>qlink(x,'t'+i,x.q)).join(''):'')+'<div class="foot">'+link('回首页','LayoutGrid','home','lite')+link(topics[next]+' →','','note/'+next,'btn')+'</div></article></div>'}
+main.innerHTML=head('知识梳理','从结构机制、检测证据到修复方案。点页码查看原图。',btn('搜索知识点','Search','findAll(\'note\')'))+'<div class="split">'+menu+'<article class="panel section"><div class="row"><div class="grow"><div class="kicker">'+english[i]+'</div><h2>'+topics[i]+'</h2></div>'+(i<7?link('练习本专题','Mic','quiz/t'+i,'btn primary'):'')+'</div>'+(items.length?'<div class="note-points"><b>优先掌握</b>'+items.filter(q=>q.focus.level==='A').map(q=>focusRow(q,'A')).join('')+'</div>':'')+'<div class="reading">'+body+'</div>'+(ref.length?'<div class="divider"><h3>课件定位</h3></div>'+refs(ref):'')+(items.length?'<div class="divider"><h3>试着用英文回答</h3></div>'+items.map(x=>qlink(x,'t'+i,x.focus.level+' · '+x.focus.name+'　'+x.q)).join(''):'')+'<div class="foot">'+link('回首页','LayoutGrid','home','lite')+link(topics[next]+' →','','note/'+next,'btn')+'</div></article></div>'}
 function reader(key) {
   const page = byKey[key] || P[0];
   if ((course && course !== page.i) || !matchPage(page, pageQuery)) {
@@ -252,7 +385,7 @@ function showPage(page) {
     studyNote + englishText + '</section>';
   const previousContext = pageOrigin
     ? '<div class="space">' + link(
-      pageOrigin.startsWith('quiz') ? '返回口试题' : '返回知识点',
+      pageOrigin.startsWith('focus') ? '返回重点复习' : pageOrigin.startsWith('quiz') ? '返回口试题' : '返回知识点',
       'ArrowLeft', pageOrigin, 'lite'
     ) + '</div>'
     : '';
@@ -265,7 +398,7 @@ function showPage(page) {
     esc(page.title) + '</h2></div></div>' + slideImage(page) +
     '<div class="bilingual-content">' + chinese + english + '</div>' +
     '<div class="divider">' + link('关联笔记 · ' + topics[topicIndex], 'BookOpen', 'note/' + topicIndex, 'lite') +
-    '</div>' + questions.map(question => qlink(question)).join('') + '</article>' +
+    '</div>' + questions.sort((a,b)=>a.focus.rank-b.focus.rank).map(question => focusRow(question,question.focus.level)).join('') + '</article>' +
     '<div class="foot">' + btn('上一页', 'ArrowLeft', 'stepPage(-1)') +
     '<span class="grow"></span>' +
     btn('下一页', 'ArrowRight', 'stepPage(1)', 'btn primary') +
@@ -276,8 +409,9 @@ function readPageEnglish() {
   const page = byKey[st.page];
   speak([page.extra, ...page.en].filter(Boolean).join(' '));
 }
-const modes={all:'全部 42 题',asked:'课件发问',saved:'我的收藏',p0:'速练 · 10 分钟',p1:'速练 · 30 分钟',p2:'速练 · 90 分钟',...Object.fromEntries(groups.map((g,i)=>['t'+i,topics[i]]))};
+const modes={all:'全部 42 题',f10:'重点 · 10 分钟',f30:'重点 · 30 分钟',f90:'重点 · 90 分钟',asked:'课件发问',saved:'我的收藏',p0:'四题热身',p1:'十题综合练习',p2:'三组模拟',...Object.fromEntries(groups.map((g,i)=>['t'+i,topics[i]]))};
 function quizList(mode){
+if(mode.startsWith('f'))return focusList(mode.slice(1));
 if(mode.startsWith('p'))return planIds[+mode[1]].map(n=>Q[n-1]);
 return Q.filter(x=>mode==='all'||mode==='asked'&&/课|原题/.test(x.kind)||mode==='saved'&&st.saved.includes(x.num)||mode==='t'+groups.indexOf(x.t))}
 let activeQ,queue=[],qindex=0;
@@ -286,7 +420,7 @@ if(x)st.q=x.num;save();let top=head('模拟口试','先用英文作答，再看�
 let filter='<div class="row"><select aria-label="选择题组" onchange="goto(\'quiz/\'+this.value)">'+Object.entries(modes).map(([k,t])=>option(k,t,mode)).join('')+'</select>'+(x?'<select aria-label="选择英文题" class="grow" onchange="goto(\'quiz/\'+st.mode+\'/\'+this.value)">'+queue.map(y=>option(y.num,y.num+'　'+y.q,x.num)).join('')+'</select>':'')+'</div>';
 if(!x){main.innerHTML=top+filter+'<div class="space">'+empty('还没有收藏的题目。点题目右上角的书签即可收藏。',link('浏览全部题目','List','quiz/all'))+'</div>';return}
 let index=groups.indexOf(x.t);rest=st.limit;
-main.innerHTML=top+filter+'<section class="panel section quiz space"><div class="row"><span class="tag">'+x.num+'　'+x.t+'</span><small>'+x.kind+'</small><span class="grow"></span>'+btn('听题','Volume2','speak(activeQ.q)','lite')+bookmark(x.num)+'</div><h2 lang="en" class="question">'+esc(x.q)+'</h2>'+(/看图/.test(x.kind)?questionImage(x.refs[0]):'')+
+main.innerHTML=top+filter+'<section class="panel section quiz space"><div class="row"><span class="tag">'+x.num+'　'+x.t+'</span>'+link(badge(x),'',focusLink(x.focus.level,x),'tier-link')+'<small>'+x.kind+'</small><span class="grow"></span>'+btn('听题','Volume2','speak(activeQ.q)','lite')+bookmark(x.num)+'</div><h2 lang="en" class="question">'+esc(x.q)+'</h2>'+(/看图/.test(x.kind)?questionImage(x.refs[0]):'')+
 '<div class="row"><span id="clock" class="timer"></span><select aria-label="设定时间" onchange="st.limit=+this.value;save();resetClock()">'+[20,30,45,60,90].map(n=>option(n,n+' 秒',st.limit)).join('')+'</select>'+btn('开始计时','Play','timer()','btn primary start')+square('RotateCcw','重置计时','resetClock()')+'<small id="timeTip"></small></div><div class="track"><i id="gauge"></i></div><div class="space">'+
 '<details><summary>中文题意与提示</summary><div class="hint"><b>'+x.z+'</b><p>'+x.h+'</p></div></details>'+
 '<details><summary>考官追问</summary><p lang="en" class="en">'+esc(x.u)+'</p>'+btn('朗读追问','Volume2','speak(activeQ.u)','lite')+'</details>'+
@@ -311,7 +445,7 @@ function stepWord(n){let [g,i]=st.word.split('-').map(Number),len=cards[g].lengt
 function sayWord(){const g=st.word[0];speak(g==='0'?wordData[1]+'. '+wordData[2]:g==='1'&&/[a-z]/.test(wordData[0])?wordData[0]:wordData[1])}
 const searchable=[];
 for(let i=0;i<topics.length;i++){let tmp=document.createElement('div');tmp.innerHTML=notes[[1,2,3,4,5,6,7,8,0][i]][0];searchable.push(['note/'+i,'知识点',topics[i],tmp.textContent])}
-for(let x of Q)searchable.push(['quiz/all/'+x.num,x.num,x.q,[x.t,x.z,x.h,x.a,x.u,x.v].join(' ')]);
+for(let x of Q)searchable.push(['quiz/all/'+x.num,x.num,x.q,[x.t,x.z,x.h,x.a,x.u,x.v,x.focus.name,x.focus.zh,x.focus.en].join(' ')]);
 cards.forEach((a,g)=>a.forEach((r,i)=>searchable.push(['word/'+g+'-'+i,'闪卡',r[0]+' · '+r[1],r[2]])));
 reindexPages();
 function findAll(scope='all'){
@@ -321,9 +455,16 @@ $('hits').textContent=arr.length+' 条结果';$('matches').innerHTML=arr.map(([t
 function saved(){let qs=Q.filter(x=>st.saved.includes(x.num));main.innerHTML=head('我的收藏','收藏的课件、问题和闪卡保存在当前浏览器中。',qs.length?link('练习收藏题','Mic','quiz/saved','btn primary'):'')+(st.saved.length?'<div class="panel">'+st.saved.slice().reverse().map(id=>{
 let x=byQ[id],p=byKey[id],card=cards[id[1]]?.[+id.slice(3)];
 return '<div class="item tight">'+bookmark(id)+'<div class="grow">'+(x?qlink(x,'saved',x.q):p?tiny('page/'+id,id,N[p.i]+' · '+p.title):card?tiny('word/'+id.slice(1),'闪卡',card[0]+'　'+card[1]):'')+'</div></div>'}).join('')+'</div>':empty('还没有收藏。使用题目、课件或闪卡右上角的书签，留待考前复习。',link('开始口试练习','Mic','quiz','btn primary')))}
-function render(){halt();if(dlg.open)dlg.close();let [tab,a,b]=location.hash.slice(1).split('/');tab=tab||'home';const previousRoute=route;if(tab==='page'&&previousRoute!=='page')pageOrigin=route==='quiz'?'quiz/'+st.mode+'/'+st.q:route==='note'?'note/'+st.note:'';route=tab;
+function render(){halt();if(dlg.open)dlg.close();let [tab,a,b]=location.hash.slice(1).split('/');tab=tab||'home';const previousRoute=route;if(tab==='page'&&previousRoute!=='page')pageOrigin=route==='focus'?currentFocusRoute():route==='quiz'?'quiz/'+st.mode+'/'+st.q:route==='note'?'note/'+st.note:'';route=tab;
 $('nav').innerHTML=nav.map(([k,t])=>link(t,'',k,'navlink '+(k===tab?'active':''))).join('');document.querySelector('.tools .square').classList.toggle('active',tab==='saved');
-if(tab==='note')note(topics[a]?+a:st.note);
+if(tab==='focus'){
+  focusReview(a,b);
+  const index=main.querySelector('.focus-index'), current=index.querySelector('.current');
+  if (current && index.scrollHeight>index.clientHeight) {
+    index.scrollTop=current.getBoundingClientRect().top-index.getBoundingClientRect().top-index.clientHeight/2;
+  }
+}
+else if(tab==='note')note(topics[a]?+a:st.note);
 else if(tab==='page'){
   const page = a ? resolvePage(a) : lastCoursePage();
   if (a && page && page.key !== a) history.replaceState(null, '', '#page/' + page.key);
