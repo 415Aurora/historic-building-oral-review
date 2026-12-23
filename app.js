@@ -1,5 +1,4 @@
 
-let hasCourseFiles = false;
 const courseObjectUrls = new Map();
 
 function reindexPages() {
@@ -73,21 +72,17 @@ async function importCourseFolder(files) {
   courseObjectUrls.clear();
   for (const page of entries) {
     const entry = byKey[page.key];
-    entry.zh = page.zh;
-    entry.en = page.en;
-    entry.extra = page.extra;
     const file = images.get(page.key);
     entry.img = file ? URL.createObjectURL(file) : '';
     if (entry.img) courseObjectUrls.set(page.key, entry.img);
   }
-  hasCourseFiles = true;
   reindexPages();
   render();
-  toast('已载入 ' + entries.length + ' 页文字和 ' + images.size + ' 张原图。');
+  toast('已载入 ' + images.size + ' 张课件原图。');
 }
 
 const $=id=>document.getElementById(id), main=$('main'), dlg=$('dialog'), icon=k=>'<svg class="icon" aria-hidden="true"><use href="#ic'+k+'"/></svg>',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),two=n=>String(n).padStart(2,'0'),option=(v,t,sel)=>'<option value="'+v+'" '+(sel==v?'selected':'')+'>'+esc(t)+'</option>';
-const nav=[['home','复习首页'],['note','知识梳理'],['page','课件笔记'],['quiz','模拟口试'],['word','术语闪卡']];
+const nav=[['home','复习首页'],['note','知识梳理'],['page','中英对照'],['quiz','模拟口试'],['word','术语闪卡']];
 const topics=['保护原则与结构鉴定','传统木结构','砌体结构','钢筋混凝土','历史铁与钢结构','历史建筑迁移','建筑饰面与水刷石','易错点核对','看现象，找原因'],english=['Conservation & assessment','Traditional timber structures','Masonry structures','Reinforced concrete','Historic iron and steel','Building relocation','Architectural finishes','Reading the original slides','From symptoms to evidence'],symbols=['Landmark','Trees','BrickWall','Building2','Factory','Truck','Paintbrush','CircleAlert','ScanLine'],groups=[...new Set(Q.map(x=>x.t))],first=[1,6,13,22,27,34,38],short=['保护与鉴定流程','传统木构抗震','砌体两种破坏','灰缝弯拉试验','纵横墙连接','楼板与支承墙','钢筋锈蚀机理','铁与钢的鉴别','整体迁移传力','同济校门看图'];
 const byKey=Object.fromEntries(P.map(x=>[x.key,x])),byQ=Object.fromEntries(Q.map(x=>[x.num,x])),planIds=[[1,14,23,38],[1,8,14,17,18,19,23,27,34,38],[2,8,19,34,3,23,15,33,39,21,26,41]],plans=['四题快速热身','十题覆盖七个专题','三组综合模拟'],descs=['每题先说 45 秒，再用 20 秒回答追问。最后重讲最卡的两题。','优先完成 10 题，重点复述 Q17–19 的连接与试验问题。','先用 15 分钟读笔记，再练课件发问。按传力、证据、方案权衡三组完成 12 题，最后回看原页。'];
 const cards=[vocab[1],vocab[2],vocab[0]],cardnames=['专业术语','缩写与读音','应答句型','口答示范'],keyName='rehab.study.2';
@@ -114,7 +109,7 @@ function goto(t){if(location.hash==='#'+t)render();else location.hash=t}
 function home(){
 let topicList=groups.map((g,i)=>{let set=Q.filter(x=>x.t===g),done=set.filter(x=>st.done.includes(x.num)).length;
 return row('note/'+i,'<div class="ico t'+i+'">'+icon(symbols[i])+'</div>',topics[i],english[i],'<span class="meta">'+(done?done+'/'+set.length+' 已练':set.length+' 道题')+'</span>')}).join('');
-main.innerHTML='<section class="hero">'+$('drawing').innerHTML+'<div class="intro"><div class="eyebrow">英文口试复习　/　ORAL EXAM</div><h1 class="display">历史建筑修复与加固</h1><p class="subtitle">Rehabilitation and Strengthening of Historic Buildings</p><div class="row actions">'+link(st.done.length?'继续模拟口试':'开始模拟口试','Mic','quiz','btn primary')+link('浏览课件笔记','BookOpen','page')+'</div></div></section>'+
+main.innerHTML='<section class="hero">'+$('drawing').innerHTML+'<div class="intro"><div class="eyebrow">英文口试复习　/　ORAL EXAM</div><h1 class="display">历史建筑修复与加固</h1><p class="subtitle">Rehabilitation and Strengthening of Historic Buildings</p><div class="row actions">'+link(st.done.length?'继续模拟口试':'开始模拟口试','Mic','quiz','btn primary')+link('浏览中英对照','BookOpen','page')+'</div></div></section>'+
 '<div class="homegrid"><div>'+titleRow('专题复习','<small>7 个专题　·　42 道口试题</small>')+'<div class="panel">'+topicList+'</div><div class="row space">'+link('看现象，找原因','ScanLine','note/8')+link('核对课件易错点','CircleAlert','note/7')+'</div></div>'+
 '<div>'+titleRow('考前速练','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,42)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+'<div class="links space">'+link('复习术语','Layers','word','lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>10 份课件　/　451 页　/　42 道主问题与追问</span></div>';plan(st.plan)}
 function progress(t,n,total){return '<div class="row"><span class="grow">'+t+'</span><b>'+n+' <small>/ '+total+'</small></b></div><div class="track"><i style="width:'+100*n/total+'%"></i></div>'}
@@ -125,11 +120,39 @@ st.note=i;save();let [body,ref]=notes[[1,2,3,4,5,6,7,8,0][i]],list=topics.map((n
 let items=Q.filter(x=>x.t===groups[i]);let menu=side(list,i);
 let next=(i+1)%9;
 main.innerHTML=head('知识梳理','从结构机制、检测证据到修复方案。点页码查看原图。',btn('搜索知识点','Search','findAll(\'note\')'))+'<div class="split">'+menu+'<article class="panel section"><div class="row"><div class="grow"><div class="kicker">'+english[i]+'</div><h2>'+topics[i]+'</h2></div>'+(i<7?link('练习本专题','Mic','quiz/t'+i,'btn primary'):'')+'</div><div class="reading">'+body+'</div>'+(ref.length?'<div class="divider"><h3>课件定位</h3></div>'+refs(ref):'')+(items.length?'<div class="divider"><h3>试着用英文回答</h3></div>'+items.map(x=>qlink(x,'t'+i,x.q)).join(''):'')+'<div class="foot">'+link('回首页','LayoutGrid','home','lite')+link(topics[next]+' →','','note/'+next,'btn')+'</div></article></div>'}
-function reader(k){
-let p=byKey[k]||P[0];st.page=p.key;save();
-if(course&&course!==p.i||!matchPage(p,pageQuery)){course=p.i;pageQuery=''}
-main.innerHTML=head(hasCourseFiles ? '双语课件' : '课件笔记', hasCourseFiles ? '本地课件已载入。可切换语言，点击原图放大。' : '按原 PDF 页码查看复习笔记。导入个人离线资料可查看原文和原图。','<div class="row">'+(hasCourseFiles ? languages() : '')+importButton()+bookmark(p.key)+'</div>')+
-'<div class="row"><select class="grow" aria-label="选择课件" id="course" onchange="course=+this.value;pageQuery=\'\';$(\'query\').value=\'\';filterPages(true)">'+N.map((t,i)=>option(i,i?two(i)+'　'+t:'全部课件',course)).join('')+'</select><input id="query" type="search" class="input grow" placeholder="在课件中搜索中英文内容" aria-label="搜索课件" value="'+esc(pageQuery)+'" oninput="pageQuery=this.value;filterPages(false)" onkeydown="if(event.key===\'Enter\')openChoice()">'+btn('重置','','clearFilter()')+'</div><div id="pagebar" class="space"></div><div id="pagebody"></div>';filterPages(false,true)}
+function reader(key) {
+  const page = byKey[key] || P[0];
+  st.page = page.key;
+  save();
+  if ((course && course !== page.i) || !matchPage(page, pageQuery)) {
+    course = page.i;
+    pageQuery = '';
+  }
+  main.innerHTML = head(
+    '中英逐页对照',
+    '10 份课件 · 451 页。可按课件、页码或中英文关键词查找。',
+    '<div class="row">' + languages() + bookmark(page.key) + '</div>'
+  ) +
+    '<div class="row"><select class="grow" aria-label="选择课件" id="course">' +
+    N.map((title, index) => option(index, index ? two(index) + '　' + title : '全部课件', course)).join('') +
+    '</select><input id="query" type="search" class="input grow" placeholder="关键词或页码，如 灰缝、bond、04-008" aria-label="搜索课件" value="' +
+    esc(pageQuery) + '">' + btn('重置', '', 'clearFilter()') +
+    '</div><div id="pagebar" class="space"></div><div id="pagebody"></div>';
+  $('course').onchange = event => {
+    course = Number(event.target.value);
+    pageQuery = '';
+    $('query').value = '';
+    filterPages(true);
+  };
+  $('query').oninput = event => {
+    pageQuery = event.target.value;
+    filterPages(false);
+  };
+  $('query').onkeydown = event => {
+    if (event.key === 'Enter') openChoice();
+  };
+  filterPages(false, true);
+}
 const matchPage=(p,q)=>!q||[p.key,p.title,p.zh,...p.en,p.extra].join(' ').toLowerCase().includes(q.trim().toLowerCase());
 let results=[],pageOrigin='';
 function setLang(t){st.lang=t;save();$('pagebody').dataset.lang=t;document.querySelectorAll('[data-choice]').forEach(b=>b.classList.toggle('on',b.dataset.choice===t))}
@@ -148,9 +171,51 @@ $('pagebody').innerHTML='<div class="panel space">'+results.map(r=>row('page/'+r
 showPage(x)}
 function stepPage(n){let pos=$('choice').selectedIndex+n;if(pos>=0&&pos<results.length)goto('page/'+results[pos].key);else toast(n===1?'已到最后一页':'已到第一页')}
 function zoom(k){let p=byKey[k];if(!p.img){chooseCourseFolder();return}dlg.className='zoom';dlg.innerHTML='<div class="row"><b class="grow">'+p.key+'　'+esc(p.title)+'</b>'+btn('切换大小','Maximize2','$(\'full\').classList.toggle(\'big\')')+square('X','关闭','dlg.close()')+'</div><img id="full" src="'+p.img+'" onclick="this.classList.toggle(\'big\')" alt="'+esc(p.title)+'">';dlg.showModal();dlg.scrollTop=0}
-function showPage(p){
-let follow=Q.filter(x=>x.refs.includes(p.key)),idx=[0,1,1,2,2,2,2,3,4,5,6][p.i];document.querySelector('.title .square').outerHTML=bookmark(p.key);
-$('pagebody').dataset.lang=hasCourseFiles ? st.lang : 'both';$('pagebody').innerHTML=(pageOrigin?'<div class="space">'+link(pageOrigin.startsWith('quiz')?'返回口试题':'返回知识点','ArrowLeft',pageOrigin,'lite')+'</div>':'')+'<div class="viewer'+(p.img?'':' no-slide')+'">'+slideImage(p)+'<div class="panel pad text"><div class="kicker">'+N[p.i]+'　/　P.'+p.j+'</div><h2>'+esc(p.title)+'</h2>'+(p.zh?'<div class="space chinese"><span class="tag">'+(hasCourseFiles?'中译与读图':'中文笔记')+'</span><p class="zh">'+esc(p.zh)+'</p></div>':'')+(p.extra?'<div class="english"><span class="tag">'+(p.i===6?'英文译文':'英文口述')+'</span><p class="en">'+esc(p.extra)+'</p></div>':'')+(p.en.length?'<div class="'+(p.i===6?'chinese':'english')+'"><div class="row"><span class="tag soft">'+(p.i===6?'中文原文':'课件原文')+'</span>'+btn('朗读英文','Volume2','speak(byKey[st.page].i===6?byKey[st.page].extra:byKey[st.page].en.join(\' \')||byKey[st.page].extra)','lite')+'</div>'+p.en.map(t=>'<p class="en">'+esc(t).replaceAll(' • ','<br>• ')+'</p>').join('')+'</div>':'')+(p.img?'<small>公式、图注及表格数值请对照原图。</small>':'')+'<div class="divider">'+link('关联笔记 · '+topics[idx],'BookOpen','note/'+idx,'lite')+'</div>'+follow.map(x=>qlink(x)).join('')+'</div></div><div class="foot">'+btn('上一页','ArrowLeft','stepPage(-1)')+btn('下一页','ArrowRight','stepPage(1)')+'</div>'}
+function showPage(page) {
+  const questions = Q.filter(question => question.refs.includes(page.key));
+  const topicIndex = [0, 1, 1, 2, 2, 2, 2, 3, 4, 5, 6][page.i];
+  const coursePages = P.filter(entry => entry.i === page.i).length;
+  const studyNote = page.extra
+    ? '<p class="en">' + esc(page.extra) + '</p>'
+    : '';
+  const englishText = page.en.map(block =>
+    '<p class="en">' + esc(block).replaceAll(' • ', '<br>• ') + '</p>'
+  ).join('');
+  const chinese = '<section class="chinese bilingual-column" lang="zh-CN">' +
+    '<h3>中文复习笔记</h3><p class="zh">' + esc(page.zh) + '</p></section>';
+  const english = '<section class="english bilingual-column" lang="en">' +
+    '<div class="row"><h3 class="grow">English</h3>' +
+    btn('朗读', 'Volume2', 'readPageEnglish()', 'lite') + '</div>' +
+    studyNote + englishText + '</section>';
+  const previousContext = pageOrigin
+    ? '<div class="space">' + link(
+      pageOrigin.startsWith('quiz') ? '返回口试题' : '返回知识点',
+      'ArrowLeft', pageOrigin, 'lite'
+    ) + '</div>'
+    : '';
+  document.querySelector('.title .square').outerHTML = bookmark(page.key);
+  $('pagebody').dataset.lang = st.lang;
+  $('pagebody').innerHTML = previousContext +
+    '<article class="panel pad text bilingual-article">' +
+    '<div class="row bilingual-heading"><div class="grow"><div class="kicker">' + esc(N[page.i]) +
+    '　/　第 ' + page.j + ' / ' + coursePages + ' 页</div><h2>' +
+    esc(page.title) + '</h2></div>' +
+    (page.img ? btn('原图', 'Maximize2', "zoom('" + page.key + "')") : '') + '</div>' +
+    '<div class="bilingual-content">' + chinese + english + '</div>' +
+    '<div class="divider">' + link('关联笔记 · ' + topics[topicIndex], 'BookOpen', 'note/' + topicIndex, 'lite') +
+    '</div>' + questions.map(question => qlink(question)).join('') + '</article>' +
+    '<div class="foot">' + btn('上一页', 'ArrowLeft', 'stepPage(-1)') +
+    '<span class="grow"></span>' +
+    btn('下一页', 'ArrowRight', 'stepPage(1)', 'btn primary') +
+    '</div><details class="source-image"><summary>查看课件原图</summary>' +
+    (page.img ? slideImage(page) : '<div class="row space">' + importButton() + '</div>') +
+    '</details>';
+}
+
+function readPageEnglish() {
+  const page = byKey[st.page];
+  speak([page.extra, ...page.en].filter(Boolean).join(' '));
+}
 const modes={all:'全部 42 题',asked:'课件发问',saved:'我的收藏',p0:'速练 · 10 分钟',p1:'速练 · 30 分钟',p2:'速练 · 90 分钟',...Object.fromEntries(groups.map((g,i)=>['t'+i,topics[i]]))};
 function quizList(mode){
 if(mode.startsWith('p'))return planIds[+mode[1]].map(n=>Q[n-1]);
