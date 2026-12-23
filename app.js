@@ -1,5 +1,4 @@
 
-const courseObjectUrls = new Map();
 
 function reindexPages() {
   for (let index = searchable.length - 1; index >= 0; index--) {
@@ -11,74 +10,18 @@ function reindexPages() {
   }
 }
 
-function importButton() {
-  return btn('导入本地课件', 'FolderOpen', 'chooseCourseFolder()');
-}
-
 function slideImage(page) {
-  if (!page.img) return '';
-  const zoomAction = "zoom('" + page.key + "')";
-  return '<div class="panel sheet"><button onclick="' + zoomAction + '">' +
-    '<img src="' + esc(page.img) + '" alt="' + esc(page.title) + '"></button>' +
-    btn('放大原图', 'Maximize2', zoomAction, 'lite') + '</div>';
+  return '<figure class="slide-preview"><button type="button" aria-label="放大课件原图" onclick="zoom(\'' +
+    page.key + '\')"><img src="' + esc(page.img) + '" alt="' + esc(page.title) +
+    '" loading="lazy" decoding="async"><span class="slide-caption">' +
+    icon('Maximize2') + '点图放大</span></button></figure>';
 }
 
 function questionImage(key) {
   const page = byKey[key];
-  if (!page.img) {
-    return '<div class="hint"><p>此题需要课件原图。可以先练习答题思路，或导入本地课件。</p>' +
-      importButton() + '</div>';
-  }
-  return '<button class="prompt" aria-label="放大题图" onclick="zoom(\'' + key +
-    '\')"><img src="' + esc(page.img) + '" alt="' + esc(page.title) + '"></button>';
-}
-
-function chooseCourseFolder() {
-  const picker = document.createElement('input');
-  picker.type = 'file';
-  picker.webkitdirectory = true;
-  picker.multiple = true;
-  picker.onchange = () => importCourseFolder(Array.from(picker.files));
-  picker.click();
-}
-
-async function importCourseFolder(files) {
-  const homepage = files.find(file => file.name === '复习首页.html');
-  if (!homepage) {
-    toast('请选择解压后包含「复习首页.html」的离线资料文件夹。');
-    return;
-  }
-  const images = new Map();
-  for (const file of files) {
-    const match = file.webkitRelativePath.match(/\/原图\/(\d{2}-\d{3})\.jpg$/i);
-    if (match && byKey[match[1]] && file.type === 'image/jpeg') images.set(match[1], file);
-  }
-  let entries;
-  try {
-    const html = await homepage.text();
-    const payload = html.match(/const \{Q,P,N,notes,vocab,more\}=(.+?);\r?\n/);
-    entries = JSON.parse(payload?.[1] ?? 'null')?.P;
-    if (!Array.isArray(entries) || entries.length !== P.length || !entries.every(
-      page => byKey[page.key] && typeof page.zh === 'string' && typeof page.extra === 'string' &&
-        Array.isArray(page.en) && page.en.every(line => typeof line === 'string')
-    ) || new Set(entries.map(page => page.key)).size !== P.length) {
-      throw new Error('Unexpected course data');
-    }
-  } catch {
-    toast('未识别这份课件资料。请确认选择的是完整离线版。');
-    return;
-  }
-  for (const url of courseObjectUrls.values()) URL.revokeObjectURL(url);
-  courseObjectUrls.clear();
-  for (const page of entries) {
-    const entry = byKey[page.key];
-    const file = images.get(page.key);
-    entry.img = file ? URL.createObjectURL(file) : '';
-    if (entry.img) courseObjectUrls.set(page.key, entry.img);
-  }
-  reindexPages();
-  render();
-  toast('已载入 ' + images.size + ' 张课件原图。');
+  return '<button class="prompt" type="button" aria-label="放大题图" onclick="zoom(\'' + key +
+    '\')"><img src="' + esc(page.img) + '" alt="' + esc(page.title) +
+    '" loading="lazy" decoding="async"></button>';
 }
 
 const $=id=>document.getElementById(id), main=$('main'), dlg=$('dialog'), icon=k=>'<svg class="icon" aria-hidden="true"><use href="#ic'+k+'"/></svg>',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),two=n=>String(n).padStart(2,'0'),option=(v,t,sel)=>'<option value="'+v+'" '+(sel==v?'selected':'')+'>'+esc(t)+'</option>';
@@ -130,7 +73,7 @@ function reader(key) {
   }
   main.innerHTML = head(
     '中英逐页对照',
-    '10 份课件 · 451 页。可按课件、页码或中英文关键词查找。',
+    '10 份课件 · 451 页。按页浏览中英对照，点图放大原页。',
     '<div class="row">' + languages() + bookmark(page.key) + '</div>'
   ) +
     '<div class="row"><select class="grow" aria-label="选择课件" id="course">' +
@@ -170,7 +113,84 @@ if(!keep&&pageQuery.trim()){
 $('pagebody').innerHTML='<div class="panel space">'+results.map(r=>row('page/'+r.key,'<span class="tag soft">'+r.key+'</span>',r.title,(r.zh||r.extra).slice(0,72))).join('')+'</div>';document.querySelector('.title .square').hidden=true;return}
 showPage(x)}
 function stepPage(n){let pos=$('choice').selectedIndex+n;if(pos>=0&&pos<results.length)goto('page/'+results[pos].key);else toast(n===1?'已到最后一页':'已到第一页')}
-function zoom(k){let p=byKey[k];if(!p.img){chooseCourseFolder();return}dlg.className='zoom';dlg.innerHTML='<div class="row"><b class="grow">'+p.key+'　'+esc(p.title)+'</b>'+btn('切换大小','Maximize2','$(\'full\').classList.toggle(\'big\')')+square('X','关闭','dlg.close()')+'</div><img id="full" src="'+p.img+'" onclick="this.classList.toggle(\'big\')" alt="'+esc(p.title)+'">';dlg.showModal();dlg.scrollTop=0}
+const zoomLevels = [1, 1.5, 2, 3, 4];
+
+function zoom(key) {
+  const page = byKey[key];
+  if (!page?.img) return;
+  const caption = esc(page.key + '　' + page.title);
+  dlg.className = 'zoom slide-dialog';
+  dlg.innerHTML = '<div class="slide-toolbar"><b class="slide-title">' + caption + '</b>' +
+    '<div class="row slide-tools">' +
+    '<button type="button" class="square" id="zoom-out" aria-label="缩小">' + icon('Minus') + '</button>' +
+    '<button type="button" class="btn" id="zoom-reset">适合屏幕</button>' +
+    '<button type="button" class="square" id="zoom-in" aria-label="放大">' + icon('Plus') + '</button>' +
+    square('X', '关闭原图', 'dlg.close()') + '</div></div>' +
+    '<div id="slide-viewport" class="slide-viewport" tabindex="0" aria-label="课件原图，可滚动查看">' +
+    '<button id="slide-target" type="button" aria-label="放大图片">' +
+    '<img id="slide-full" src="' + esc(page.img) + '" alt="' + esc(page.title) + '"></button></div>';
+
+  let level = 0;
+  const viewport = $('slide-viewport');
+  const target = $('slide-target');
+  const picture = $('slide-full');
+  const zoomIn = $('zoom-in');
+  const zoomOut = $('zoom-out');
+  const reset = $('zoom-reset');
+
+  function displayZoom(centerX = 0.5, centerY = 0.5) {
+    zoomOut.disabled = level === 0;
+    zoomIn.disabled = level === zoomLevels.length - 1;
+    reset.textContent = level === 0 ? '适合屏幕' : Math.round(100 * zoomLevels[level]) + '%';
+    reset.title = '恢复适合屏幕';
+    target.setAttribute('aria-label', level === 0 ? '放大图片' : '恢复适合屏幕');
+    target.classList.toggle('zoomed', level > 0);
+    if (!picture.naturalWidth) return;
+    const imageRatio = picture.naturalWidth / picture.naturalHeight;
+    const fitWidth = Math.min(viewport.clientWidth, viewport.clientHeight * imageRatio, picture.naturalWidth);
+    target.style.width = Math.floor(fitWidth * zoomLevels[level]) + 'px';
+    if (level === 0) {
+      viewport.scrollTo(0, 0);
+      return;
+    }
+    viewport.scrollTo(
+      target.offsetWidth * centerX - viewport.clientWidth / 2,
+      target.offsetHeight * centerY - viewport.clientHeight / 2
+    );
+  }
+
+  function changeLevel(nextLevel) {
+    const currentX = (viewport.scrollLeft + viewport.clientWidth / 2) / Math.max(target.offsetWidth, viewport.clientWidth);
+    const currentY = (viewport.scrollTop + viewport.clientHeight / 2) / Math.max(target.offsetHeight, viewport.clientHeight);
+    level = nextLevel;
+    displayZoom(currentX, currentY);
+  }
+
+  zoomIn.onclick = () => changeLevel(level + 1);
+  zoomOut.onclick = () => changeLevel(level - 1);
+  reset.onclick = () => changeLevel(0);
+  target.onclick = event => {
+    if (level > 0) {
+      changeLevel(0);
+      return;
+    }
+    const box = target.getBoundingClientRect();
+    const x = event.detail ? (event.clientX - box.left) / box.width : 0.5;
+    const y = event.detail ? (event.clientY - box.top) / box.height : 0.5;
+    level = 2;
+    displayZoom(x, y);
+  };
+  picture.onload = () => displayZoom();
+  picture.onerror = () => {
+    target.disabled = true;
+    viewport.insertAdjacentHTML('beforeend', '<p class="empty">图片暂时无法加载，可以关闭后重试。</p>');
+  };
+  dlg.showModal();
+  displayZoom();
+  const observer = new ResizeObserver(() => displayZoom());
+  observer.observe(viewport);
+  dlg.addEventListener('close', () => observer.disconnect(), {once: true});
+}
 function showPage(page) {
   const questions = Q.filter(question => question.refs.includes(page.key));
   const topicIndex = [0, 1, 1, 2, 2, 2, 2, 3, 4, 5, 6][page.i];
@@ -199,17 +219,14 @@ function showPage(page) {
     '<article class="panel pad text bilingual-article">' +
     '<div class="row bilingual-heading"><div class="grow"><div class="kicker">' + esc(N[page.i]) +
     '　/　第 ' + page.j + ' / ' + coursePages + ' 页</div><h2>' +
-    esc(page.title) + '</h2></div>' +
-    (page.img ? btn('原图', 'Maximize2', "zoom('" + page.key + "')") : '') + '</div>' +
+    esc(page.title) + '</h2></div></div>' + slideImage(page) +
     '<div class="bilingual-content">' + chinese + english + '</div>' +
     '<div class="divider">' + link('关联笔记 · ' + topics[topicIndex], 'BookOpen', 'note/' + topicIndex, 'lite') +
     '</div>' + questions.map(question => qlink(question)).join('') + '</article>' +
     '<div class="foot">' + btn('上一页', 'ArrowLeft', 'stepPage(-1)') +
     '<span class="grow"></span>' +
     btn('下一页', 'ArrowRight', 'stepPage(1)', 'btn primary') +
-    '</div><details class="source-image"><summary>查看课件原图</summary>' +
-    (page.img ? slideImage(page) : '<div class="row space">' + importButton() + '</div>') +
-    '</details>';
+    '</div>';
 }
 
 function readPageEnglish() {

@@ -708,7 +708,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General introduction, inspection and retrofitting  of traditional Chinese timber structures  1  Xiaobin Song Tongji University"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-001.jpg"
     },
     {
       "i": 1,
@@ -720,7 +720,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Chinese traditional structures of different times"
       ],
       "extra": "The map places the architectural examples in their regional context.",
-      "img": ""
+      "img": "slides/01-002.jpg"
     },
     {
       "i": 1,
@@ -732,7 +732,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Xi’an  Beijing, timber  Nanjing, masonry  Nanning, timber  Tibet, earth  Shaanxi, earth  Fujian, stone  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-003.jpg"
     },
     {
       "i": 1,
@@ -744,7 +744,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Xia, Shang, Chou Dynasties 2200-1766 – 1100-221 B.C.E  Warring states period 403 - 221 B.C.E.  Earth square foundations, boarded earthen walls, wood pillar resting on stone base, curved roof, squared courtyard, squared city planning  Hemudu site Boarded earth walls  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-004.jpg"
     },
     {
       "i": 1,
@@ -756,7 +756,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Qin Dynasty 221 - 206 B.C.E.  Started to build large palaces, “efang palace, 500 feet wide, about 150 meters long, burned down in 3 months”, luxury buildings, with copper and jewelry decorations. Mud-brick constructions.  Example: the great wall, as defense against northern nomadic invasion  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-005.jpg"
     },
     {
       "i": 1,
@@ -768,7 +768,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Han Dynasty 206 B.C.E – 220 C.E.  Chinese traditional structures of different times  Built cities of 30 kilometers in circumference, surrounded by rivers, gates connected to stone bridges of 18 meters long. Chang’an city (Xi’an city) had 6 palaces, 9 markets, 8 streets, multi-story timber buildings of 150 meters tall for religious purposes."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-006.jpg"
     },
     {
       "i": 1,
@@ -780,7 +780,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Six Dynasties 220 – 581  Built palaces, Imperial Ancestral Temples, towers, pavilions of more than 100 meters high, imperial hunting ground, Buddhist pagodas, rock caves  Example: Yungang rock caves, Shanxi prov.  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-007.jpg"
     },
     {
       "i": 1,
@@ -792,7 +792,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Sui and Tang Dynasties 581– 907  Built new cities (9 kilo wide), residential buildings based on rankings, less than 5 bays, Buddha, Taoism buildings prospered, turned from timber frames to masonry and stones  Imperial palace  City gates  Chang’an city rendering  Chinese traditional structures of different times  Justinian the Great, 527-565, Louis the Child, 899-911"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-008.jpg"
     },
     {
       "i": 1,
@@ -804,7 +804,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Five Dynasties, Song, Liao, Chin 907 – 1234  Du’le temple, Guan’yin pavallion Ying’xian pagoda  Chinese traditional structures of different times  Frederick II, Holy Roman Emperor, 1212-1250"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-009.jpg"
     },
     {
       "i": 1,
@@ -816,7 +816,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Five Dynasties, Song, Liao, Chin 907 – 1234  Examples in Fujian province  Fujian vernacular buildings  Chinese traditional structures of different times  Frederick II, Holy Roman Emperor, 1212-1250"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-010.jpg"
     },
     {
       "i": 1,
@@ -828,7 +828,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Yuan, Ming, Ching dynasties 1279- 1368-1644– 1912  Beijing as capital city  Beijing city planning  Chinese traditional structures of different times  Charles IV, 1347-1378, Ferdinand III, 1637-1657"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-011.jpg"
     },
     {
       "i": 1,
@@ -840,7 +840,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Yuan, Ming, Ching dynasties 1279- 1368-1644– 1912  More examples: stone archways  Stone archway Wood archway  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-012.jpg"
     },
     {
       "i": 1,
@@ -852,7 +852,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Yuan, Ming, Ching dynasties 1279- 1368-1644– 1912  More examples: residential buildings  Masonry residence Timber-masonry residence  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-013.jpg"
     },
     {
       "i": 1,
@@ -864,7 +864,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Yuan, Ming, Ch’ing dynasties 1279- 1368-1644– 1912  More examples: Chinese timber arch bridges (Fujian province)  Fujian Wanan Timber Arch Lounge Bridge  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-014.jpg"
     },
     {
       "i": 1,
@@ -876,7 +876,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Republic of China 1912 – 1949  Wood-masonry mixed styles, concrete frames, steel frames, etc.  Lane buildings, Shanghai Shikumen buildings, Shanghai  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-015.jpg"
     },
     {
       "i": 1,
@@ -888,7 +888,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Republic of China 1912 – 1949  Wood-masonry mixed styles, concrete frames, steel frames, etc.  Concrete framed buildign, Shanghai Shanghai bound 8, steel mixed frame  Chinese traditional structures of different times"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-016.jpg"
     },
     {
       "i": 1,
@@ -900,7 +900,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Two factors influencing the traditional Chinese structures • Structural technologies and development based on  construction materials • Inclination based on environmental philosophy  General features of Chinese traditional structures  Cathedral of Santa Maria Assunta Cathedral of Saint Peter Medieval residential buildings"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-017.jpg"
     },
     {
       "i": 1,
@@ -912,7 +912,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Inclination based on environmental philosophy • Not seeking for eternity, following the law of metabolism and  natural birth-death • Happy with timber structures and not looking for alternatives • More rebuilding than retrofitting (changes of dynasties) • Hindered by morals of frugality, consider innovative and  sumptuous constructions as manner of irreverent • Emphasizing rules and regulations • Overlooking education and documentation  Carpenter apprentice  General features of Chinese traditional structures"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-018.jpg"
     },
     {
       "i": 1,
@@ -924,7 +924,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Structural technologies and development based on  construction materials • Timber as predominant construction material (stone  counterpart)  “Explore the strength of wood for practical application and add  aesthetic values”  Crescent beam  Shuttle shaped column  General features of Chinese traditional structures"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-019.jpg"
     },
     {
       "i": 1,
@@ -936,7 +936,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Structural technologies and development based on  construction materials • Distinct external contour: few stone structures, for 2 reasons • Lack of understanding of stone, treat it like wood, most  vanished • Low quality mortar, made from limestone, used as adhesive  rather than cushion  Unleveled contact can cause fracture of stone  General features of Chinese traditional structures"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-020.jpg"
     },
     {
       "i": 1,
@@ -948,7 +948,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Landforms of China  (m)  Himalayas  Mt. Everest  Tibetan Plateau Hengduan  mountains  Sichuan basin  Middle/lower reaches of Yangtze river  Pacific ocean  West East  Commonly used structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-021.jpg"
     },
     {
       "i": 1,
@@ -960,7 +960,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Chinese typical weather conditions  Hengduan mountains  Monsoon  North-east China  Northern China  Southern China  Commonly used structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-022.jpg"
     },
     {
       "i": 1,
@@ -972,7 +972,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Typical timber structure styles  Log cabin style  Beam&Column frame style  Ganlan style  Commonly used structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-023.jpg"
     },
     {
       "i": 1,
@@ -984,7 +984,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Beam and column frame styles • Tai-liang style • Chuan-dou style  Commonly used structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-024.jpg"
     },
     {
       "i": 1,
@@ -996,7 +996,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Crescent beams  Lan’e (architrave)  Beam and column frame styles • Tai-liang style: big columns, far spaced, more used in  palaces  Commonly used structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-025.jpg"
     },
     {
       "i": 1,
@@ -1008,7 +1008,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Beam and column frame styles • Tai-liang style: big columns, far spaced  Commonly used structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-026.jpg"
     },
     {
       "i": 1,
@@ -1020,7 +1020,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Beam and column frame styles • Chuan-dou style: more used in residential buildings  Commonly used structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-027.jpg"
     },
     {
       "i": 1,
@@ -1032,7 +1032,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Beam and column frame styles • Chuan-dou style: smaller columns, closely spaced, more  used in residential buildings  Commonly used structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-028.jpg"
     },
     {
       "i": 1,
@@ -1044,7 +1044,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Commonly used structural configurations  Beam and column frame styles • Chuan-dou style: frame infill, mixed  Mixed: masonry and wood panels"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-029.jpg"
     },
     {
       "i": 1,
@@ -1056,7 +1056,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Commonly used wood species • Chinese fir: low stiffness, fast-grow • Chinese pine: stiff and versatile • Nanmu: high quality and expensive • Others: beech, cedar wood, cinnamon stem, available in small  sizes  Fir Pine Nanmu  Commonly used wood in Chinese timber structures"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-030.jpg"
     },
     {
       "i": 1,
@@ -1068,7 +1068,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Material properties: nanmu>fir>pine  Tension//grain Comp//grain Shear Tension⊥grain Comp.⊥grain  ⊥  Commonly used wood in Chinese timber structures"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-031.jpg"
     },
     {
       "i": 1,
@@ -1080,7 +1080,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Material properties: nanmu>fir>pine  Property description Replicates Mean/Mpa Std/Mpa COV M.C.  E  // 9 15207 1679 11.0% 25.2% Radial 8 1977 240.6 12.2% 26.0% Tangential 7 1450 120.7 8.3% 26.8%  Comp  // 9 50.44 4.1 8.0% 25.2% Radial 8 9.35 0.9 9.9% 25.7% Tangential 8 8.96 0.9 10.2% 26.4%  Tension  // 12 101.99 19.8 19.4% 26.1% Radial 9 3.53 0.62 17.5% 25.8% Tangential 9 2.83 0.38 13.5% 26.2%  Shear Radial 9 10.32 0.57 5.6% 25.9% Tangential 9 11.71 0.59 5.0% 27.2%  Tested mechanical properties of African rosewood used in a Chinese project  Commonly used wood in Chinese timber structures"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-032.jpg"
     },
     {
       "i": 1,
@@ -1092,7 +1092,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Elastoplastic stress-strain with damages  Plastic deformation  Hardening  Softening  Dmage model  Tensile  Compressi  Longitudinal (1) Radial (2)  Tangential (3)  Modeling of wood properties"
       ],
       "extra": "Wood is orthotropic. Its longitudinal, radial and tangential responses differ.",
-      "img": ""
+      "img": "slides/01-033.jpg"
     },
     {
       "i": 1,
@@ -1104,7 +1104,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Elastoplastic stress-strain with damages • Damage initiation and evolution  0A E A Cross-section  Knots  Effective  stress  Cauchy’s  Modeling of wood properties"
       ],
       "extra": "Damage reduces the effective load-bearing area and changes stiffness.",
-      "img": ""
+      "img": "slides/01-034.jpg"
     },
     {
       "i": 1,
@@ -1116,7 +1116,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Elastoplastic stress-strain with  damages • Damage initiation and evolution  E A Cross-section  Effective stress Cauchy’s stress  1 exp ( =1, 2, 3) i  1 exp 1 d A B F  Stress  Strain O  Damage initiation  unloading  Modeling of wood properties"
       ],
       "extra": "The unloading slope falls as damage develops.",
-      "img": ""
+      "img": "slides/01-035.jpg"
     },
     {
       "i": 1,
@@ -1128,7 +1128,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Commonly used timber connections • Mortise-tenon connections: beam-to-column  Straight mortise-tenon joints Dove-tail mortise-tenon joints  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-036.jpg"
     },
     {
       "i": 1,
@@ -1140,7 +1140,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of mortise-tenon joints: straight tenon joints • Experimental studies: test set up  In-plane bending tests Out-of-plane bending tests  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-037.jpg"
     },
     {
       "i": 1,
@@ -1152,7 +1152,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of mortise-tenon joints: straight tenon joints • Experimental studies: failure modes  Tenon fracture Tenon splitting Flexural failure of wood pegs  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-038.jpg"
     },
     {
       "i": 1,
@@ -1164,7 +1164,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of mortise-tenon joints: straight tenon joints • Experimental studies: moment-θ curves  In-plane Out-of-plane  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-039.jpg"
     },
     {
       "i": 1,
@@ -1176,7 +1176,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of dou-gong joints • Dou-gong on top of peripheral columns • Supporting (lever principle) overhanging eave purlines by “ang” (昂)  Ang  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-040.jpg"
     },
     {
       "i": 1,
@@ -1188,7 +1188,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of dou-gong joints • Dou-gong on top of peripheral columns: configuration  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-041.jpg"
     },
     {
       "i": 1,
@@ -1200,7 +1200,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of dou-gong joints: experimental study • Test setup  Without angs  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-042.jpg"
     },
     {
       "i": 1,
@@ -1212,7 +1212,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of dou-gong joints: experimental study • Failure modes  Vertical loading  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-043.jpg"
     },
     {
       "i": 1,
@@ -1224,7 +1224,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of dou-gong joints: experimental study • Results  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-044.jpg"
     },
     {
       "i": 1,
@@ -1236,7 +1236,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of dou-gong joint assembly: experimental study • Configurations  Individual dou-gong Dou-gong assembly  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-045.jpg"
     },
     {
       "i": 1,
@@ -1248,7 +1248,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Behavior of dou-gong joint assembly: experimental study • Failure modes: lateral loading with higher vertical loading D1  Structural behavior of timber connections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-046.jpg"
     },
     {
       "i": 1,
@@ -1260,7 +1260,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Configuration of timber beam-column frames • Double-layered panel infill with or without window opening  Structural behavior of timber frames"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-047.jpg"
     },
     {
       "i": 1,
@@ -1272,7 +1272,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Configuration of timber beam-column frames • Double-layered panel infill with or without window opening  Structural behavior of timber frames"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-048.jpg"
     },
     {
       "i": 1,
@@ -1284,7 +1284,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Configuration of timber beam-column frames • One bare frame, one infilled with opening and a third with no opening  (a) Column base failure (b) Tenon fracture (c) Mortise splitting  (d) Cover beam crushing (e) Infill panel tilting  (f) Panels falling off  Typical damages  Structural behavior of timber frames"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-049.jpg"
     },
     {
       "i": 1,
@@ -1296,7 +1296,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General hysteretic model for timber joints and frames  Force / Displacement  |  A general load-displacement hysteretic model  Parameter* Unit Description  d0 mm Elastic limit displacement f0 kN Elastic limit force k0 kN/mm Initial elastic stiffness, k0=d0/f0  End displacement of a continuous and differentiable  segment f1 kN Force corresponding to d1  k1 kN/mm Tangent stiffness pre-the  second point d2 mm Displacement of the third point f2 kN Force corresponding to d2 d3 mm Ultimate displacement f3 kN Ultimate force"
       ],
       "extra": "The initial slope of a force–displacement curve gives stiffness. The area inside a full loop represents energy dissipated in that cycle.",
-      "img": ""
+      "img": "slides/01-050.jpg"
     },
     {
       "i": 1,
@@ -1308,7 +1308,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General hysteretic model for timber joints and frames  Load (kN)  Displacement (mm)  Numerical Experimental  Numerical Experimental Slippage between  beam layers  A general load-displacement hysteretic model"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-051.jpg"
     },
     {
       "i": 1,
@@ -1320,7 +1320,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General hysteretic model for timber joints and frames  Load (kN)  Displacement (mm)  Frame 1  Numerical Experimental  Pattern Ⅱ unloading  Frame 2  Frame 3  A general load-displacement hysteretic model"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-052.jpg"
     },
     {
       "i": 1,
@@ -1332,7 +1332,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Plane layout  Square Octagonal Hexagonal  Timber Masonry  Typical structural configurations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-053.jpg"
     },
     {
       "i": 1,
@@ -1344,7 +1344,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Column raise-up and leaning inward  Without Improved lateral stability  Seismic resisting mechanisms"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-054.jpg"
     },
     {
       "i": 1,
@@ -1356,7 +1356,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Vibration isolation by dou-gong layer  Dou-gong layer  Seismic resisting mechanisms"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-055.jpg"
     },
     {
       "i": 1,
@@ -1368,7 +1368,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Vibration isolation by dou-gong layer  Friction and clamping forces  mass  Seismic resisting mechanisms"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-056.jpg"
     },
     {
       "i": 1,
@@ -1380,7 +1380,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Vibration isolation by stone column base (floating base)  Rocking effect  mass  Friction  Point of rotation  Gravity  center  Seismic resisting mechanisms"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-057.jpg"
     },
     {
       "i": 1,
@@ -1392,7 +1392,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Lateral and torsional resistance by infilled walls  Masonry wall of Yingxian pagoda  Seismic resisting mechanisms  Timber wall of Baoshan pagoda"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-058.jpg"
     },
     {
       "i": 1,
@@ -1404,7 +1404,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Typical damages  “Inclination and torsion deemed as the two major risks of Yingxian  pagoda”  Torsional deformation of Yingxian Pagoda Perpendicular to grain compression  Seismic resisting mechanisms"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-059.jpg"
     },
     {
       "i": 1,
@@ -1416,7 +1416,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Frequently used test types • Ambient vibration tests • Vibration induced by wind, traffic, operational use. • Economical, non-destructive, fast and easy to conduct. • Low signal to noise ratio. • Forced vibration • Vibration induced by external force • Effective in obtaining accurate estimation of higher modes • Expensive, time consuming to conduct and often require special permissions • Shake table tests  Dynamic testing and modeling"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-060.jpg"
     },
     {
       "i": 1,
@@ -1428,7 +1428,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Common procedures  Accelerometers  Spectrum analyzer  Frequency, damping…  Dynamic testing and modeling"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-061.jpg"
     },
     {
       "i": 1,
@@ -1440,7 +1440,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Test results of traditional timber structures • Ambient vibration tests (Yingxian pagoda)  Source Direction  Natural frequency (Hz)  Damping 1st 2rd 3rd torsion  Li Tieying  (2004)  Noth east 0.64 1.76 3.08 0.68 0.05 North west 0.64 1.76 3.08  Wen Ruizhi  (2006)  South north 0.62 1.75  East west 0.64 1.75  Che Ailan  South north 0.6 1.66 2.93  East west 0.6 1.66 2.93  Instit. Cult.  South north 0.64 1.71 2.78 0.07 East west 0.64 1.71 2.83  Dynamic testing and modeling"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-062.jpg"
     },
     {
       "i": 1,
@@ -1452,7 +1452,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Model information  Variables S. law S. factor remarks  σ/MOE Sσ=SE 1 material  l Sl 1/5 dimension  a Sa 2 table capacity  g Sg 1 gravity  X  Y  Z  7350 6700 5250  40300  Story Floor Balcony Eave Roof Sum  2nd 2118 293 2071 4482  3rd 1422 280 829 2531  4th 1361 267 794 2423  5th 1219 254 760 2233  6th 1134 241 725 2101  7th 1052 228 690 1971  Roof 1607  finial 200  Added mass Total 17458  Dynamic testing and modeling"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-063.jpg"
     },
     {
       "i": 1,
@@ -1464,7 +1464,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Model information  1st story 2nd story  Dou-gong connections peripheral columns  Dynamic testing and modeling  Model details"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-064.jpg"
     },
     {
       "i": 1,
@@ -1476,7 +1476,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Visible damages  Compression damage of cap blocks Pull-out of mortise-tenon joints  Dynamic testing and modeling"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-065.jpg"
     },
     {
       "i": 1,
@@ -1488,7 +1488,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Visible damages  Inter-story shear and drift hysteric curves Influence of input intensity on  detected frequencies  Dynamic testing and modeling"
       ],
       "extra": "The identified frequencies fall as the input intensity increases in these tests.",
-      "img": ""
+      "img": "slides/01-066.jpg"
     },
     {
       "i": 1,
@@ -1500,7 +1500,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Modeling of traditional timber structures  Chen et al.  Dynamic testing and modeling"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-067.jpg"
     },
     {
       "i": 1,
@@ -1512,7 +1512,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Modeling of traditional timber structures  Wu et al.  Dynamic testing and modeling"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-068.jpg"
     },
     {
       "i": 1,
@@ -1524,7 +1524,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Residential buildings  Dynamic testing and modeling  Living room  Kitchen and dinning room  Bedroom2 Bedroom1 Masonry gable wall  Timber board wall  1:2 scaled timber-masonry traditional residential building model"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-069.jpg"
     },
     {
       "i": 1,
@@ -1536,7 +1536,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Residential buildings  Dynamic testing and modeling  Structural responses under 8-degree rarely met earthquake"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-070.jpg"
     },
     {
       "i": 1,
@@ -1548,7 +1548,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Residential buildings  Dynamic testing and modeling  Masonry wall tilting  Wood pin squeezing Joint cracking Masonry wall crushing Column cracking  Floor panel bending Window hinge breaking"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-071.jpg"
     },
     {
       "i": 1,
@@ -1560,7 +1560,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Roof ridge  Roof eave  First floor  Column foot  Residential buildings  Dynamic testing and modeling  X  Y  Inter-story drift  Shanghai artificial  wave 2  El Centro  wave  Wenchuan"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-072.jpg"
     },
     {
       "i": 1,
@@ -1572,7 +1572,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Construction monitoring of a timber pagoda  Construction monitoring of a tang-style timber pagoda"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-073.jpg"
     },
     {
       "i": 1,
@@ -1584,7 +1584,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Timber wall with an  opening (window)  Handrail  Heavy tile  Floor panel  Construction monitoring of a timber pagoda  Construction monitoring of a tang-style timber pagoda"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-074.jpg"
     },
     {
       "i": 1,
@@ -1596,7 +1596,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Frequency (Hz)  Date  External component installation from 1st story to 7th story  Core frame installed  Long holiday break  Floor slab installation  of 3rd to 7th story  Pagoda top  installation  Timber wall installation  Tile cladding  on top roof  Tile cladding from 6th to 2nd story  Frequency  Damping ratio (%)  Damping  Construction monitoring of a timber pagoda  Construction monitoring of a tang-style timber pagoda"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-075.jpg"
     },
     {
       "i": 1,
@@ -1608,7 +1608,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Xiaobin Song, Professor of Structural Engineering, Tongji University. End of lecture."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/01-076.jpg"
     },
     {
       "i": 2,
@@ -1620,7 +1620,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Inspection and appraisal of Chinese traditional  timber structures Inspection and appraisal of Chinese traditional  timber structures  Xiaobin Song Tongji University"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-001.jpg"
     },
     {
       "i": 2,
@@ -1632,7 +1632,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General introduction  The consequence of failure to maintenance • The appearance of the structure may deteriorate. • There may be deformation or cracking, causing concern to users or  people in the vicinity. • Costly or extensive work may be required at a later date, or premature replacement may be needed. • The load-carrying capacity reduction and consequent risk of failure. • The structure may become unsafe for both the user and people in the vicinity. • The structure may be reduced in value."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-002.jpg"
     },
     {
       "i": 2,
@@ -1644,7 +1644,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General introduction  The main reasons for maintenance and inspection • to control the functional requirements and provide assurance that the  structure is safe and fit for its designated use • to identify actual and potential sources of trouble and misuse and to  prevent serious deterioration and failure, consequently increasing the  service life • to monitor the influence of the environment that can considerably  diminish the life expectancy of existing structures • to provide feedback of information for designers, constructors and  owners on the factors governing maintenance problems • to provide information on which decisions concerning preventive  measures and work can be made"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-003.jpg"
     },
     {
       "i": 2,
@@ -1656,7 +1656,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General introduction  According to FEMA • Establish fitness for intended or existing use • Typically because of planned renovations or pre-purchase • Sometimes because of deterioration of framing, structural damage or  failure • Post-disaster evaluation • Typical need: Determine deficiencies that require upgrade"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-004.jpg"
     },
     {
       "i": 2,
@@ -1668,7 +1668,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General introduction • According to Chinese Code (e.g. DG/TJ08-79-2008) • Noticeable damage, inclination or other due to improper use or aging • Load bearing members develop noticeable structural cracking,  deformation, corrosion • Neighboring construction may develop detrimental effect • Renovation, expansion, relocation , or change of functions or service  environment • Needs from protection of historical constructions • Disagreement on safety of existing buildings • Report of safety issues from service • Post-disaster evaluation • Reaching the end of the design service life and intended for further use"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-005.jpg"
     },
     {
       "i": 2,
@@ -1680,7 +1680,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General introduction • SEI/ASCE 11, Guideline for Structural Condition Assessment of Existing  Buildings • SEI/ASCE 30, Guideline for Condition Assessment of the Building  Envelope • ASTM E2018, Standard Guide for Property Condition Assessments:  Baseline Proper Condition Assessment Process • GB 55021-2021, General code for assessment and rehabilitation of  existing buildings • GB 50292-2015, Standard for appraisal of reliability of civil buildings • DG/TJ08-79-2008, Code for inspection and appraisal of existing  buildings"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-006.jpg"
     },
     {
       "i": 2,
@@ -1692,7 +1692,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General introduction-procedures • Step 1: collect information, field survey (first walk-through) • Step 2: set up inspection plan • Step 3: field inspection (second walk-through) • Step 4: data analysis, structural analysis (when necessary) • Step 5: third walk-through for missing data (if any) • Step 6: prepare assessment report • Step 7: reviewing by authorities or agencies (where applies) • Step 8: issue the assessment report  ------DG/TJ08-79-2008, Code for inspection and appraisal of existing buildings"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-007.jpg"
     },
     {
       "i": 2,
@@ -1704,7 +1704,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For building deformation • Specifications for building deformation measurement JGJ/T 8-97 • Settlement, tile and distortion are important indices for safety assessment of existing buildings. • The deflections of buildings in field should be determined by means of geodesic  levelling techniques by measuring the depression of the benchmarks situated on  the building base level • Wall verticality measurement can be obtained directly and rapidly using an electronic spirit level  Digital Theodolite"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-008.jpg"
     },
     {
       "i": 2,
@@ -1716,7 +1716,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For concrete structures • Visual survey to detect • Sagging • Cracking • Spalling • Creep • Efflorescence"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-009.jpg"
     },
     {
       "i": 2,
@@ -1728,7 +1728,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For concrete structures • Technical specification for inspecting of concrete compressive  strength by rebound method JGJ/T 23-2011 • Rebound Hammer test is a Non-destructive testing method of concrete which provide a  convenient and rapid indication of the compressive strength of the concrete"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-010.jpg"
     },
     {
       "i": 2,
@@ -1740,7 +1740,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For concrete structures • Technical specification detecting strength of concrete by ultrasonic-  rebound combined method CECS 02 2005 • Ultrasonic testing of concrete or ultrasonic pulse velocity test on concrete is a non-  destructive test to assess the homogeneity and integrity of concrete. With this ultrasonic  test on concrete, following can be assessed: • Qualitative assessment of strength of  concrete, its gradation in different locations  of structural members and plotting the same. • Any discontinuity in cross section like cracks,  cover concrete delamination etc. • Depth of surface cracks."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-011.jpg"
     },
     {
       "i": 2,
@@ -1752,7 +1752,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For concrete structures • Technical specification testing concrete strength with drilled core  CECS 03 88 • This test method provides standardized procedures for obtaining and testing  specimens to determine the compressive, splitting tensile, and flexural strength of  in-place concrete. • Generally, test specimens are obtained when doubt  exists about the in-place concrete quality due  either to low strength test results during  construction or signs of distress in the structure.  Another use of this method is to provide strength  information on older structures. • This test method is not applicable to cores from sh  otcrete"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-012.jpg"
     },
     {
       "i": 2,
@@ -1764,7 +1764,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For concrete structures • Finding rebars: Technical standard for test of reinforcing steel bar in  concrete JGJ/T 152-2019 • Pachometers, cover meters, rebar locators • Generate magnetic field • Rebars affect magnetic field and are detected • Either size (if cover known) or cover, not both • X-ray and gamma-ray radiography • Emissions help locate rebars • Gamma-rays can find concrete voids, determine  bar size • Not effective for concrete > 12” thick, plus  health hazard"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-013.jpg"
     },
     {
       "i": 2,
@@ -1776,7 +1776,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For steel structures • Method for manual ultrasonic testing and classification of testing  method for ferritic steel welds GB/T 11345-1989 • Radiographic testing (RT) makes use of X- rays or gamma rays and usually is suitable for testing welded joints that can be accessed from both sides to detect porosity, inclusions, cracks, and voids in weld interiors • Ultrasonic testing (UT) makes use of mechanical vibrations similar to sound waves but of higher frequency and can be used on ferrous and nonferrous materials and often is suited for testing thicker sections accessible from one side only. In general, it can detect finer linear or planar defects than can RT."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-014.jpg"
     },
     {
       "i": 2,
@@ -1788,7 +1788,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For masonry structures • Technical standard for site testing of engineering GB/T 50315-2000 • Technical specification for testing compressive strength of masonry  mortar by penetration resistance method JGJ/T 136-2001 • Flatjack Method for modulus of elasticity and compressive strength • Masonry bed joint shear strength measured in situ is used to obtain the overall  strength of a masonry shear wall"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-015.jpg"
     },
     {
       "i": 2,
@@ -1800,7 +1800,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For timber structures • Methods based on resistivity • Four-point electrical resistivity method for the early detection of the presence,  location and extent of wood decay and hollows in living acacia trees： • Electrical resistivity tomography: a method to determine the spatial distribution of  electric resistivity non-destructively in trees, results mainly correlate with ion and  moisture content of the wood and to a lesser degree, wood temperature."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-016.jpg"
     },
     {
       "i": 2,
@@ -1812,7 +1812,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For timber structures • Methods based on sound/stress/radiation wave • ArborSonic Tomography measures the speed at which a sonic pulse travels through a  tree from various points. The sonic pulse is generated by contact with pins with a  digital hammer, around the tree’s circumference. • A computerized tomography (CT) scan combines a series of X-ray images taken from  different angles around wood and create cross-sectional images • MRI, a non-invasive imaging technology that produces three dimensional detailed  anatomical images"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-017.jpg"
     },
     {
       "i": 2,
@@ -1824,7 +1824,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For timber structures • Methods based on mechanical properties • The resistograph is an instrument that detects decay and cavities in trees and timber.  Through resistograph technology, an arborist is able to detect wood decay, stages of  rot, hollow areas, cracks and ring structure. The resistograph is an ideal device for  estimating tree stability and longevity. The resistograph is based on a drilling  resistance measuring method developed by Frank Rinn in Heidelberg, Germany."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-018.jpg"
     },
     {
       "i": 2,
@@ -1836,7 +1836,7 @@ const { Q, P, N, notes, vocab, more } = {
         "General inspection methods  For foundation piles • Technical code for testing of building foundation piles JGJ 106-2003 • There are several forms of the lateral load test, but the most common and  convenient is that which involves the jacking of one pile against one or more other  piles. • The Pile Echo Tester permits assessment of a large number of deep foundations quic  kly and accurately, and the majority of sites can be tested in a single day."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-019.jpg"
     },
     {
       "i": 2,
@@ -1848,7 +1848,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Target reliability index • The yearly failure probability of building structures corresponding to the target  reliability index is smaller than the yearly death rate of most accidents. For  example, for target reliability index β =3.7, the yearly failure probability  Pfy=2.0×10-6, and β =3.2 the yearly failure probability Pfy=1.37×10-5 • The target reliability index should be determined based on the target service  period, possible consequence of failure and the social economics, etc.  Accident Yearly death rate Accident Yearly death rate Accident Yearly death rate Racing 5×10-3 Fire 2×10-5 Lightning strike 5×10-7  Plane crash 1×10-5 Car accident 2.5×10-4 Drowning 3×10-5  Electricity shock 6×10-6 Hurricane 4×10-7"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-020.jpg"
     },
     {
       "i": 2,
@@ -1860,7 +1860,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Target reliability index • In China, the target reliability index can be taken as 2.7, 3.2, 3.7 and 4.2 based on the  consequence of structural failure. For ultimate limit state, the reliability index of design is  comparable with the ISO13822 suggestion. For safety analysis of existing structures, the  same reliability index as design can be used.  Limit state Target reliability  index [β] Reference period  Service limit state reversible 0 Entire target service period irreversible 1.5 Entire target service period  Fatigue detectable 2.3 Entire target service period undetectable 3.1 Entire target service period  Ultimate limit  state  Minor consequence 2.3 10 years Small consequence 3.1 10 years Normal consequence 3.8 10 years Serious consequence 4.3 10 years  Table 1 Suggest target reliability index of existing structures by ISO13822"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-021.jpg"
     },
     {
       "i": 2,
@@ -1872,7 +1872,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Load and seismic action adjustment • Within the target service period T1 of an existing structure，the probability distribution function FQT1(x) of the maximum live load QT1can be expressed as  thus the live load can be adjusted based on the target service period • If the occurrence of earthquakes can be described by the Poisson’s distribution, then the probability of exceedance can be described by the yearly probability of occurrence λ(I≥i) and the target service period T as  where PT(I≥i) is the probability of exceedance of the seismic intensity I≥i, and λ(I≥i) is the yearly probability of occurrence of I≥i • Express the seismic intensity I by the period of recurrence x as (approximately) • Assume the same probability of exceedance PT , the period of recurrence x can then be taken as the target service period T, and the seismic intensity I can be obtained easily"
       ],
       "extra": "Under the Poisson model, the probability of exceedance increases with the target service period at a fixed annual rate.",
-      "img": ""
+      "img": "slides/02-022.jpg"
     },
     {
       "i": 2,
@@ -1884,7 +1884,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Load and seismic action adjustment  Target service (Year) 10 15 20 25 30 40 50 60 70 80 7 degree 5.89 6.13 6.36 6.5 6.64 6.84 7 7.13 7.23 7.33 8 degree 6.89 7.13 7.36 7.5 7.64 7.84 8 8.13 8.23 8.33 9 degree 7.89 8.13 8.36 8.5 8.64 8.84 9 9.13 9.23 9.33  Table 2 Intensity of seismic fortification with different target service period  Target service (Year) 10 15 20 25 30 40 50 60 70 80 7 degree freq. 0.036 0.046 0.055 0.061 0.066 0.074 0.080 0.090 0.099 0.107 7 degree rare — 0.343 0.378 0.413 0.463 0.500 0.552 0.596 0.636 8 degree freq. 0.071 0.09 0.109 0.121 0.132 0.148 0.160 0.180 0.197 0.212 8 degree rare 0.399 0.507 0.614 0.677 0.740 0.830 0.900 0.963 1.017 1.064 9 degree freq. 0.142 0.18 0.218 0.241 0.263 0.295 0.320 0.340 0.357 0.372 9 degree rare 0.621 0.788 0.955 1.053 1.151 1.291 1.400 1.463 1.517 1.564  Table 3 Maximum coefficient of transverse seismic with different target service period"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-023.jpg"
     },
     {
       "i": 2,
@@ -1896,7 +1896,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Resistance of members of existing structures • For existing structures, the uncertainty of the material and geometric  properties can be ignored, and thus the member resistance only needs  to account for the influence of the uncertainty in the calculation method  where the resistance Rp can be determined as of new structures, and  Type of members Load state μΩp δΩp  Timber members  Axial tension 1.00 0.05  Axial compression 1.00 0.05  Bending 1.00 0.05  Parallel to grain shear 0.97 0.08  Table 4 Statistic properties of the uncertainty of member resistance Ωp"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-024.jpg"
     },
     {
       "i": 2,
@@ -1908,7 +1908,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Resistance of members of existing structures • Assume that the member resistance of existing structures follows the  truncated distribution, then after the proof load QPL，the probability  distribution function of the resistance can be expressed as • The service history can be used as a proof that the member resistance is  larger than the maximum load effect ever applied onto the member, thus  the probability distribution function of the resistance at appraisal can be  expressed as"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-025.jpg"
     },
     {
       "i": 2,
@@ -1920,7 +1920,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Resistance of members of existing structures • Due to the complexity of the environmental actions, the member  resistance R(t) of existing structures is time-dependent and random in  nature, i.e., R(t) is a random process • So far there has not been a appropriate model to describe the random  process R(t)"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-026.jpg"
     },
     {
       "i": 2,
@@ -1932,7 +1932,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Adjustment of load and resistance coefficients • For the dead and live load combination, the problem is how to minimize the error between the reliability index corresponding to the limit state function and the prescribed reliability index • Knowing the target service period, the target reliability index, the mean and standard deviation of the load effect and the coefficient of variation of the resistance, the mean of the resistance can be determined by the design point method with the limit state function  cos"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-027.jpg"
     },
     {
       "i": 2,
@@ -1944,7 +1944,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Adjustment of load and resistance coefficients • Determine Rij  * from the statistic parameters μR/ Rij *  Type of members Load state μR/Rij  Timber members Axial compression 1.00 0.05 Bending 1.00 0.05 • Knowing γG and γQ , the coefficient of resistance γRi can be determined by the least square method • The load coefficient does not change noticeably with the target service period, thus the mean values can be used for the reliability index  Type of members γRi  T=10（year） 20 30 40 50 60 70 80 90 100  Timber members  Axial compression 1.184 1.16 1.148 1.14 1.135 1.131 1.128 1.125 1.123 1.121  Bending 1.184 1.16 1.148 1.14 1.135 1.131 1.128 1.125 1.123 1.121  β T=10（year） 20 30 40 50 60 70 80 90 100  Axial compression 1.139 3.1 3.2 3.26 3.29 3.32 3.35 3.37 3.38 3.4 3.41  Bending 1.139 3.1 3.2 3.26 3.29 3.32 3.35 3.37 3.38 3.4 3.41"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-028.jpg"
     },
     {
       "i": 2,
@@ -1956,7 +1956,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Adjustment of load and resistance coefficients • Obtain the error corresponding to different combinations of γG and γQ  and choose the set that leads to the minimum error (γG =1.0，γQ =1.3 ）  T=10 year T=20 year T=30 year  T=40 year T=50 year T=60 year"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-029.jpg"
     },
     {
       "i": 2,
@@ -1968,7 +1968,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Adjustment of load and resistance coefficients • When the effects of the permanent load and the live load are of  opposite signs, those of the permanent load will counteract those of  the live load, and the structural reliability will be insufficient if the  same load coefficients (for when the effects are of the same sign) are  used • Based on analysis results, it is recommended that γG =0.6，γQ =1.3"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-030.jpg"
     },
     {
       "i": 2,
@@ -1980,7 +1980,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  Safety assessment of members of existing structures • Graded evaluation is adopted for safety of members of existing structures • Grade au：member reliability reaches β, R/ γ0 γRS ≥1.0. No action is to be  taken. • Grade bu：member reliability does not reaches β however reaches the  lower bound of construction quality β≥ β1 ≥β -0.25 , 1 > R/ γ0 γRS ≥a. No  action needs to be taken. • Grade cu ：member reliability does not reaches β and is lower than the  lower bound of construction quality, yet no failure is imminent, β≥ β1 ≥β -  0.25 , 1 > R/ γ0 γRS ≥a. Actions should be taken. • Grade du：member reliability index drops by more than 0.5, structural  members can be at a dangerous state. β1 \u003c β -0.5 , R/ γ0 γRS \u003c 𝑏. Immediate  actions should be taken."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-031.jpg"
     },
     {
       "i": 2,
@@ -1992,7 +1992,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods • Coefficients a and b need to be determined based on reliability analysis  Type of members γRi a b β β - 0.25 β - 0.5  Timber Axial compression 1.139 1.099 1.06 0.964 0.931  Bending 1.139 1.099 1.061 0.964 0.931 • For the sake of engineering practice，mean values of a and b of  different types of structures are taken as the representative values and  minor adjustment (in parenthesis) is adopted for consistence with the  national code GB 50292-2015  Table 5 Member resistance coefficients a and b of different reliability indices  Table 6 Member resistance grades of existing structures  Safety assessment of members of existing structures"
       ],
       "extra": "Using the unadjusted cutoffs in Table 6, the four intervals are r ≥ 1.00, 0.96 ≤ r \u003c 1.00, 0.92 ≤ r \u003c 0.96 and r \u003c 0.92, where r denotes the ratio shown in the table.",
-      "img": ""
+      "img": "slides/02-032.jpg"
     },
     {
       "i": 2,
@@ -2004,7 +2004,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  AHP for reliability assessment of structures • Analytical Hierarchy Process is a reliable, rigorous, and robust  method for eliciting and quantifying subjective judgments in multi-  criteria decision-making by pairwise comparison process • Take two factors Ui，Uj and define Cij as the ratio of the influence of  Ui and Uj on the objective I and eventually form the judging matrix C • Develop the Analytical Hierarchy model for the structural system and  determine the weighting factor of each Hierarchy level, which is then  turned into the weighting factor within the structural system."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-033.jpg"
     },
     {
       "i": 2,
@@ -2016,7 +2016,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods • Develop the judging matrix C for members of each floor and among different floors • The member weighting factors depend on the position and load distribution of the members, and those of the floors mainly rely on their positions, i.e., the higher the floor the less influence on the structure • The characteristic vector corresponding to the maximum eigenvalue λmax of the judging matrix C is, after normalization, the weighting vector ω  Influence pair Same Slightly stronger Strong Very strong Absolutely  strong  Values for cij 1 3 5 7 9  AHP for reliability assessment of structures  Column vectors  normalization  Sum up per rows  let  Averaged"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-034.jpg"
     },
     {
       "i": 2,
@@ -2028,7 +2028,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods  AHP for reliability assessment of structures • Since the judging matrix is objective, it is often not consistent  Need to satisfy  Order of judging  matrix n 2 3 4 5 6 7 • If not consistent，need to adjust the most deviated item aij and the  corresponding cij and cji 。 if aij>1，and if cij >1 then cij  *= cij-1；otherwise cij *= cij/(cij+1)；  if aij\u003c1，and if cij >1 then cij  *= cij+1；otherwise cij *= cij/(1- cij)；  Let cji  * =1/cij *；repeat until C* becomes consistent"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-035.jpg"
     },
     {
       "i": 2,
@@ -2040,7 +2040,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Appraisal methods • Once the weighting factor of all members are determined, define Γₖ  as the sum of the weighting factors belong to each Hierarchy level  where ω_bk is the weighting factor of level k with respect to the system,  and ω_ck is the member weighting factors with respect to level k, and n_k is  the number of members with the reliability level of k  AHP for reliability assessment of structures  Safety grade Serviceability grade  Grade Criteria Grade Criteria"
       ],
       "extra": "The system rating depends on the total weight assigned to each member grade. The order of the checks in the table matters.",
-      "img": ""
+      "img": "slides/02-036.jpg"
     },
     {
       "i": 2,
@@ -2052,7 +2052,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Typical damages of timber structures  Damages and causes • Decay (rotten wood):fungus digest moist wood, causing it to rot, Excessive  moisture above the Fiber Saturation Point in wood is required for fungal  colonization and proliferation, and pH-value (5-6) (acidity or basicity)  Foundation columns Wood decay Truss bottom chord"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-037.jpg"
     },
     {
       "i": 2,
@@ -2064,7 +2064,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Typical damages of timber structures  Damages and causes • Insect attack: pest feed on timber as in a circle of decomposing dead  wood and recycling nutrition back into living trees, needs correct  environment  Windows and columns Termite &  beetle Wood attacked by insect Floor beams"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-038.jpg"
     },
     {
       "i": 2,
@@ -2076,7 +2076,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Typical damages of timber structures  Damages and causes • Splits and checks: ruptures or separations in wood grain, caused by  environment changes and/or stresses  Longitudinal cracks in beams cracks in columns"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-039.jpg"
     },
     {
       "i": 2,
@@ -2088,7 +2088,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Typical damages of timber structures  Inspection and appraisal • Structural integrity • Connection functionality • Damage • Deflection and inclination • Resistance vs load effects • ……"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-040.jpg"
     },
     {
       "i": 2,
@@ -2100,7 +2100,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Principles of rehabilitation and strengthening • Undisturbed cultural relics: not changing the original state of the buildings • Reversibility: should be easy to dismantle for use of more advanced technology  and more innovative materials • Recognition: preserve the difference as to maintain the historical authenticity of  the ancient buildings • Least intervention: does not change the force transferring path and stress  distribution status • More…"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-041.jpg"
     },
     {
       "i": 2,
@@ -2112,7 +2112,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Replacement of rotten wood • Decay (rotten wood): replace rotten wood, using adhesive or metal  connectors (new to old wood connections) • Insect pest attack: kill pests, replace wood  Methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-042.jpg"
     },
     {
       "i": 2,
@@ -2124,7 +2124,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Filling small splits and checks: • Cracks less than 30 mm wide • No improvement of the mechanical properties  Resin added mortar Resin injection  Resin injection  Methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-043.jpg"
     },
     {
       "i": 2,
@@ -2136,7 +2136,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Fiber reinforced polymer products: high strength and good  bonding • FRP rods and plates: more suitable for new members • FRP cloth wrapping wood: improve strength by confinement  Self-tapping screws  New methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-044.jpg"
     },
     {
       "i": 2,
@@ -2148,7 +2148,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Self-tapping long threaded screws: biting action with  wood • No predrilling, almost invisible, fast application, and thus a promising  alternative to FRP  New methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-045.jpg"
     },
     {
       "i": 2,
@@ -2160,7 +2160,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Self-tapping long threaded screws: biting action with  wood • No predrilling, almost invisible, fast application, and thus a promising  alternative to FRP  New methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-046.jpg"
     },
     {
       "i": 2,
@@ -2172,7 +2172,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Self-tapping long threaded screws: biting action with  wood • Restraining crack propagation: passive reinforcement • Sharing loads from wood: active reinforcement  New methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-047.jpg"
     },
     {
       "i": 2,
@@ -2184,7 +2184,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Glued-in rods: mostly used for new members • Innovative load path, weak compatibility with wood  New methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-048.jpg"
     },
     {
       "i": 2,
@@ -2196,7 +2196,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Post-tensioning • Used for beam, frames, and joints • Increase structural integrity, self-centering capacity  New methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-049.jpg"
     },
     {
       "i": 2,
@@ -2208,7 +2208,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Nano structured material: coating • Water proofing, UV protection, biotic decay, fire resistance  New methods of rehabilitation and strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-050.jpg"
     },
     {
       "i": 2,
@@ -2220,7 +2220,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Nano structured material: impregnation • Nano-particle in wood  New methods of rehabilitation and strengthening  agglomeration"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-051.jpg"
     },
     {
       "i": 2,
@@ -2232,7 +2232,7 @@ const { Q, P, N, notes, vocab, more } = {
         "FRP retrofitting cracked wood columns : buckling • Splits and checks: cracked columns, 20% capacity recovered  Case studies  FRP wrapping"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-052.jpg"
     },
     {
       "i": 2,
@@ -2244,7 +2244,7 @@ const { Q, P, N, notes, vocab, more } = {
         "STS retrofitting cracked wood columns : buckling • Full scale specimens • Douglas fir: 200×200×1800 mm3 • ASSY plus vg screw: 200 mm • FRP sheets: 100 ×0.11 mm2  Case studies  FRP wrapping  1800  150  200  250 100  100  66  6  a. Intact b. Cracked c. Screwed d. FRPed  a. Intact  b. Cracked  c. Screwed  d. FRPed"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-053.jpg"
     },
     {
       "i": 2,
@@ -2256,7 +2256,7 @@ const { Q, P, N, notes, vocab, more } = {
         "STS retrofitting cracked wood columns : buckling • Failure modes (STS can recover all the capacity)  Case studies  FRP wrapping  Intact Cracked STS retrofitted only Crack filled FRPed"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-054.jpg"
     },
     {
       "i": 2,
@@ -2268,7 +2268,7 @@ const { Q, P, N, notes, vocab, more } = {
         "STS retrofitting cracked beams: shear • Failure modes (STS can recover all the capacity)  Case studies  FRP wrapping Hydraulic actuator Load distributor  Beam specimen"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-055.jpg"
     },
     {
       "i": 2,
@@ -2280,7 +2280,7 @@ const { Q, P, N, notes, vocab, more } = {
         "STS retrofitting cracked beams: shear • Screw patterns  Case studies  FRP wrapping  100 600 c=2400 600 100  200 d  P Saw kerf  200 100 300 150 185 185 Screw pattern ①  Screw pattern ③  Screw pattern ②  Self-tapping screws  45 °"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-056.jpg"
     },
     {
       "i": 2,
@@ -2292,7 +2292,7 @@ const { Q, P, N, notes, vocab, more } = {
         "STS retrofitting cracked beams: shear • Failure modes • Retrofitting effect  Case studies  FRP wrapping (a)  Fraction of βavg,L1  Specimen Group No.  Unretrofitted  Retrofit  Retrofit ③  Retrofit ①  Retrofit ② Retrofit ①+③ (a)  Retrofit ② Retrofit ①+③"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-057.jpg"
     },
     {
       "i": 2,
@@ -2304,7 +2304,7 @@ const { Q, P, N, notes, vocab, more } = {
         "STS retrofitting damaged beam-column frames: shear • Existing damages  Case studies  FRP wrapping"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-058.jpg"
     },
     {
       "i": 2,
@@ -2316,7 +2316,7 @@ const { Q, P, N, notes, vocab, more } = {
         "STS retrofitting damaged beam-column frames: shear • Retrofitting plane • Recovered to 50%, 86% and 125% of the bare, infilled-with-window and fully infilled frames, respectively, before damaged  Case studies  FRP wrapping"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-059.jpg"
     },
     {
       "i": 2,
@@ -2328,7 +2328,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Wood bracing strengthening masonry infilled timber  frames • Specimen details  Case studies  FRP wrapping"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-060.jpg"
     },
     {
       "i": 2,
@@ -2340,7 +2340,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Wood bracing strengthening masonry infilled timber  frames • Specimen details  Case studies  FRP wrapping  F2/F1R F3 F1 F4 F5"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-061.jpg"
     },
     {
       "i": 2,
@@ -2352,7 +2352,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Wood bracing strengthening masonry infilled timber  frames • Typical damages  Case studies  FRP wrapping  (a) (b)  (a) (c)  (b)  (a)  (b) (c)"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-062.jpg"
     },
     {
       "i": 2,
@@ -2364,7 +2364,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Wood bracing strengthening masonry infilled timber  frames • Typical damages  Case studies  FRP wrapping  (a) (b)  (c)  (a)  (b)  F5 F6"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-063.jpg"
     },
     {
       "i": 2,
@@ -2376,7 +2376,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Wood bracing strengthening masonry infilled timber  frames  Case studies  Applied load (kN)  Lateral displacement (mm)  Primary cycles Trailing cycles  Frame F1  Laterial displacement (mm)  primary cycles Trailing cycles  Frame F2  Primary cycles Trialing cycles  Frame F3  Frame F4  Primary cycles Trailing cycles Frame F5  Primary… Trailing…  Frame F1R"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-064.jpg"
     },
     {
       "i": 2,
@@ -2388,7 +2388,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Wood bracing strengthening masonry infilled timber  frames  Case studies"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-065.jpg"
     },
     {
       "i": 2,
@@ -2400,7 +2400,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Xiaobin Song, Professor of Structural Engineering, Tongji University. End of lecture."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/02-066.jpg"
     },
     {
       "i": 3,
@@ -2417,7 +2417,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Footprint over the world • Parthenon  Athens  Peristyle  Built：BC 447  Span：4.6m  Background"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/03-001.jpg"
     },
     {
       "i": 3,
@@ -2434,7 +2434,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Trace of Chinese history • LuGou Bridge  Beijin  Continuous Arch Bridge  Built：AD 1189  Span: 12.3-13.4m  Length: 266.5m  Width: 9.3 m  Background • Key point of Second Sino-Japanese War"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/03-002.jpg"
     },
     {
       "i": 3,
@@ -2451,7 +2451,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Problems in Existing Masonry Structures  Problems  Damaged in Earthquakes"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/03-003.jpg"
     },
     {
       "i": 3,
@@ -2468,7 +2468,7 @@ const { Q, P, N, notes, vocab, more } = {
         "HaErBing  BeiJing  QingDao  YangZhou  NingBo  GuangZhou  Xi An  Problems in Existing Masonry Structures  Problems  Deterioration"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/03-004.jpg"
     },
     {
       "i": 3,
@@ -2485,7 +2485,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Workflow  Investigation & Evaluation  Rehabilitation or Strengthening  Owner  Detection Departments  Plan & Design Design Institute  Constructor  Requirement"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/03-005.jpg"
     },
     {
       "i": 3,
@@ -2498,7 +2498,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Thanks"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/03-006.jpg"
     },
     {
       "i": 4,
@@ -2515,7 +2515,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Construction of URM structures"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/04-001.jpg"
     },
     {
       "i": 4,
@@ -2532,7 +2532,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Lab Tests  Typical earthquake damages  Longitudinal wall：Shear failure in-plane  唐山地震  Longitudinal wall： Shear in-plane  Longitudinal seismic action  Transverse wall ：Bending failure out-of-plane  Transverse wall ： Bending out-of-plane"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/04-002.jpg"
     },
     {
       "i": 4,
@@ -2549,7 +2549,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Bending Tests  Lab Tests  Flexural tensile strength normal to bed joints  Flexural tensile strength parallel to bed joints"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/04-003.jpg"
     },
     {
       "i": 4,
@@ -2566,7 +2566,7 @@ const { Q, P, N, notes, vocab, more } = {
         "扁式液压千 斤顶  变形测量脚 标  Flat jack test in-site  Field Test • Compression Strength  Flat Jack  Displacement Sensor"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/04-004.jpg"
     },
     {
       "i": 4,
@@ -2583,7 +2583,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Brick used in URM structures  (2) Stone  (1) Fired Clay Brick Gray brick  Red brick  Properties"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/04-005.jpg"
     },
     {
       "i": 4,
@@ -2600,7 +2600,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Rebound test for brick strength  Measured average compressive strength gray bricks is 8.35 MPa  red bricks is 12.72 MPa  Standard JCT796-1999  and DG/T08-79-2001  The strength of red bricks is 40% higher than that of gray bricks  Field Test"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/04-006.jpg"
     },
     {
       "i": 4,
@@ -2617,7 +2617,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Penetration resistance test for mortar strength  Standard JGJ/T136-2001  Measured average compressive strength in gray bricks wall is 1.1 MPa  in red bricks wall is 4.3 MPa  The impact factor needs to be studied • width of joint • moisture content of joint  Field Test"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/04-007.jpg"
     },
     {
       "i": 4,
@@ -2634,7 +2634,7 @@ const { Q, P, N, notes, vocab, more } = {
         "How to determine the flexural tensile strength normal to bed joints between the floor and masonry wall in-site ?  Homework  Report send to：Canvas  Report assignment 1"
       ],
       "extra": "A stepped crack followed the mortar joints during the diagonal compression test.",
-      "img": ""
+      "img": "slides/04-008.jpg"
     },
     {
       "i": 4,
@@ -2650,7 +2650,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Reference • GB/T 50129-2011. Standard for test method of basic mechanics properties of masonry • GB/T 50129-2011. Technical standard for site testing of engineering • WANG Zhuolin， Applicability verification of penetration method and rebound method testing row-lock cavity wall masonry，Shanxi Architecture，2012,38(17)  Historical Brick Masonry Matreials，8th International Conference on Structural Analysis of Historical Constructions，Wroclaw, Poland, 17 Oct, 2012"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/04-009.jpg"
     },
     {
       "i": 5,
@@ -2667,7 +2667,7 @@ const { Q, P, N, notes, vocab, more } = {
         "1. Water Cleaning • Pressure Rate 0.7-20MPa • Flow Rate 3.8 L/min  2. Chemical Cleaning • Detergents • Organic Solvents  Chemical Types • Acids • lkalis  Repair / Rehabilitation  Determined by • Nebulized Water Spray • Pressure Water Spray • Cleaning Techniques 【清洗】"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-001.jpg"
     },
     {
       "i": 5,
@@ -2683,7 +2683,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Crack Repairing 【Filler】  1. Chip U groove (width 15+t mm)  2. Fill in epoxy mortar  Cracking  (Chlorinated rubber)  3. Coat  Repair / Rehabilitation"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-002.jpg"
     },
     {
       "i": 5,
@@ -2700,7 +2700,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Strengthen Object：Unsafe components • Strengthen Method: Enlarging section • Cast in situs • Shotcrete  Strengthen with Reinforced Concrete Layer  Masonry Strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-003.jpg"
     },
     {
       "i": 5,
@@ -2717,7 +2717,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Strengthen with Sectional Steel Frame  Masonry Strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-004.jpg"
     },
     {
       "i": 5,
@@ -2734,7 +2734,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Strengthen with Reinforced Concrete Layer  Shear strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-005.jpg"
     },
     {
       "i": 5,
@@ -2751,7 +2751,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Strengthen with Wire Rope Mesh-polymer Modified Cement Mortar Layer 【钢丝绳网-水泥砂浆面层】  Wire ropes  + Polymer modified cement mortar  Shear Strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-006.jpg"
     },
     {
       "i": 5,
@@ -2768,7 +2768,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Shear capacity of wall under in-plane loading  Contribution of FRP • Strengthening with FRP  Shear Strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-007.jpg"
     },
     {
       "i": 5,
@@ -2785,7 +2785,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Flexural Strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-008.jpg"
     },
     {
       "i": 5,
@@ -2801,7 +2801,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Flexural Strengthen • Strengthen with Reinforced Concrete Layer"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-009.jpg"
     },
     {
       "i": 5,
@@ -2817,7 +2817,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Test Results • Seismic performance can be improved by  Structural Concrete Columns and Ring Beam  Construction Strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-010.jpg"
     },
     {
       "i": 5,
@@ -2834,7 +2834,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Work with Counterfort Column  improve • Integrality performance • Seismic performance • Adding Ring Beam • Counterfort Column URM wall  Construction Strengthening"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-011.jpg"
     },
     {
       "i": 5,
@@ -2851,7 +2851,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Earthquake damage • Low strength • Poor structural integrity • Structural Strengthening of Cavity Wall  快速加固  砖填充墙加固  绑扎带加固  碳纤维加固  Shear test  Research Work"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-012.jpg"
     },
     {
       "i": 5,
@@ -2868,7 +2868,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Experimental Study of Low Strength Cavity Walls Strengthened with CFRP  The seismic capacity of the cavity wall can be improved when it is strengthened with “X” style-pasted CFRP  The effect of vertical CFRP pasted on the both side of the wall needs further research  The seismic behaviors of the walls with horizontal bricks are better than the all-rowlock cavity walls  Research Work"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-013.jpg"
     },
     {
       "i": 5,
@@ -2883,7 +2883,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Research Work"
       ],
       "extra": "The images relate the layout of the carbon fibre strips to the measured response.",
-      "img": ""
+      "img": "slides/05-014.jpg"
     },
     {
       "i": 5,
@@ -2900,7 +2900,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Rapid Strengthening of Masonry Structures Cracked in Earthquakes  Research Work"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-015.jpg"
     },
     {
       "i": 5,
@@ -2917,7 +2917,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Contribution of Masonry Structures in Steel Frame under Earthquake  Research Work  Rivet connection Hinge joint"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-016.jpg"
     },
     {
       "i": 5,
@@ -2933,7 +2933,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Tips • On-site investigation of SouthWest No.1 Dormitory Building • Search for and scan the QR code"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/05-017.jpg"
     },
     {
       "i": 6,
@@ -2943,7 +2943,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "校园砌体建筑抗震加固现场调查。",
       "en": [],
       "extra": "Field survey of seismic strengthening measures in a campus masonry building.",
-      "img": ""
+      "img": "slides/06-001.jpg"
     },
     {
       "i": 6,
@@ -2953,7 +2953,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "加宽条形基础，关注基础与原墙的受力连接。",
       "en": [],
       "extra": "Widening the strip footing. Check how the widening connects to the existing foundation and how the wall load reaches it.",
-      "img": ""
+      "img": "slides/06-002.jpg"
     },
     {
       "i": 6,
@@ -2963,7 +2963,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "新开门窗洞口用角钢补强，沿洞口边缘追踪传力。",
       "en": [],
       "extra": "Steel angles reinforce a new door or window opening. Trace the load path around the opening.",
-      "img": ""
+      "img": "slides/06-003.jpg"
     },
     {
       "i": 6,
@@ -2973,7 +2973,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "构造柱纵筋应变监测，记录频率、温度和应力基线。",
       "en": [],
       "extra": "The longitudinal bars in a tie column are monitored. Establish baseline readings for frequency, temperature and stress.",
-      "img": ""
+      "img": "slides/06-004.jpg"
     },
     {
       "i": 6,
@@ -2983,7 +2983,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "木楼盖增设钢拉索，复习楼盖整体性及横向传力。",
       "en": [],
       "extra": "Steel ties strengthen the timber floor. Consider the integrity of the floor and the path for lateral loads.",
-      "img": ""
+      "img": "slides/06-005.jpg"
     },
     {
       "i": 6,
@@ -2993,7 +2993,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "局部木楼盖更换为混凝土叠合楼板，讨论质量、刚度和墙体支承条件。",
       "en": [],
       "extra": "A composite concrete slab replaces part of the timber floor. Assess the change in mass and stiffness and verify the wall support conditions.",
-      "img": ""
+      "img": "slides/06-006.jpg"
     },
     {
       "i": 6,
@@ -3003,7 +3003,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "角钢包护独立砌体墙，关注侧向约束和锚固。",
       "en": [],
       "extra": "Steel angles restrain a freestanding masonry wall. Check lateral restraint and anchorage.",
-      "img": ""
+      "img": "slides/06-007.jpg"
     },
     {
       "i": 6,
@@ -3013,7 +3013,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "钢筋网水泥砂浆面层对墙体补强，复查面层与基底连接。",
       "en": [],
       "extra": "A steel-mesh-reinforced mortar overlay strengthens the wall. Check the connection between the overlay and the existing masonry.",
-      "img": ""
+      "img": "slides/06-008.jpg"
     },
     {
       "i": 6,
@@ -3023,7 +3023,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "转角加设钢板网砂浆构造柱，改善墙体连接。",
       "en": [],
       "extra": "An external tie column formed with metal mesh and cement mortar strengthens the wall junction.",
-      "img": ""
+      "img": "slides/06-009.jpg"
     },
     {
       "i": 6,
@@ -3033,7 +3033,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "现场调查结束。",
       "en": [],
       "extra": "End of the field survey.",
-      "img": ""
+      "img": "slides/06-010.jpg"
     },
     {
       "i": 7,
@@ -3046,7 +3046,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Lecture roadmap  Understand the material → recognise historic systems  Diagnose deterioration → select a repair strategy  Evaluate FRP strengthening and research evidence"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-001.jpg"
     },
     {
       "i": 7,
@@ -3059,7 +3059,7 @@ const { Q, P, N, notes, vocab, more } = {
         "01 INTRODUCTION  Introduction  Buildings  Housing • industrial buildings • towers • long-span spaces"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-002.jpg"
     },
     {
       "i": 7,
@@ -3072,7 +3072,7 @@ const { Q, P, N, notes, vocab, more } = {
         "01 INTRODUCTION  Introduction  Water & marine infrastructure  Dams • hydropower • docks • offshore platforms  Tanks and pipelines"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-003.jpg"
     },
     {
       "i": 7,
@@ -3085,7 +3085,7 @@ const { Q, P, N, notes, vocab, more } = {
         "01 INTRODUCTION  Introduction  Special structures  Towers • silos • chimneys • airport pavements  Specialised containment structures"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-004.jpg"
     },
     {
       "i": 7,
@@ -3098,7 +3098,7 @@ const { Q, P, N, notes, vocab, more } = {
         "WATER  02 MATERIAL BEHAVIOUR  Concrete as a composite  Concrete is an engineered composite  Aggregate + binder + water  Mix design and workmanship govern strength and durability."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-005.jpg"
     },
     {
       "i": 7,
@@ -3111,7 +3111,7 @@ const { Q, P, N, notes, vocab, more } = {
         "02 MATERIAL BEHAVIOUR  Why reinforce concrete?  Reinforcement carries tensile forces  Ductility depends on detailing and failure mode.  Casting enables flexible forms; cost depends on context."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-006.jpg"
     },
     {
       "i": 7,
@@ -3124,7 +3124,7 @@ const { Q, P, N, notes, vocab, more } = {
         "03 Early concrete  From early binders to reinforced concrete systems  Identify original materials before specifying repairs"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-007.jpg"
     },
     {
       "i": 7,
@@ -3137,7 +3137,7 @@ const { Q, P, N, notes, vocab, more } = {
         "The Dadiwan Neolithic Site reflects how our ancestors made a living about 4,900 to 8,120 years ago.  The 130-square meter floor of the main room in the palace was made from congealed stone and sand, similar to today's concrete.  03 EARLY CONCRETE  Earliest use of concrete"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-008.jpg"
     },
     {
       "i": 7,
@@ -3150,7 +3150,7 @@ const { Q, P, N, notes, vocab, more } = {
         "in the late 1810s and 1820s The concrete (lime-based) was employed in the unreinforced concrete foundations.  the Houses of Parliament in London  For superstructure use, the concrete block – precast in a form, and then bedded in place with mortar – was an early component.  03 EARLY CONCRETE  Early use of unreinforced concrete"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-009.jpg"
     },
     {
       "i": 7,
@@ -3163,7 +3163,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Fawcett’s floor as sketched by the late B.L. Hurst in the late 1890s  03 EARLY CONCRETE  Early use of unreinforced concrete"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-010.jpg"
     },
     {
       "i": 7,
@@ -3176,7 +3176,7 @@ const { Q, P, N, notes, vocab, more } = {
         "03 EARLY CONCRETE  Shells and compression-led forms  Compression-led roof forms  Arches, vaults, domes and shells exploit concrete geometry.  Verify reinforcement and construction details for each case."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-011.jpg"
     },
     {
       "i": 7,
@@ -3189,7 +3189,7 @@ const { Q, P, N, notes, vocab, more } = {
         "03 EARLY CONCRETE  The emergence of reinforced concrete  1854 Wilkinson patents reinforced floors and roofs  Lambot and Monier develop early reinforced products  1890s Hennebique systems accelerate adoption."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-012.jpg"
     },
     {
       "i": 7,
@@ -3202,7 +3202,7 @@ const { Q, P, N, notes, vocab, more } = {
         "The development of methods of defining reinforcement on drawings. (a) Pictorial detailing of c. 1900 (Hennebique). (b) Formalized pictorial detailing of c. 1910. (c) Stylized CAD detailing of the 1990s. (omitted)  03 EARLY CONCRETE  The beginnings of reinforced concrete"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-013.jpg"
     },
     {
       "i": 7,
@@ -3215,7 +3215,7 @@ const { Q, P, N, notes, vocab, more } = {
         "possibly now the oldest surviving reinforced concrete structure in Britain  04 STRUCTURAL SYSTEMS  Early reinforced concrete landmarks"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-014.jpg"
     },
     {
       "i": 7,
@@ -3228,7 +3228,7 @@ const { Q, P, N, notes, vocab, more } = {
         "first in the USA, flat slabs in the 1900s  reduced the floor-to-floor height  Shear problem  1933  Bryant & May’s factory of 1919 with possibly the earliest flat-slab concrete construction in Britain  ‘mushroom’ heads  04 STRUCTURAL SYSTEMS  Flat slabs and punching shear"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-015.jpg"
     },
     {
       "i": 7,
@@ -3241,7 +3241,7 @@ const { Q, P, N, notes, vocab, more } = {
         "04 STRUCTURAL SYSTEMS  Crosswall and box-frame construction  Walls as a structural system  Load-bearing walls also provide fire and acoustic separation."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-016.jpg"
     },
     {
       "i": 7,
@@ -3254,7 +3254,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Concrete flats in Eldon Street, Liverpool. Pioneer large panel precast concrete construction of 1905. (a) Transporting units from the precasting yard.  (In situ concrete)  (b) Erecting wall units, with floor units to follow.  (c) The completed building.  04 STRUCTURAL SYSTEMS  Precast construction: early examples"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-017.jpg"
     },
     {
       "i": 7,
@@ -3267,7 +3267,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Hennebique retaining wall at Quai Debilly, Paris, 1900.  Retaining wall at GPO extension, King Edward Street (Hennebique), 1907–10.  04 STRUCTURAL SYSTEMS  Early reinforced concrete retaining walls"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-018.jpg"
     },
     {
       "i": 7,
@@ -3280,7 +3280,7 @@ const { Q, P, N, notes, vocab, more } = {
         "04 STRUCTURAL SYSTEMS  How prestressing works  Prestressing introduces compression  Tendon forces counteract service-load tension.  Pre-tensioning and post-tensioning use different construction sequences."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-019.jpg"
     },
     {
       "i": 7,
@@ -3293,7 +3293,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Prestressed concrete trusses  Laingspan system of construction.  04 STRUCTURAL SYSTEMS  Prestressing"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-020.jpg"
     },
     {
       "i": 7,
@@ -3306,7 +3306,7 @@ const { Q, P, N, notes, vocab, more } = {
         "05 Durability  Cover, carbonation, chlorides and corrosion  Connect visible damage to its underlying mechanism"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-021.jpg"
     },
     {
       "i": 7,
@@ -3319,7 +3319,7 @@ const { Q, P, N, notes, vocab, more } = {
         "05 DURABILITY  Cover and corrosion mechanisms  Cover supports durability, bond and fire resistance.  High alkalinity normally passivates embedded steel.  Carbonation or chlorides can disrupt protection; moisture and oxygen sustain corrosion.  Phenolphthalein: an indicator of carbonation-related pH change"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-022.jpg"
     },
     {
       "i": 7,
@@ -3332,7 +3332,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 Assessment and repair  Investigate → diagnose → intervene → monitor  Retain significant fabric and document decisions"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-023.jpg"
     },
     {
       "i": 7,
@@ -3345,7 +3345,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  Investigation and assessment  Build an evidence-based assessment  Review drawings, alterations and previous repairs.  Map defects and use targeted non-destructive testing.  Calibrate with selective opening-up and sampling.  Concrete core revealing internal deterioration [R9, Fig. 49]"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-024.jpg"
     },
     {
       "i": 7,
@@ -3358,7 +3358,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  Targeted laboratory testing  Select tests to answer the diagnosis  Mechanical: strength, stiffness and density  Chemical: carbonation, chlorides and binder composition  Microstructure: petrography and air-void characteristics  Use representative sampling and record uncertainty.  Core cross-section showing ASR evidence [R9, Fig. 46]"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-025.jpg"
     },
     {
       "i": 7,
@@ -3371,7 +3371,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  Crack monitoring and records  Make monitoring records comparable  Fixed gauge locations and repeatable readings  Time, temperature, humidity and loading recorded  Trend review, photographs and secure digital backups  Dial gauge used to monitor crack movement [R9, Fig. 69]"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-026.jpg"
     },
     {
       "i": 7,
@@ -3384,7 +3384,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  Remote structural health monitoring  Sensors → data transmission → quality checks  Interpret trends against environmental and load effects.  Validate alerts with inspection and engineering judgement."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-027.jpg"
     },
     {
       "i": 7,
@@ -3397,7 +3397,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Flow diagram for minor and major repairs  06 ASSESSMENT & REPAIR  Choosing a repair intervention"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-028.jpg"
     },
     {
       "i": 7,
@@ -3410,7 +3410,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Crack repair using conventional reinforcement with drill holes 90 degrees to the crack plane. Courtesy of United States Army Corps of Engineers  Crack repair with use of external prestressing strands or bars to apply a compressive force. Courtesy of United States Army Corps of Engineers  06 ASSESSMENT & REPAIR  Structural approaches to crack repair"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-029.jpg"
     },
     {
       "i": 7,
@@ -3423,7 +3423,7 @@ const { Q, P, N, notes, vocab, more } = {
         "The use of a semicircular pipe in the crack arrest method of concrete repair. Courtesy of United States Army Corps of Engineers Repair of crack by drilling and plugging. Courtesy of United States Army Corps of Engineers  06 ASSESSMENT & REPAIR  Crack arrest and plugging"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-030.jpg"
     },
     {
       "i": 7,
@@ -3436,7 +3436,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  Managing reinforcement corrosion  Corrosion control: match treatment to diagnosis  Patch repair and reinforcement treatment / replacement  Surface protection suited to moisture transport  Realkalisation or chloride extraction where appropriate  Cathodic protection for suitable corrosion scenarios  Galvanic anodes reduce corrosion of adjacent reinforcement [R3, Fig. 9.4c]"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-031.jpg"
     },
     {
       "i": 7,
@@ -3449,7 +3449,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  Externally bonded reinforcement (EBR)  Traditional: bonded steel plates or RC overlays.  EBR: CFRP laminates or sheets bonded to the surface."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-032.jpg"
     },
     {
       "i": 7,
@@ -3462,7 +3462,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  NSM shear strengthening  NSM shear reinforcement: vertical or inclined laminates"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-033.jpg"
     },
     {
       "i": 7,
@@ -3475,7 +3475,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  NSM flexural strengthening of columns  NSM laminates installed in grooves in the concrete cover"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-034.jpg"
     },
     {
       "i": 7,
@@ -3488,7 +3488,7 @@ const { Q, P, N, notes, vocab, more } = {
         "06 ASSESSMENT & REPAIR  FRP strengthening: application details  Column jackets: internal and external joint details"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-035.jpg"
     },
     {
       "i": 7,
@@ -3501,7 +3501,7 @@ const { Q, P, N, notes, vocab, more } = {
         "07 Research evidence  FRP strengthening of low-strength concrete  Short-term capacity and long-term performance"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-036.jpg"
     },
     {
       "i": 7,
@@ -3514,7 +3514,7 @@ const { Q, P, N, notes, vocab, more } = {
         "07 RESEARCH  Research: experimental programme"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-037.jpg"
     },
     {
       "i": 7,
@@ -3527,7 +3527,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Concrete: 10.1 MPa  07 RESEARCH  Research: low-strength concrete specimens"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-038.jpg"
     },
     {
       "i": 7,
@@ -3540,7 +3540,7 @@ const { Q, P, N, notes, vocab, more } = {
         "07 RESEARCH  Research: results and failure modes"
       ],
       "extra": "The observed failures included peeling, partial CFRP rupture, separation of the concrete cover and crushing.",
-      "img": ""
+      "img": "slides/07-039.jpg"
     },
     {
       "i": 7,
@@ -3553,7 +3553,7 @@ const { Q, P, N, notes, vocab, more } = {
         "A conservation-led decision pathway  1 Understand significance and construction  2 Diagnose causes and establish performance needs  3 Compare options, trial materials and implement  4 Document, monitor and maintain  [R7] Getty Conservation Institute, Conservation Principles for Concrete (2020).  Substrate conditioning during repair [R9, Fig. 33]"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-040.jpg"
     },
     {
       "i": 7,
@@ -3566,7 +3566,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Key takeaways  History explains the structural system and its uncertainties.  Repair the deterioration mechanism, not just its symptoms.  Strengthening needs a verified load path and sound substrate.  Conservation continues through inspection and maintenance.  Synthesis of supplied references and [R7–R8].  Concrete damage can involve several mechanisms [R9, Fig. 77]"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-041.jpg"
     },
     {
       "i": 7,
@@ -3579,7 +3579,7 @@ const { Q, P, N, notes, vocab, more } = {
         "References • research and updated guidance  [R4] Li et al. (2013). Composites Part B, 45, 117–126.  DOI: 10.1016/j.compositesb.2012.09.036  [R5] Li et al. (2012). Composites Part B, 43, 1637–1644.  DOI: 10.1016/j.compositesb.2012.01.016  [R7] Macdonald & Arato Gonçalves (2020). Getty concrete conservation principles.  [R8] ACI Committee 440 (2023). ACI PRC-440.2-23.  [R9] von Fay (2015). Guide to Concrete Repair, 2nd ed. USBR.  [R10–R11] FHWA FRP resources and Bridge Strengthening Report (2019).  [R13] Alahmari et al. (2019). Prestressed concrete bridge field testing.  DOI: 10.3389/fbuil.2019.00114  Clickable source URLs and bibliographic details are in the speaker notes."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-042.jpg"
     },
     {
       "i": 7,
@@ -3591,7 +3591,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Tao Chen, Department of Structural Engineering, Tongji University. End of lecture."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/07-043.jpg"
     },
     {
       "i": 8,
@@ -3604,7 +3604,7 @@ const { Q, P, N, notes, vocab, more } = {
         "INTRODUCTION  Lecture route  Materials and manufacture  Deterioration and investigation  Repair and conservation  Coatings and the Corona case"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-001.jpg"
     },
     {
       "i": 8,
@@ -3617,7 +3617,7 @@ const { Q, P, N, notes, vocab, more } = {
         "INTRODUCTION  Steel in tall buildings  Frame action • Stability and drift"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-002.jpg"
     },
     {
       "i": 8,
@@ -3630,7 +3630,7 @@ const { Q, P, N, notes, vocab, more } = {
         "INTRODUCTION  Industrial buildings  Long clear spans • Crane and equipment loads"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-003.jpg"
     },
     {
       "i": 8,
@@ -3643,7 +3643,7 @@ const { Q, P, N, notes, vocab, more } = {
         "INTRODUCTION  Sports buildings  Large unobstructed spaces • Roof stability"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-004.jpg"
     },
     {
       "i": 8,
@@ -3656,7 +3656,7 @@ const { Q, P, N, notes, vocab, more } = {
         "INTRODUCTION  Leisure and commercial buildings  Long spans and public space • Changing occupancy"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-005.jpg"
     },
     {
       "i": 8,
@@ -3669,7 +3669,7 @@ const { Q, P, N, notes, vocab, more } = {
         "INTRODUCTION  Retained façades  Temporary restraint • Independent support frames"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-006.jpg"
     },
     {
       "i": 8,
@@ -3682,7 +3682,7 @@ const { Q, P, N, notes, vocab, more } = {
         "INTRODUCTION  Repair inside existing buildings  Local intervention • Access around retained fabric"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-007.jpg"
     },
     {
       "i": 8,
@@ -3695,7 +3695,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Iron and its ores  Iron occurs mainly in compounds • Ore treatment precedes metal production"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-008.jpg"
     },
     {
       "i": 8,
@@ -3708,7 +3708,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Material and manufacturing process  Steel is an iron-based alloy  Casting solidifies metal in a mould  Forging shapes metal by working it  Process and material are separate descriptions  CLASS DISCUSSION  What evidence would confirm the material identification?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-009.jpg"
     },
     {
       "i": 8,
@@ -3721,7 +3721,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Development of iron production  Early production yielded varied materials • Industrial output expanded rapidly"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-010.jpg"
     },
     {
       "i": 8,
@@ -3734,7 +3734,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  The Iron Bridge, 1779  Cast iron arch over the River Severn • Early connection practice"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-011.jpg"
     },
     {
       "i": 8,
@@ -3747,7 +3747,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Cast iron columns  Compression suited the material • Hollow and cruciform sections"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-012.jpg"
     },
     {
       "i": 8,
@@ -3760,7 +3760,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Recognising cast columns  Thick flanges and integral ends are clues • Moulded details differ from rolled profiles"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-013.jpg"
     },
     {
       "i": 8,
@@ -3773,7 +3773,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Fish-belly beams  Depth varies along the span • Shape can follow bending demand"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-014.jpg"
     },
     {
       "i": 8,
@@ -3786,7 +3786,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Other cast iron applications  Arches and compression components  Repeated architectural elements  Specialist structural components  Assessment follows the particular casting  CLASS DISCUSSION  What evidence would confirm the material identification?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-015.jpg"
     },
     {
       "i": 8,
@@ -3799,7 +3799,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Rolled wrought iron sections  Bars and simple profiles • Built-up members extended available sizes"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-016.jpg"
     },
     {
       "i": 8,
@@ -3812,7 +3812,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Wrought iron beams and columns  Rolled sections for shorter spans  Built-up girders for larger demands  Connections control load sharing  Laminations complicate some repairs  CLASS DISCUSSION  What evidence would confirm the material identification?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-017.jpg"
     },
     {
       "i": 8,
@@ -3825,7 +3825,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Wrought iron roof trusses  Tension and compression members • Joint condition"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-018.jpg"
     },
     {
       "i": 8,
@@ -3838,7 +3838,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Early mass production of steel  The Bessemer process expanded output • Other processes followed"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-019.jpg"
     },
     {
       "i": 8,
@@ -3851,7 +3851,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MATERIALS AND MANUFACTURE  Transition to structural steel  Steel production expanded • Wrought iron use declined gradually"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-020.jpg"
     },
     {
       "i": 8,
@@ -3864,7 +3864,7 @@ const { Q, P, N, notes, vocab, more } = {
         "PROPERTIES AND IDENTIFICATION  Ductility and fracture  Yielding and deformation capacity • Limited tensile ductility in cast iron"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-021.jpg"
     },
     {
       "i": 8,
@@ -3877,7 +3877,7 @@ const { Q, P, N, notes, vocab, more } = {
         "PROPERTIES AND IDENTIFICATION  Historic working stresses  Historical tables only • 1 long ton-force/in² ≈ 15.44 MPa"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-022.jpg"
     },
     {
       "i": 8,
@@ -3890,7 +3890,7 @@ const { Q, P, N, notes, vocab, more } = {
         "PROPERTIES AND IDENTIFICATION  Identification by shape  Moulded forms suggest casting  Rolled profiles have consistent sections  Integral ends and mould lines offer clues  Several observations should agree  CLASS DISCUSSION  Which assumption most affects the structural assessment?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-023.jpg"
     },
     {
       "i": 8,
@@ -3903,7 +3903,7 @@ const { Q, P, N, notes, vocab, more } = {
         "PROPERTIES AND IDENTIFICATION  Identification by connection  Bolted castings are common  Forge welds suggest wrought work  Rivets occur in wrought iron and steel  Later repairs can introduce another method  CLASS DISCUSSION  Which assumption most affects the structural assessment?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-024.jpg"
     },
     {
       "i": 8,
@@ -3916,7 +3916,7 @@ const { Q, P, N, notes, vocab, more } = {
         "PROPERTIES AND IDENTIFICATION  Testing for identification  Composition and metallography  Mechanical tests where properties govern  Representative sampling  Field clues have limited certainty  CLASS DISCUSSION  Which assumption most affects the structural assessment?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-025.jpg"
     },
     {
       "i": 8,
@@ -3929,7 +3929,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SHAPING AND JOINING  Casting replacement components  A pattern defines the mould • Runners and risers support casting"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-026.jpg"
     },
     {
       "i": 8,
@@ -3942,7 +3942,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SHAPING AND JOINING  Traditional forging operations  Drawing down and upsetting • Bending and punching"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-027.jpg"
     },
     {
       "i": 8,
@@ -3955,7 +3955,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SHAPING AND JOINING  Joining structural steel  Riveted, bolted and welded details  Stiffness affects force transfer  Early steel needs weldability assessment  Sequencing maintains stability  CLASS DISCUSSION  How does the repair transfer force into sound original material?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-028.jpg"
     },
     {
       "i": 8,
@@ -3968,7 +3968,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SHAPING AND JOINING  Waibaidu Bridge rehabilitation  Major work during the 2008 programme • Transport and workshop access"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-029.jpg"
     },
     {
       "i": 8,
@@ -3981,7 +3981,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORROSION  Corrosion mechanisms  Electrochemical action  Moisture and exposure  Crevices and dissimilar metals  Structural consequences"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-030.jpg"
     },
     {
       "i": 8,
@@ -3994,7 +3994,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORROSION  Galvanic corrosion  Electrical contact between different metals • An electrolyte connects the surfaces"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-031.jpg"
     },
     {
       "i": 8,
@@ -4007,7 +4007,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORROSION  Barrier and sacrificial protection  Barrier films restrict the environment  Zinc can provide sacrificial action  Damage changes local performance  Compatibility and maintenance remain essential  CLASS DISCUSSION  Where does water remain, and how can it leave?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-032.jpg"
     },
     {
       "i": 8,
@@ -4020,7 +4020,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORROSION  Crevices in built-up members  Moisture collects between plates • Rust separates components"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-033.jpg"
     },
     {
       "i": 8,
@@ -4033,7 +4033,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORROSION  Splash zones and underwater steel  Repeated wetting and drying • Mechanical abrasion"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-034.jpg"
     },
     {
       "i": 8,
@@ -4046,7 +4046,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURVEY AND INVESTIGATION  Survey and investigation  Records and visual inspection  Concealed details  Measurements and tests  Decisions and uncertainties"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-035.jpg"
     },
     {
       "i": 8,
@@ -4059,7 +4059,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURVEY AND INVESTIGATION  Access to concealed defects  Endoscopes provide limited views • Openings need agreed locations"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-036.jpg"
     },
     {
       "i": 8,
@@ -4072,7 +4072,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURVEY AND INVESTIGATION  Thickness and geometry  Map remaining sound material • Calibrate ultrasonic measurements"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-037.jpg"
     },
     {
       "i": 8,
@@ -4085,7 +4085,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURVEY AND INVESTIGATION  Interpreting damage  Overload and lost restraint  Movement and impact  Fire and manufacturing defects  Corrosion can act with other causes  CLASS DISCUSSION  What evidence would change the repair decision?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-038.jpg"
     },
     {
       "i": 8,
@@ -4098,7 +4098,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURVEY AND INVESTIGATION  Magnetic particle testing  Ferromagnetic materials • Leakage fields attract particles"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-039.jpg"
     },
     {
       "i": 8,
@@ -4111,7 +4111,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURVEY AND INVESTIGATION  The investigation report  Location-based records  Causes and structural significance  Results and uncertainties  Priorities and future inspection  CLASS DISCUSSION  What evidence would change the repair decision?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-040.jpg"
     },
     {
       "i": 8,
@@ -4124,7 +4124,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Minimum intervention  Retain sound fabric  Relate cracks to demand  Address the damage mechanism  Record each decision  CLASS DISCUSSION  How will the structure remain stable during the work?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-041.jpg"
     },
     {
       "i": 8,
@@ -4137,7 +4137,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Hot repair processes  Heating changes material behaviour • Fire precautions follow site conditions"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-042.jpg"
     },
     {
       "i": 8,
@@ -4150,7 +4150,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Soldering and brazing  Filler melts below the parent metal • Preparation governs bonding"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-043.jpg"
     },
     {
       "i": 8,
@@ -4163,7 +4163,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Manual metal arc welding  Coated electrode protects the pool • Steel weldability needs confirmation"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-044.jpg"
     },
     {
       "i": 8,
@@ -4176,7 +4176,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Forge welding  Heated surfaces join through working • Traditional wrought iron fabrication"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-045.jpg"
     },
     {
       "i": 8,
@@ -4189,7 +4189,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Replacing rivets  Maintain stability • Protect plates and holes"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-046.jpg"
     },
     {
       "i": 8,
@@ -4202,7 +4202,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Plating across a defect  Plates bridge damaged material • Fasteners transfer force"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-047.jpg"
     },
     {
       "i": 8,
@@ -4215,7 +4215,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Bonded fibre reinforcement  Adhesive transfers force • End peeling and anchorage matter"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-048.jpg"
     },
     {
       "i": 8,
@@ -4228,7 +4228,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CONSERVATION AND REPAIR  Stitching benefits and limits  Useful where heating is undesirable • Thickness and access constrain use"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-049.jpg"
     },
     {
       "i": 8,
@@ -4241,7 +4241,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURFACE PREPARATION  What preparation must achieve  A worker spray-coats a steel beam in the finishing shop.  Remove loose rust and contamination  Retain sound, significant historic fabric  Match cleanliness and profile to the system"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-050.jpg"
     },
     {
       "i": 8,
@@ -4254,7 +4254,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURFACE PREPARATION  Thermal and chemical removal  After chemical stripping, workers brush and scrape residue from the cast-iron moulding.  Heat can damage metal and adjacent fabric  Chemical residues can impair adhesion  Use small trials to establish compatibility"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-051.jpg"
     },
     {
       "i": 8,
@@ -4267,7 +4267,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURFACE PREPARATION  Dry abrasive cleaning  Historical abrasive comparison. Values are examples, not universal acceptance limits.  Media and pressure affect the resulting profile  Use trials to control loss of historic metal  Accept the surface against the coating specification"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-052.jpg"
     },
     {
       "i": 8,
@@ -4280,7 +4280,7 @@ const { Q, P, N, notes, vocab, more } = {
         "SURFACE PREPARATION  Water jetting  Ultra-high-pressure water cleaning. Source: SteelConstruction.info.  Pressure, nozzle and access govern cleaning  An existing surface profile may remain  Check salts, flash rust and readiness to coat"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-053.jpg"
     },
     {
       "i": 8,
@@ -4293,7 +4293,7 @@ const { Q, P, N, notes, vocab, more } = {
         "HISTORIC COATINGS  Protection and decoration  Original lecture example of decorative surface treatment.  Colour can record architectural intent  Patination offers limited protection  Condition and exposure still govern treatment"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-054.jpg"
     },
     {
       "i": 8,
@@ -4306,7 +4306,7 @@ const { Q, P, N, notes, vocab, more } = {
         "HISTORIC COATINGS  Paint ingredients and film formation  Paint ingredients and linseed oil: formulation affects application and curing.  Pigment provides colour and other properties  Binder forms the continuous film  Solvent or water assists application"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-055.jpg"
     },
     {
       "i": 8,
@@ -4319,7 +4319,7 @@ const { Q, P, N, notes, vocab, more } = {
         "HISTORIC COATINGS  Historic finishes and conservation  Varnish examples on wood; illustrations of a finish family, not a metal-coating specification.  Varnishes and bituminous finishes age differently  Gilding depends on its preparation layers  Record evidence and test removal methods"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-056.jpg"
     },
     {
       "i": 8,
@@ -4332,7 +4332,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MODERN COATINGS  Coating selection for existing metalwork  Coated steel attachments, FHWA Fig. 4: geometry and access affect the practical choice.  Match the system to exposure and retained paint  Compare alkyd, water-based, epoxy and polyurethane options  Confirm zinc-rich primer requirements and layer compatibility"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-057.jpg"
     },
     {
       "i": 8,
@@ -4345,7 +4345,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MODERN COATINGS  Brush, roller and spray application  Airless spray application. SteelConstruction.info; image courtesy of Mabey Bridge Ltd.  Geometry and access affect coverage  Stripe coats target edges and difficult details  Match equipment and settings to the coating"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-058.jpg"
     },
     {
       "i": 8,
@@ -4358,7 +4358,7 @@ const { Q, P, N, notes, vocab, more } = {
         "MODERN COATINGS  Thermal sprayed metal coatings  Zinc thermal spraying, also called metallizing. Source: American Galvanizers Association.  Zinc or aluminium forms a protective metal layer  Preparation controls adhesion  Sealers, topcoats and inspection follow the system"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-059.jpg"
     },
     {
       "i": 8,
@@ -4371,7 +4371,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORONA FOOTBRIDGE  Corona footbridge, Venice  Cast iron bridge, 1850–1852 • Aramid fibre reinforcement"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-060.jpg"
     },
     {
       "i": 8,
@@ -4384,7 +4384,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORONA FOOTBRIDGE  Venice as an operating environment  Water traffic surrounds bridges • Access constrains conservation"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-061.jpg"
     },
     {
       "i": 8,
@@ -4397,7 +4397,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORONA FOOTBRIDGE  Preparation and bond quality  Clean substrate for adhesive contact • Trial application"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-062.jpg"
     },
     {
       "i": 8,
@@ -4410,7 +4410,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORONA FOOTBRIDGE  Charpy impact tests  Reinforced and reference specimens • Absorbed energy comparison"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-063.jpg"
     },
     {
       "i": 8,
@@ -4423,7 +4423,7 @@ const { Q, P, N, notes, vocab, more } = {
         "CORONA FOOTBRIDGE  Field installation of AFRP  Preparation and primer  Fibre and resin application  Environmental and curing controls  Installation records  CLASS DISCUSSION  Which conclusions are supported at specimen and bridge scale?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-064.jpg"
     },
     {
       "i": 8,
@@ -4436,7 +4436,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Thanks  Questions and discussion"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/08-065.jpg"
     },
     {
       "i": 9,
@@ -4448,7 +4448,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Structural rehabilitation and strengthening  Historic Buildings Relocation  Zhen Zhang, Ph.D Associate Professor  October 28, 2026"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-001.jpg"
     },
     {
       "i": 9,
@@ -4460,7 +4460,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Outline • Introduction • Design of building monolithic moving • Operation of building monolithic moving • Case history"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-002.jpg"
     },
     {
       "i": 9,
@@ -4472,7 +4472,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Introduction  A structure relocation is the process of moving  a structure from one location to another. • disassembling and then reassembling it at the  required destination (large timber or masonry  structure) • transporting it whole • How to maintain the integrity of the building? • How to maintain the function of the building?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-003.jpg"
     },
     {
       "i": 9,
@@ -4484,7 +4484,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Translation • Rotation  Original place  New place"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-004.jpg"
     },
     {
       "i": 9,
@@ -4496,7 +4496,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• A redevelopment, such as urban regeneration, could  cause a relocation. • It has been purchased and the buyer wishes to move  it, for reasons such as the scenery from the building. The owner might also sell the land that the building is on, but keep the building. • to preserve it for historic interest. Such a move could  be made because a building is in danger at its present location.  Reasons for moving a structure"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-005.jpg"
     },
     {
       "i": 9,
@@ -4508,7 +4508,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Shanghai Concert Hall  Shanghai Concert Hall was built in 1930. It was raised up 1.7 m, pushed 66.46 m, and relocated in a new place in 2003  Due to urban regeneration"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-006.jpg"
     },
     {
       "i": 9,
@@ -4520,7 +4520,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Lifting the entire concert hall 1.7 meters from its original  foundations • Moving the entire building 66.4 meters southeastwards to  its present location • Lifting the building another 1.68 meters and lowering and  positioning it down on a new base  Due to urban regeneration"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-007.jpg"
     },
     {
       "i": 9,
@@ -4532,7 +4532,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Due to urban regeneration"
       ],
       "extra": "The aerial view shows the moving route in relation to the surrounding roads.",
-      "img": ""
+      "img": "slides/09-008.jpg"
     },
     {
       "i": 9,
@@ -4544,7 +4544,7 @@ const { Q, P, N, notes, vocab, more } = {
         "On the island of Chiloe, in Chile  Due to the owner for some reasons"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-009.jpg"
     },
     {
       "i": 9,
@@ -4556,7 +4556,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Hydraulic dolly system moving a house in Newark, Delaware  Due to the owner for some reasons"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-010.jpg"
     },
     {
       "i": 9,
@@ -4568,7 +4568,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Due to historic building preservation  Yufo Temple (1918), Shanghai  September, 2 2017, Yufo Temple was moved northwards 30.66m, and raised up 1.05m, taking 15 days."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-011.jpg"
     },
     {
       "i": 9,
@@ -4580,7 +4580,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Advantages for building relocation • Save cost by 30%~60% • Save time by 25%~30% • Environmental protection: less construction  waste, dust, and noise.  As compared with rebuilding a new one"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-012.jpg"
     },
     {
       "i": 9,
@@ -4592,7 +4592,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Development of building relocation techniques  move a house in the 1860s – New Plymouth, New Zealand"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-013.jpg"
     },
     {
       "i": 9,
@@ -4604,7 +4604,7 @@ const { Q, P, N, notes, vocab, more } = {
         "New relocation techniques were developed in  early 20th century. The system consists of  Development of building relocation techniques • Raising/supporting technique • Translation track • Traction (pushing or pulling) technique • Rotation technique"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-014.jpg"
     },
     {
       "i": 9,
@@ -4616,7 +4616,7 @@ const { Q, P, N, notes, vocab, more } = {
         "The Science Hall, now Calvin Hall, a 6,000-ton building, at State University of Iowa, which was moved in 1899"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-015.jpg"
     },
     {
       "i": 9,
@@ -4628,7 +4628,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Science Hall during the move, 1899. • Translation: 675 six-inch rollers • Raising and support: 800 jacks and wooden  joists • Pushing technique: 30 jacks • Rotation technique: turning jackscrews (180  degree)"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-016.jpg"
     },
     {
       "i": 9,
@@ -4640,7 +4640,7 @@ const { Q, P, N, notes, vocab, more } = {
         "The Empire Theater on 42nd Street, NY  The whole Empire Theater, built in 1912, the 3,700 ton structure was lifted from its foundation and moved 168 feet (51m) westwards in 1997."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-017.jpg"
     },
     {
       "i": 9,
@@ -4650,7 +4650,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "柱两侧设置支承，通过横梁把柱荷载转至千斤顶。",
       "en": [],
       "extra": "The beam picks up the column load and transfers it to jacks on either side.",
-      "img": ""
+      "img": "slides/09-018.jpg"
     },
     {
       "i": 9,
@@ -4660,7 +4660,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "读图时沿上部柱、支承构件、滑动界面到临时基础依次说明。",
       "en": [],
       "extra": "The temporary foundation supports the moving assembly beneath the column.",
-      "img": ""
+      "img": "slides/09-019.jpg"
     },
     {
       "i": 9,
@@ -4670,7 +4670,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "图示千斤顶、反力构件和轨道的相对位置。",
       "en": [],
       "extra": "The jack pushes against a reaction bracket along the track.",
-      "img": ""
+      "img": "slides/09-020.jpg"
     },
     {
       "i": 9,
@@ -4682,7 +4682,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Moved by barge from Patchogue to Davis Park, Fire Island, it weighed 165 tons and was 3,200 square feet."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-021.jpg"
     },
     {
       "i": 9,
@@ -4694,7 +4694,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Shubert Theater, Minnesota, 1999  Moving the Shubert Theater  moving trail"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-022.jpg"
     },
     {
       "i": 9,
@@ -4706,7 +4706,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Flatbed wheel"
       ],
       "extra": "The slide shows a wheel assembly beneath a flatbed used to move a building.",
-      "img": ""
+      "img": "slides/09-023.jpg"
     },
     {
       "i": 9,
@@ -4718,7 +4718,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Self-propelled modular transporter  A self-propelled modular transporter or sometimes self-propelled modular trailer (SPMT) is a platform vehicle with a large array of wheels. SPMTs are used for transporting massive objects such as large bridge sections, oil refining equipment, motors and other objects that are too big or heavy for trucks."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-024.jpg"
     },
     {
       "i": 9,
@@ -4728,7 +4728,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "房屋及大体量构件由多轴车组承托。",
       "en": [],
       "extra": "Several axle lines distribute the load under the transport platform.",
-      "img": ""
+      "img": "slides/09-025.jpg"
     },
     {
       "i": 9,
@@ -4740,7 +4740,7 @@ const { Q, P, N, notes, vocab, more } = {
         "On the night between the 18th and 19th September 1999, the Copenhagen Airport in Denmark was shortly closed while the Lauritzen Terminal was transported more than two kilometres across the runways on 755 wheels, which were remote-controlled by computer."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-026.jpg"
     },
     {
       "i": 9,
@@ -4752,7 +4752,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Design and operation  Reaction bracket  Joist  Hydraulic jack Structure  Colosseum  Track Roller  Platform"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-027.jpg"
     },
     {
       "i": 9,
@@ -4764,7 +4764,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Joist and track act as a foundation and a path  during moving: at the original place, along the  path, at the new place • Platform acts as a support for the structure and is  used to transfer the upper load onto the joist • Traction system: roller type, sliding type and  wheel type • Connection design between platform and new  foundation"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-028.jpg"
     },
     {
       "i": 9,
@@ -4776,7 +4776,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Identification and inspection • To collect the geotechnical investigation report,  design drawings, construction information, service  condition, environmental condition, an so on. • To check the settlement, differential settlement  and tilt of building. • To check the bearing capacity of subsoil along the  designed moving path • To check the strength, cracks of structure  elements"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-029.jpg"
     },
     {
       "i": 9,
@@ -4786,7 +4786,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "均匀沉降一般不开裂，整体倾斜常少裂，差异沉降引起相对变形时易开裂。",
       "en": [],
       "extra": "Uniform settlement, tipping settlement and differential settlement have different effects on cracking.",
-      "img": ""
+      "img": "slides/09-030.jpg"
     },
     {
       "i": 9,
@@ -4798,7 +4798,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Definition of differential settlement"
       ],
       "extra": "Differential settlement is the difference in vertical movement between two points.",
-      "img": ""
+      "img": "slides/09-031.jpg"
     },
     {
       "i": 9,
@@ -4810,7 +4810,7 @@ const { Q, P, N, notes, vocab, more } = {
         "the Leaning Tower in Pisa"
       ],
       "extra": "The Leaning Tower of Pisa introduces the problem of foundation movement.",
-      "img": ""
+      "img": "slides/09-032.jpg"
     },
     {
       "i": 9,
@@ -4820,7 +4820,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "借游客借位“扶塔”讨论倾斜能否靠简单反推解决。",
       "en": [],
       "extra": "What evidence would explain the tilt of the tower?",
-      "img": ""
+      "img": "slides/09-033.jpg"
     },
     {
       "i": 9,
@@ -4832,7 +4832,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Did they do it on purpose?  There are some of towers in Pisa, which are leaning.  The architects in middle ages only cared about aesthetics, but not soil foundation."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-034.jpg"
     },
     {
       "i": 9,
@@ -4842,7 +4842,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "识别粉土、砂层、不同深度黏土、地下水与基础位置。",
       "en": [],
       "extra": "The soil profile shows layers of sand, silt and clay beneath the foundation.",
-      "img": ""
+      "img": "slides/09-035.jpg"
     },
     {
       "i": 9,
@@ -4854,7 +4854,7 @@ const { Q, P, N, notes, vocab, more } = {
         "How to rehab it back?  830 tons lead block  Dig the soil out"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-036.jpg"
     },
     {
       "i": 9,
@@ -4866,7 +4866,7 @@ const { Q, P, N, notes, vocab, more } = {
         "a building in Mexico city"
       ],
       "extra": "This slide illustrates building settlement in Mexico City.",
-      "img": ""
+      "img": "slides/09-037.jpg"
     },
     {
       "i": 9,
@@ -4878,7 +4878,7 @@ const { Q, P, N, notes, vocab, more } = {
         "cracks in historic building"
       ],
       "extra": "Document the location and direction of cracks before relating them to building movement.",
-      "img": ""
+      "img": "slides/09-038.jpg"
     },
     {
       "i": 9,
@@ -4890,7 +4890,7 @@ const { Q, P, N, notes, vocab, more } = {
         "heritage buildings in the Indian state of Gujarat"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-039.jpg"
     },
     {
       "i": 9,
@@ -4902,7 +4902,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Reinforcement and repair • Structural reinforcement • Concrete structure: increasing cross section,  prestressing method, pasting steel plate and  carbon fibre • Timber structure: Steel/fibre wire winding method,  clamping plate, local underpinning • Masonry structure: clamping plate, grouting, and  steel frame"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-040.jpg"
     },
     {
       "i": 9,
@@ -4914,7 +4914,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Concrete structure  Increase cross section"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-041.jpg"
     },
     {
       "i": 9,
@@ -4926,7 +4926,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Prestressing method"
       ],
       "extra": "Prestressing changes the force distribution by applying a force to the member in advance.",
-      "img": ""
+      "img": "slides/09-042.jpg"
     },
     {
       "i": 9,
@@ -4938,7 +4938,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Paste carbon fibre  Paste steel plate"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-043.jpg"
     },
     {
       "i": 9,
@@ -4950,7 +4950,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Timber structure"
       ],
       "extra": "The photographs show supports, bracing and metal fittings used in timber repairs.",
-      "img": ""
+      "img": "slides/09-044.jpg"
     },
     {
       "i": 9,
@@ -4962,7 +4962,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Masonry structure"
       ],
       "extra": "The images show how a crack can be bridged at the bed joints and how a wall may be reinforced.",
-      "img": ""
+      "img": "slides/09-045.jpg"
     },
     {
       "i": 9,
@@ -4974,7 +4974,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Reinforcement and repair • Crack repair"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-046.jpg"
     },
     {
       "i": 9,
@@ -4986,7 +4986,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Load and load combination • Dead load, live load, wind load, seismic load,  traction load during moving • Some components only work during moving,  thus their reliability can be reduced properly. • Regarding permanent component, the wind  load, seismic load can be considered as  equal to building a new building."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-047.jpg"
     },
     {
       "i": 9,
@@ -4998,7 +4998,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Load and load combination • Regarding the component only working  during moving, the decade wind can be used  while the seismic load can be neglected. • The acceleration induced by building moving  is small, since the moving speed is slow."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-048.jpg"
     },
     {
       "i": 9,
@@ -5010,7 +5010,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Traction system design • roller type, sliding type and wheel  type"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-049.jpg"
     },
     {
       "i": 9,
@@ -5022,7 +5022,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Traction system design • roller type  Advantages: small resistance, fast moving speed,  small vibration, easy operation  Disadvantage: large bearing load to cause roller  deformation  Roller diameter: 40~100mm  Category: solid steel roller, seamless steel tube with  high strength concrete or polymer"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-050.jpg"
     },
     {
       "i": 9,
@@ -5034,7 +5034,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Distribution type: integral arrangement, local  arrangement  Traction system design  Load-bearing wall Load-bearing pillar"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-051.jpg"
     },
     {
       "i": 9,
@@ -5046,7 +5046,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Traction system design • sliding type  Advantages: smooth and steady, good resistance to  wind, small vibration, easy operation  Disadvantage: large friction • wheel type  Advantages: long distance moving  Disadvantage: light structure  I-beam"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-052.jpg"
     },
     {
       "i": 9,
@@ -5058,7 +5058,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Traction system design  F/kN  s/mm 5mm  G=111kN  1.2G  1.4G  Roller D=18mm  Starting traction is 25% greater than the traction during moving.  Starting traction  Traction during moving"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-053.jpg"
     },
     {
       "i": 9,
@@ -5070,7 +5070,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Traction system design  F/kN  G 1.2G 1.4G  D=18mm  D=40mm  D=60mm  The starting traction is reduced with increase of roller diameter. The friction coefficient is in a range 0.015~0.03"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-054.jpg"
     },
     {
       "i": 9,
@@ -5082,7 +5082,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Traction system design • Field test  y = 0.0341x + 661.03  R² = 0.9636  0  2000  4000  6000  8000  10000  12000  14000  0 100000 200000 300000 400000  Starting traction/kN  Weight of building/kN  The friction coefficient in field is in a range 0.036~0.08"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-055.jpg"
     },
     {
       "i": 9,
@@ -5094,7 +5094,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Traction system design  F=kfG  Based on the above analysis, the change in traction during moving is approximately linear with the structure weight.  F is the traction; k is the modified coefficient considering the diameter of roller, pressures applied on the roller and the flatness of track, typically from 1.5 to 2.0; f is the frictional coefficient; G is the structure weight. The effect of lubricant is not considered, which would reduce the traction by 25%."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-056.jpg"
     },
     {
       "i": 9,
@@ -5106,7 +5106,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Type of driving force design • Pushing type  The reaction bracket is installed on the back of building. With the building moving, additional brackets have to be behind jack. It is hard for long distance relocation."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-057.jpg"
     },
     {
       "i": 9,
@@ -5118,7 +5118,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Type of driving force design • Pulling type  The reaction bracket is installed in the front of building. One end of high strength steel strand is fixed to the jack, and the other end is fixed to the platform."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-058.jpg"
     },
     {
       "i": 9,
@@ -5130,7 +5130,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Platform design • Design principles • Reliable connection with original load-bearing  components to ensure the load can transfer  effectively to the platform • During moving, the platform can transfer the  horizontal force effectively and had minor  influence on the above structure • Sufficient stiffness and strength to prevent from  large deformation and failure"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-059.jpg"
     },
     {
       "i": 9,
@@ -5142,7 +5142,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Clamp plate Joist  inclined support"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-060.jpg"
     },
     {
       "i": 9,
@@ -5154,7 +5154,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Joist and track design • Design principles • Flatness • Supply sufficient reaction • Sufficient stiffness and strength to prevent from  large deformation and failure"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-061.jpg"
     },
     {
       "i": 9,
@@ -5166,7 +5166,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Foundation on new site  Foundation along moving path  Foundation on original site"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-062.jpg"
     },
     {
       "i": 9,
@@ -5178,7 +5178,7 @@ const { Q, P, N, notes, vocab, more } = {
         "The Relocation Process  Selecting the new site Permitting  Lifting the building Preparing the new site  Moving the building Restoring the old site  Operation"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-063.jpg"
     },
     {
       "i": 9,
@@ -5190,7 +5190,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Case history • Sept. 2, 2017, The main hall of the 130-year-old Yufo  temple began its integral relocation on Saturday as a part of the temple's protective renovation project. The main hall will be moved northward 30.66 meters, raised up 1.05m in two weeks."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-064.jpg"
     },
     {
       "i": 9,
@@ -5202,7 +5202,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Case history"
       ],
       "extra": "This is the main hall of the Jade Buddha Temple in Shanghai.",
-      "img": ""
+      "img": "slides/09-065.jpg"
     },
     {
       "i": 9,
@@ -5214,7 +5214,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Case history  30,000-Ton Bus Terminal Moved Horizontally In Xiamen, China  2.21.2019 4.1.2019"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-066.jpg"
     },
     {
       "i": 9,
@@ -5226,7 +5226,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Case history • Built in 2015, with three  storeys above the ground and two underneath. • Move to a nearby street  to facilitate a high-speed railway project"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-067.jpg"
     },
     {
       "i": 9,
@@ -5238,7 +5238,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Case history • Require the building to make a 90-degree turn horizontally  using one side of it as the centre point. • The building measures 162 metres (531 feet) long and 33.6  metres (110 feet) wide. The far side would need to slide along the ground for as far as 288 metres (945 feet) to help the building reach the destination."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-068.jpg"
     },
     {
       "i": 9,
@@ -5250,7 +5250,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Case history • Put 532 hydraulic jacks  underneath that can move forwards automatically after pushing the structure up, bringing the building with them. • The hydraulic jacks worked 24 hours without a stop and the bus terminal  was pushed forwards for 10 to 20 metres (32.8 to 65.6 feet) a day."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-069.jpg"
     },
     {
       "i": 9,
@@ -5262,7 +5262,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• More efficient • More Intelligent • Net - work  Future tendency"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-070.jpg"
     },
     {
       "i": 9,
@@ -5274,7 +5274,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Thank you!"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/09-071.jpg"
     },
     {
       "i": 10,
@@ -5286,7 +5286,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Introduction to Material Conservation of Architectural Finishing. Shibing Dai, Architectural Conservation Laboratory, Tongji University."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-001.jpg"
     },
     {
       "i": 10,
@@ -5298,7 +5298,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Questions-You are welcome to Tongji University  1 - Is the entrance gate a heritage Building? 2- What kind of materials are the architectural finishes? 3- What kinds of defects have you identified? 4 – What kind of method statements should you specify if you are going to restore the gate? 5- Do you need a permission to do restoration?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-002.jpg"
     },
     {
       "i": 10,
@@ -5310,7 +5310,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Content • Types of materials as the finishing of built heritage • Conservation approaches – guidelines and processes • Special Topic: Conservation and restoration of Shanghai plaster水刷石"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-003.jpg"
     },
     {
       "i": 10,
@@ -5322,7 +5322,7 @@ const { Q, P, N, notes, vocab, more } = {
         "木材Wood  传统木结构建筑  大木作  小木作 木结构工业遗产 传统木结构建筑  Wood was and still is the most applied building material."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-004.jpg"
     },
     {
       "i": 10,
@@ -5334,7 +5334,7 @@ const { Q, P, N, notes, vocab, more } = {
         "木材-木门窗/木构件-色彩  面  底  上海新华路315号，2021  Wood was also a decorative element. Varnish or decorative coat on wood is also regarded as Architectural Finishes which protect building parts and hold historical and scientific values."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-005.jpg"
     },
     {
       "i": 10,
@@ -5346,7 +5346,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Wood represents authentic values of architectural heritage. Conservation and restoration of built wooden heritage are the first priorities, replacement or rebuild can only be done in case other options are not given."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-006.jpg"
     },
     {
       "i": 10,
@@ -5356,7 +5356,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "观察雕刻、表面色层与局部缺损，先记录再决定干预。",
       "en": [],
       "extra": "The carved wood retains surface finishes that may provide evidence of earlier decoration.",
-      "img": ""
+      "img": "slides/10-007.jpg"
     },
     {
       "i": 10,
@@ -5368,7 +5368,7 @@ const { Q, P, N, notes, vocab, more } = {
         "The interior earthen finishing of the Ancient Pingyao City. Can we change the interior earthen finishing of The Pingyao City Wall into brick? No. Because the earthen finishing represents the values , like historic values.  Earth 土"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-008.jpg"
     },
     {
       "i": 10,
@@ -5380,7 +5380,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Most or all historic earth materials are not water resistant  Rammed earth , 16th century 24 h after contacting with water"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-009.jpg"
     },
     {
       "i": 10,
@@ -5392,7 +5392,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Earth-lime Plaster –山西生土/石灰  Such earth-lime plaster finishes are support of mural paintings or coloring, besides a decorative  function, they have also function of protecting building elements from weathering. The  earth and lime plaster should not be replaced by cement plasters."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-010.jpg"
     },
     {
       "i": 10,
@@ -5404,7 +5404,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Authentic restoration using traditional materials and craftmanship 严格按照传统工法进行墙体修复  Pebble stone + river sand +lime +Tong Oil= rammed lime concrete  Foundation: lime concrete  Rammed earth wall with earthen and lime plaster"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-011.jpg"
     },
     {
       "i": 10,
@@ -5416,7 +5416,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Natural Stones  The natural stones used as architectural materials vary also from region to region, due to locally available resources, petrology and logistics. The greatest building of natural stone represents the Great Wall, in which the natural stones are used as foundation, filling, gate and inscription."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-012.jpg"
     },
     {
       "i": 10,
@@ -5428,7 +5428,7 @@ const { Q, P, N, notes, vocab, more } = {
         "天然石材在建筑中的应用 -中国历史建筑 Natural stones used in traditional Chinese architecture  基础、台基wall and basement  栏杆 地面与柱础 Pavement and foundation  碑塔、石雕 石券 Stone monuments, like tower, pagoda"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-013.jpg"
     },
     {
       "i": 10,
@@ -5440,7 +5440,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Igneous stones are formed by the cooling of magma.  All natural stone are classified into three groups of rock types based on their geological origins.  Sedimentary stones are formed by the accumulation of fragments of existing rocks or material of biological origin (such as shells), or by chemical precipitation of sediments.  Metamorphic stones are formed by the alteration of igneous or sedimentary stone by extreme heat or pressure."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-014.jpg"
     },
     {
       "i": 10,
@@ -5452,7 +5452,7 @@ const { Q, P, N, notes, vocab, more } = {
         "天然石材的类型-化学成分分类 Classification of natural stone according to chemical composition：  Sandstone monuments Sandstone masonry (city wall of Chongqing)  硅酸盐岩石Silicate Stone：砂岩sandstone"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-015.jpg"
     },
     {
       "i": 10,
@@ -5464,7 +5464,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Representative carbonate stone monuments 重要的碳酸盐石构  (A=Longmen Gottoes, buddha statue carved in dolomitic limestone; B=Huashan pictographs on limestone cliff; C=lime stone inscription on the Great Wall; D=dolomite marble in the Forbidden City, Beijing; E=carving of a person playing football on the surface of a Han Dynasty limestone pagoda; F=Underground Palace of the Ming Dynasty Ding Mausoleum in Beijing)"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-016.jpg"
     },
     {
       "i": 10,
@@ -5476,7 +5476,7 @@ const { Q, P, N, notes, vocab, more } = {
         "石灰石（太湖青石）化学或碎屑沉积岩石；强度比较高，抗压可以达到100Mpa；孔隙率低，；几 乎不吸水（台基）；硬度低-中等(3-3.5)，易于雕刻；不耐酸雨，不耐碱；颜色：黑、灰、黄等  石灰石（太湖石）  Natural Stones used in Shanghai as architectural finishings – Lime Stone"
       ],
       "extra": "The lecture describes a dense limestone with low water absorption and a surface that is easy to carve.",
-      "img": ""
+      "img": "slides/10-017.jpg"
     },
     {
       "i": 10,
@@ -5488,7 +5488,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Ningbo Green Stone was used as façade finishing, while granite as foundation, window frame and steps 广东路102号-天然石材及不同清洁效果  绿色火山岩形成的古锈  金山石的古锈  Natural Stones used in Shanghai as architectural finishings  – No.102，Guangdong Road"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-018.jpg"
     },
     {
       "i": 10,
@@ -5500,7 +5500,7 @@ const { Q, P, N, notes, vocab, more } = {
         "上海浦发银行（国家级文物）， 主立面采用花岗石，部分有起 皮等劣化 SPD –Bank: Granite National Monument  Natural Stones used in Shanghai as architectural finishings – Granite"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-019.jpg"
     },
     {
       "i": 10,
@@ -5512,7 +5512,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Not so often lime stone was used as exterior finishing. The cornerstone of the former  Lester School and Henry Lester Institute of Technical Education is lime stone, might come from Europe. 雷士德工学院旧址的奠基石为大理石"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-020.jpg"
     },
     {
       "i": 10,
@@ -5524,7 +5524,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Deterioration of Granite: crusts, difficult to prevent such weathering"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-021.jpg"
     },
     {
       "i": 10,
@@ -5536,7 +5536,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Clay Brick - most important construction and architectural material in China"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-022.jpg"
     },
     {
       "i": 10,
@@ -5548,7 +5548,7 @@ const { Q, P, N, notes, vocab, more } = {
         "河北金山岭长城：铭文砖及砖雕照壁 Clay Brick was widely used in the Ming Dynasty in China, for construction of the Great Wall"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-023.jpg"
     },
     {
       "i": 10,
@@ -5560,7 +5560,7 @@ const { Q, P, N, notes, vocab, more } = {
         "中国尚保留的中世纪年代的土砖窑-改烧工艺花盆-2008于江苏泰州  A medieval-era clay brick kiln in China - converted to a craft flowerpot – 2008 in Taizhou, Jiangsu- High Energy Consumption !"
       ],
       "extra": "An old brick kiln in Taizhou was adapted to produce decorative flowerpots.",
-      "img": ""
+      "img": "slides/10-024.jpg"
     },
     {
       "i": 10,
@@ -5572,7 +5572,7 @@ const { Q, P, N, notes, vocab, more } = {
         "清水砖墙-红砖青砖Mix of red and grey bricks in Shanghai  上海西童女校（塘沽路390号），清水砖墙  上海原总商会，清水红砖"
       ],
       "extra": "Exposed brickwork in Shanghai can combine red and grey bricks.",
-      "img": ""
+      "img": "slides/10-025.jpg"
     },
     {
       "i": 10,
@@ -5584,7 +5584,7 @@ const { Q, P, N, notes, vocab, more } = {
         "近现代砖如泰山砖：陶土烧制，面层粗糙,1920-30，上海。疙瘩砖：天津，1930s Clinker，tiles were produced in Shanghai from the end of 19th century. Over burnt bricks  近现代砖Mordern and contemporary bricks in Shanghai and Tianjin"
       ],
       "extra": "The examples include rough-faced clay bricks and overburnt bricks.",
-      "img": ""
+      "img": "slides/10-026.jpg"
     },
     {
       "i": 10,
@@ -5596,7 +5596,7 @@ const { Q, P, N, notes, vocab, more } = {
         "From English Heritage • In 1796 James Parker obtained the patent  for Roman Cement • In 1824 Joseph Aspdin patented Portland cement. • After Great Exhibition/London in 1851 the cement became modern material. • Cement （+lime)-based architectural materials became popular.  Architectural materials based on Inorganic Binders Lime-Cement"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-027.jpg"
     },
     {
       "i": 10,
@@ -5608,7 +5608,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Natural plasters-lime plasters or lime stucco  Lime was still widely used as architectural materials from end of 19th century to 1930th in China . Lime plaster on a façade, and a lime wash on a clay (lime) plaster façade are Architectural finishes of traditional and modern buildings."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-028.jpg"
     },
     {
       "i": 10,
@@ -5620,7 +5620,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• NUS Baba House, built in 1895, in Singapore • Besides wood, Lime stucco, tiles and natural stone(granite) were used to decorate the interior surface"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-029.jpg"
     },
     {
       "i": 10,
@@ -5632,7 +5632,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Types of lime stucco found at the NUS – Singapore Baba House"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-030.jpg"
     },
     {
       "i": 10,
@@ -5644,7 +5644,7 @@ const { Q, P, N, notes, vocab, more } = {
         "石灰及水硬性石灰按强度及生产过程分类（参照2015年欧洲标准EN459-1）  石灰类型  Type 亚类及技术要求Sub-type and specification 代号 Symbol  28天抗压强度 （Mpa） Compressive strength in 28d 气硬性石  灰Air Lime(hydr  ated lime)  钙质石灰Calcium Lime CL -  镁质石灰Dolomitic Lime DL -  具水硬性  的石灰 lime with Hydraulic properties  天然水硬石灰  Natural Hydraulic lime  由天然泥灰岩烧制、消解  而成，不添加任何助剂  NHL1 0.5-3  NHL2 2-7  NHL3.5 3.5-10  NHL5 5-15  调合石灰 (Formulated  Lime)  指添加各种石灰、水泥、 矿渣、硅微粉等配制出的 具水硬性的石灰，当水泥  含量大于10%必须标注  FL2 2-7  FL3.5 3.5-10  FL5 5-15  （狭义）水硬 石灰Hydraulic  lime  由活性组分等生产的非天 然水硬性石灰，如火山灰  石灰  HL 2 2-7  HL3.5 3.5-10  HL 5 5-15  不是所有的建筑石灰都适合文化遗产保护！ Not all building limes are suitable for heritage conservation  Not suitable 不合适  NOT Suitable 不合适"
       ],
       "extra": "Air lime and hydraulic lime differ in how they harden. Compatibility with the historic substrate matters.",
-      "img": ""
+      "img": "slides/10-031.jpg"
     },
     {
       "i": 10,
@@ -5656,7 +5656,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Concrete from structural to architectural finishes 从粗犷工程 到纤细的建筑饰面  Built between 1956 and 1962，the body of Coventry Cathedral/英国  The Glenfinnan Viaduct was built in mass concrete between 1897 and 1901 by Sir Robert McAlpine  1933 –老场坊原来是原上海工部局宰牲场 上海混凝土建筑的代表  清水混凝土 丰富的表面构造 属于混凝土的价值 一部分"
       ],
       "extra": "The texture of exposed concrete can be part of its heritage value.",
-      "img": ""
+      "img": "slides/10-032.jpg"
     },
     {
       "i": 10,
@@ -5668,7 +5668,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Modern arts of concrete"
       ],
       "extra": "The photographs show sculptures and close-up views of their concrete surfaces.",
-      "img": ""
+      "img": "slides/10-033.jpg"
     },
     {
       "i": 10,
@@ -5678,7 +5678,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "雕塑与桥梁并列，比较成形、表面及使用环境。",
       "en": [],
       "extra": "Compare the surface of the sculpture with the exposed concrete of the bridge.",
-      "img": ""
+      "img": "slides/10-034.jpg"
     },
     {
       "i": 10,
@@ -5690,7 +5690,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Case-study: Concrete Restoration  Bastion Wall of the residential estate Römerstadt in Frankfurt am Main, built from 1927-1928  Objective target: → Restoration mortar and plaster-system In order to conserve and consolidate a sustaining wall with corroded reinforcement  © Dr. Tanja Dettmering  Patterns of plaster and painting-system  Bildquelle: Tanja Dettmering  24"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-035.jpg"
     },
     {
       "i": 10,
@@ -5702,7 +5702,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Damage images of affacted concrete, exposed reinforcement  →Restoration plaster and paint for protection against corrosion → Protection against Water und CO2 ! (Descending alkality) → Technical and optical inserting in the existing fabric  © Dr. Tanja Dettmering  Exposed reinforcement and defected mural crown  *Technische Regel „Instandhaltung von Betonbauwerken TR1 und 2, Jan. 2021 Bildquellen: Tanja Dettmering"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-036.jpg"
     },
     {
       "i": 10,
@@ -5714,7 +5714,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Conservation of the old substance and protection against corrosion  Mortar analysis: Frankfurt, Römerstadt Pr. 1 - Bastion, Plaster on concrete  Original concrete and plaster with damage image  Mortar analysis: Frankfurt, Römerstadt Pr. 3 - Bastion, Mural sustaining concrete  © Dr. Tanja Dettmering  Bildquellen: Tanja Dettmering (li.), Institut für Steinkonservierung e.V. (re.)  Mortar analysis: Frankfurt, Römerstadt Pr. 1 - Bastion, Plaster on concrete Mortar analysis: Frankfurt, Römerstadt Pr. 1 - Bastion, Plaster on concrete"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-037.jpg"
     },
     {
       "i": 10,
@@ -5726,7 +5726,7 @@ const { Q, P, N, notes, vocab, more } = {
         "© Dr. Tanja Dettmering  Bildquellen: Tanja Dettmering  Case-study: copy of the pillar of Jupiter, Mainz  Development of a slurry with painting for protecting of the original tamped concrete"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-038.jpg"
     },
     {
       "i": 10,
@@ -5738,7 +5738,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Thin-section-photography of the pattern with slurry and final coating  © Dr. Tanja Dettmering  On the artificial stone well-bonding slurry (Solsilicate) with air pores and final coat (polymerisate) opake  29  Bildquelle: Tanja Dettmering"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-039.jpg"
     },
     {
       "i": 10,
@@ -5750,7 +5750,7 @@ const { Q, P, N, notes, vocab, more } = {
         "传统仿石装饰砂浆Stone imitated plasters based on cement-lime:  Dry dash & Wet dash 拉毛；水磨石；水刷石；干粘石；斩假石  天然或彩色水泥：（彩色）水泥或掺矿物颜料Natural or pigmented cements as  binder  质感：石渣、玻璃、矿渣或陶瓷碎粒Aggregates from natural stones, pebbles,  sand or artificial materials like slacke  Application and after-treatment 装饰效果：表面处理, dash, wash"
       ],
       "extra": "The binder, aggregate and finishing technique together determine the appearance of imitation stone.",
-      "img": ""
+      "img": "slides/10-040.jpg"
     },
     {
       "i": 10,
@@ -5762,7 +5762,7 @@ const { Q, P, N, notes, vocab, more } = {
         "How shall we conserve such finishing: Conservation Guidelines  The Object of the repair work is to preserve and give renewed life (reveal) to fine and old buildings, …and in so doing to avoid making reproduction to take the place of damaged features or missing parts -conservative repair=restoration  - Repair of Ancient Building by A. R. Powys, 1929 (S.P.A.B.)  修缮的目的是保存并赋予精美和 古老的建筑新的生命，避免重建"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-041.jpg"
     },
     {
       "i": 10,
@@ -5774,7 +5774,7 @@ const { Q, P, N, notes, vocab, more } = {
         "保护工作属于探险，采取安全可靠方法避免建筑面临危险！  Conservation is an adventure, not to risk the buildings, go more for  secure way!  少而有效干预原则: The heritage should be disturbed as little as possible  -B. Mouton ，2017 上海"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-042.jpg"
     },
     {
       "i": 10,
@@ -5786,7 +5786,7 @@ const { Q, P, N, notes, vocab, more } = {
         "历史装饰抹灰的保护理念Principles for conservation of decorative plasters • Historic plasters are part of authenticity of built heritage. Preserving authenticity shall be always encouraged by retaining as much of the existing fabric as is technically possible • Historic Plasters are “Authentic materials”, they can describe: 真实性原材料 • Original historic fabric; 历史的 • Later alterations as evidence of historic events; 后期添加的代表历史事件的 • Or: a new repair carried out in traditional techniques.传统工法 • Re-plastering (restoration) may in some cases be part of the preservation (of other elements). 重修是保护措施的重要组成部分  English description based on Dr Gesa Schwantes"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-043.jpg"
     },
     {
       "i": 10,
@@ -5798,7 +5798,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Preventive conservation预防性保护  Preventive conservation involves any actions taken to prevent or delay the deterioration of cultural heritage. 预防性保护是预防或延缓文化遗产劣化的所有措施 The primary goal is to identify and reduce potential hazards to heritage with thoughtful control of their surroundings.  Collections care - Wikipedia en.wikipedia.org/wiki/Preventive_conservation"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-044.jpg"
     },
     {
       "i": 10,
@@ -5810,7 +5810,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Conservation Process 保护过程  By Dr Gesa Schwantes"
       ],
       "extra": "Examination and diagnosis inform the assessment of needs, the choice of actions and subsequent care.",
-      "img": ""
+      "img": "slides/10-045.jpg"
     },
     {
       "i": 10,
@@ -5822,7 +5822,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Assessment: values"
       ],
       "extra": "I would first identify the features that carry heritage value and record their condition.",
-      "img": ""
+      "img": "slides/10-046.jpg"
     },
     {
       "i": 10,
@@ -5834,7 +5834,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Mapping: Identification and documentation of condition by investigation or analysis of the cause or nature of a defect/condition."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-047.jpg"
     },
     {
       "i": 10,
@@ -5846,7 +5846,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Restoration actions involve structural intervention and non-structural intervention.  structural intervention non-structural  © English Heritage"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-048.jpg"
     },
     {
       "i": 10,
@@ -5858,7 +5858,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Structural intervention to preserve the finishing. Lime mortars are more compatible for bedding and pointing of historical masonries .  © English Heritage"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-049.jpg"
     },
     {
       "i": 10,
@@ -5870,7 +5870,7 @@ const { Q, P, N, notes, vocab, more } = {
         "砖石墙的主要非结构干预技术方法  1. 清理、清洁（保存保留的有价值的） 2. 砖的处理：重砌、保存、修复、替换（掏换）Plastic repair (塑形 修复，牺牲性修复） 3. 接缝处理：历史与新使用功能的平衡 4. 材料强度增强- 砖等渗透增强 5. 憎水、防水、控湿？  The main (non-structural ) technical methods of restoration (kind of Intervention) for masonry wall finishing • Clearing, cleaning (preservation of valuable preserved elements) • Treatment of stone/bricks: re-laying, conservation, restoration, replacement , Plastic repair, sacrificial protection) • Jointing: balancing historical and new functions • Material strength enhancement - brick and other penetrating consolidation • Water repellency, waterproofing, moisture control?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-050.jpg"
     },
     {
       "i": 10,
@@ -5882,7 +5882,7 @@ const { Q, P, N, notes, vocab, more } = {
         "上海理工大学，校长办公楼石柱， 2008。岩性未研究，但是属于绿色 火山碎屑岩。2008年采用无水清洁， 石灰+岩屑修复. Pillars of volcanic stones, deteriorated by natural and incorrect repair works. Here cleaning with poulticing technique.  7天后  Natural Stones used in Shanghai as architectural finishings – Volcanic stones"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-051.jpg"
     },
     {
       "i": 10,
@@ -5892,7 +5892,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "图中先临时支承，清理空隙内松散物，分阶段由下向上灌注，再修补孔槽，保留原抹面。",
       "en": [],
       "extra": "The diagram shows how detached render can be supported, grouted in stages and retained in place.",
-      "img": ""
+      "img": "slides/10-052.jpg"
     },
     {
       "i": 10,
@@ -5904,7 +5904,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Injection to fix delaminated plasters"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-053.jpg"
     },
     {
       "i": 10,
@@ -5916,7 +5916,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Monitoring-to understand the defects, and durability of conservation measurements"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-054.jpg"
     },
     {
       "i": 10,
@@ -5928,7 +5928,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Special topic: Conservation and restoration of Shanghai plaster  专题：水刷石（上海批荡）的保护与修复"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-055.jpg"
     },
     {
       "i": 10,
@@ -5940,7 +5940,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Mortar砂浆: a mixture of binder and sand 广义 砂浆, 石灰水泥+砂，狭义砌筑砂浆， Plaster批荡、抹灰粉刷：historically lime/gypsum plaster, now general term 粉刷=批荡=抹灰 Stucco ：decorative fining with cement-sand mixture: 装饰粉刷，作为装饰面 Render：外墙装饰粉刷creating two-dimensional images or animations showing the attributes of a proposed architectural design  抹灰术语Terms"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-056.jpg"
     },
     {
       "i": 10,
@@ -5952,7 +5952,7 @@ const { Q, P, N, notes, vocab, more } = {
         "水刷石（洗石子，上海话汏石子）  Shanghai plaster is a finishing consisting of exposed aggregates, inorganic binders with/without pigments, which are mixed, plastered on site by hand (or molded). The binder on the surface was washed off before the plaster initially sets.  Common mineral binders for shanghai plaster are cement, lime and/or natural hydraulic lime. Common aggregates are natural sands, stone/glass chips, slack and pure minerals.  Shanghai plaster is a cement-based plaster, differs from other traditional lime plaster.  Most of shanghai plaster was applied on site, but there are many historic shanghai plaster found in Mainland China was precasted."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-057.jpg"
     },
     {
       "i": 10,
@@ -5964,7 +5964,7 @@ const { Q, P, N, notes, vocab, more } = {
         "水刷石的用料-实际上很复杂 Components of a shanghai plaster  石子、石渣（天然或加固碎石）Local/natural and artificial • Black黑：glass玻璃、slag 矿渣、Tourmaline电气石 • white 白：calcite方解石晶体、dolomite marble汉白玉, Oyster shell等 • grey灰：granite花岗岩石子、limestone or 灰色石子 • other colors yellow 黄：river/sea sand, or yellow stone , glass Binder 水泥cement • white 白水泥 • Portland cement 土水泥（类似今天的天然水硬石灰）, similar to modern natural hydraulic lime • grey cement 灰水泥（波特兰水泥） Binder: High calcium lime 石灰-调色、调强度  Stone powder 石粉-调色、调凝结时间、调强度  Pigment 色粉-调色"
       ],
       "extra": "Glass, slag, stone and shell fragments can change the colour and texture of the finish.",
-      "img": ""
+      "img": "slides/10-058.jpg"
     },
     {
       "i": 10,
@@ -5976,7 +5976,7 @@ const { Q, P, N, notes, vocab, more } = {
         "1870：日本开始生产水泥Cement was produced in Japan, 1880：日工部省“人造石制造所” imitated stone was developed shortly after the production of cement. Stone coating 石涂was developed 1895：Stone coating and terrazzo was introduced into Taiwan 日本占领台湾， 洗石子、磨石子技术进入台湾 1905：Stone coating was introduced into Dalian 日本战胜俄国，洗石子、磨 石子技术进入大连 1906-1911(?)：“Stone coating” was introduced into SHANGHAI上海开始 使用“洗石子” 1920-1937: But “Stone coating” was further developed in Shanghai. Japanese Stone Coating became “Shanghai plaster” 鼎盛, “上海批荡”术 语形成(?)  Short history of hydraulic lime and cement 水硬性材料发展历史及日本人造石 Shanghai plaster might be developed in Japan but further developed in Shanghai and became a fashion and luxury façade finishing  参照：叶俊麟，2000 及同济大学高懿陈俊毅冯立闫冉燕泠霖Shanghai plaster study, 2010"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-059.jpg"
     },
     {
       "i": 10,
@@ -5988,7 +5988,7 @@ const { Q, P, N, notes, vocab, more } = {
         "大连：日式建筑（包括公共\\住宅）-水刷石 Stone coating was observed as decorative finishing both on commercial and residential building between 1905-1945 in Dalian /China  以天然河沙（海沙）为骨料，很薄（贵） Shanghai plaster around 1905 in Dalian (Japanese Military Residential Building)"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-060.jpg"
     },
     {
       "i": 10,
@@ -6000,7 +6000,7 @@ const { Q, P, N, notes, vocab, more } = {
         "水刷石（洗石子，上海话汏石子）为什么叫上海批荡shanghai plaster , 而不是Nippon Plaster?  把廉价替代品变成时尚品、奢侈品 Shanghai plaster was a cheap imitation of natural stone, but it became a fashion and today a luxury finishing.  日本石涂，  大连连锁街  演变与发展：如果大连的水刷石按照上海工法进行修复，是一种破坏！  From Japanese “Stone Coating” to Shanghai plaster  水刷石，上海美国领事馆  上海人的创造！ New creation in Shanghai"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-061.jpg"
     },
     {
       "i": 10,
@@ -6012,7 +6012,7 @@ const { Q, P, N, notes, vocab, more } = {
         "62 SHANGHAI PLASTER STUDY  2009.6-2010.3 高懿陈俊毅冯立闫冉燕泠霖  各个时期的上海批荡  A few examples of Shanghai Plaster  finishes 水刷石为例"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-062.jpg"
     },
     {
       "i": 10,
@@ -6024,7 +6024,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Granite +Slack (black ), Shanghai Granite +Oyster shell (white ) Shishi Fujian  Besides cement, local raw materials were used for Shanghai plaster finishing  The aggregates changed from monochrome (granite) to color"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-063.jpg"
     },
     {
       "i": 10,
@@ -6036,7 +6036,7 @@ const { Q, P, N, notes, vocab, more } = {
         "最正宗的上海批荡 Most genuine and prestige Shanghai plaster consists of granite, black glass and white Portland Cement in 1930’s . An imitation of granite."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-064.jpg"
     },
     {
       "i": 10,
@@ -6048,7 +6048,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Jixiang House(吉祥坊1号）Guangzhou, China A red-colored Shanghai plaster，pigmented cement was used as binder"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-065.jpg"
     },
     {
       "i": 10,
@@ -6060,7 +6060,7 @@ const { Q, P, N, notes, vocab, more } = {
         "上海批荡优点 Advantage of Shanghai plaster finishing • imitation of natural stone, especially granite because granite was very expensive, prestige and durable 仿石，可以乱真 • Easy to model 易于塑形 • Resource friendly , price reasonable 价格适合 • Durable, rain water tight as far as no cracks 防水、耐久  上海批荡缺点 Disadvantage of Shanghai plaster finishing : easy to be stained due to rough surface."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-066.jpg"
     },
     {
       "i": 10,
@@ -6072,7 +6072,7 @@ const { Q, P, N, notes, vocab, more } = {
         "上海国华大楼，2020 研究与定制  Granite  Precasted artificial stone with Shanghai plaster finishing  Hand-made Shanghai plaster  Trial during conservation"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-067.jpg"
     },
     {
       "i": 10,
@@ -6084,7 +6084,7 @@ const { Q, P, N, notes, vocab, more } = {
         "美国领事馆/上海：水刷石病害及机理Deterioration & Defects • Cracking • Staining & biological growth • Delamination • Surface erosion (especially erosion of cement binder and minerals like calcite)"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-068.jpg"
     },
     {
       "i": 10,
@@ -6096,7 +6096,7 @@ const { Q, P, N, notes, vocab, more } = {
         "腾凤里： 整饬前 整饬中 整饬后  价值误判及修缮标准的空白所导致的破坏性修复 早期的凿除重做或覆盖破坏历史信息 Upgrading of historic Shanghai plaster around 2010 in Shanghai, non-reversible)  SHANGHAI PLASTER STUDY  2009.6-2010.3 高懿陈俊毅冯立闫冉燕泠霖"
       ],
       "extra": "Removing or covering the original finish can erase historical evidence.",
-      "img": ""
+      "img": "slides/10-069.jpg"
     },
     {
       "i": 10,
@@ -6108,7 +6108,7 @@ const { Q, P, N, notes, vocab, more } = {
         "陕西南路202号不同水刷石肌理效果 Types of Shanghai plaster applied During different stages  抹 喷  盖 刷  4种不同的“整饬”方式 Common upgrading methods  SHANGHAI PLASTER STUDY  2009.6-2010.3 高懿陈俊毅冯立闫冉燕泠霖"
       ],
       "extra": "Different campaigns of repair have left different surface textures.",
-      "img": ""
+      "img": "slides/10-070.jpg"
     },
     {
       "i": 10,
@@ -6120,7 +6120,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Undecorated architectural finishes investigation 修复前的检测工作  (plaster assessment and analysis)  What can be gained: 检测目标 • a particular significant historic period for a building • 历史事件、价值评估（比如文革标语） • construction and renovation chronology of a building • 断代及沿袭 • the original aesthetic intent of the building’s designer or occupant • 建筑初始的美学（质感与色感） • information on historic painting and plastering materials and techniques • 传统抹灰、粉刷、配比、构造、涂绘技艺 • information to guide paint-removal projects and on-site exposures of earlier finishes or choice of new finishes • 决定去除或保留、新饰面的信息 • information for (previous) cleaning or conserving a plaster (and its condition) (also for example for development of repair plaster) • 清洁与修复技术  English description based on Prof. Ass Dr Gesa Schwantes  保护修复技术"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-071.jpg"
     },
     {
       "i": 10,
@@ -6132,7 +6132,7 @@ const { Q, P, N, notes, vocab, more } = {
         "不同历史时期的水刷石/上海批荡/shanghai plaster, 澳门  Investigation of Shanghai plaster before restoration"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-072.jpg"
     },
     {
       "i": 10,
@@ -6144,7 +6144,7 @@ const { Q, P, N, notes, vocab, more } = {
         "水刷石的构造Layers 具有断代价值 Shanghai plaster composes typically three coats • 面层（石子+石灰水泥）top  coat (shanghai plaster  finishing) • 清浆（和面层粘合剂相同）  Binding agent (pure cement) • 找平抹灰（纸筋灰、石灰砂浆、  混合砂浆）base coat • 基层（砖砌、混凝土）  substrate  找平抹灰Base coat  清浆Binding layer  Shanghai plaster 面层（8mm)  青岛日式建筑(1914-1922)洗石子构造 3 coats system of a Shanghai plaster in Qingdao"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-073.jpg"
     },
     {
       "i": 10,
@@ -6156,7 +6156,7 @@ const { Q, P, N, notes, vocab, more } = {
         "水刷石的构造-具有地域文化及断代价值 Coat layers of Shanghai plaster: characterized by local materials and craftsmanship  找平抹灰 （水硬性，非纸筋灰）  清浆  面层（8mm)  青岛日式建筑 (1914-1922)洗石子构造 Qingdao  上海： 美领馆 Shanghai Earlier stage  广州：  八和坊 Guangzh Ening Road  上海： 国华大楼 shanghai  北京路 Guangzhou Beijing Rd Two layers of Shanghai plaster  大连日式建筑 (1914-1922) 洗石子构造 Single layer “Stone coating)” One coat system  From monolayer to multilayer (three)-tracing history"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-074.jpg"
     },
     {
       "i": 10,
@@ -6168,7 +6168,7 @@ const { Q, P, N, notes, vocab, more } = {
         "装饰粉刷的原址保护Methods to conserve in situ  原址保护方法： pinning锚固、Injection 注浆、repair 修 补、protection 防护  修补（理想）authentic repair：原材料 （石子、粒径、灰和水泥）、原工艺、 原形制  一般禁止使用涂料覆盖！No opaque coating"
       ],
       "extra": "Pinning, injection and local patching may retain the original finish. An opaque coating would conceal the texture.",
-      "img": ""
+      "img": "slides/10-075.jpg"
     },
     {
       "i": 10,
@@ -6180,7 +6180,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Built in 1921, the Consulate Chancery Building of the current U.S. Consulate General Shanghai property is a villa in the French Renaissance style. The house was built in brick-and-concrete composite structure, a hip roof with red tiles on top. On February 15th, 1994, the building was issued as a Heritage Architecture by Shanghai Government. On August 18th, 2003, it was issued as an Immovable Historic Relics by Xuhui District Government. Extensive renovations to the exterior of the building were carried out in 1997 and 2003-2005.  Case study :  Proposal for conservation of Shanghai Plaster façade – American Consulate Chancery Building, 2020  上海美国领事馆，外墙 保护修复策略2020  勘察、检测、原始配比 及工艺恢复、修复方案、 材料供应及修复指导"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-076.jpg"
     },
     {
       "i": 10,
@@ -6192,7 +6192,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Typical deterioration patterns of Shanghai plaster 美国领事馆/上海：构造同上海新天地/水刷石病害及机理"
       ],
       "extra": "Staining is visible near the balustrade. A close inspection is needed to confirm the cause.",
-      "img": ""
+      "img": "slides/10-077.jpg"
     },
     {
       "i": 10,
@@ -6204,7 +6204,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Shanghai Plaster A  (Wall)  Shanghai  Plaster B (Window moldings)  (Column)"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-078.jpg"
     },
     {
       "i": 10,
@@ -6216,7 +6216,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Shanghai Plaster  A (Column)  Shanghai  Plaster B  Finishing  Base coat Lime putty"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-079.jpg"
     },
     {
       "i": 10,
@@ -6228,7 +6228,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Dark Brown glass"
       ],
       "extra": "A close-up reveals dark brown glass among the exposed aggregate particles.",
-      "img": ""
+      "img": "slides/10-080.jpg"
     },
     {
       "i": 10,
@@ -6240,7 +6240,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Shanghai Plaster A  (Top coat)  Formulation for  Repair  Remarks  Binder  Historic binder in 1930’s  was cement, but mostly  same as natural hydraulic lime NHL5 with light grey color. Not available in China  now.  50% white Portland cement 42.5, 40%OPC cement 42.5 and 10% high calcium  （CL）hydrated lime  In weight  Physically may be too strong. But both base coat and top coat shall be compatible.  Aggregates  Granite the same type  granite Very dark brown glass  (no available today)  Tourmaline To characterize this  new formulation  Table Comparison of Historic Shanghai Plaster and New Formulation 原始配方及基于现代原材料的满足真实性修复的现代配方"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-081.jpg"
     },
     {
       "i": 10,
@@ -6252,7 +6252,7 @@ const { Q, P, N, notes, vocab, more } = {
         "• Cleaning 1) Remove all the plants vegetations. 2) Clear gutter and rainwater downpipes. 3) Kill moss and algae with chemicals or more environmental-friendly ethanol and micro lime (a patented method). 4) Clean the entire façade with steam jet, then EDTA-modified poultice. No pressure washing is allowed 5) Alternative to clean with warm water (app. 45°C) and brush to get a “clean” but not a “new” façade with less dirt. Although it is substance-friendly, labor intensive, without preventive effect since algae still alive. Steam cleaning can be performed with very few liquid water and can prevent further biological growth. Poulticing is to reduce the contaminates like water soluble salts (visible in winter sometimes) and remove physical dirt by keeping patina. • Crack repair 1) All micro cracks shall be sealed with grouted with a mixture of natural hydraulic lime, which is based on natural hydraulic lime, mineral filler and superplasticizers. 2) Or stitching before grouting. 3) Or superficial micro cracks can be sealed with binder of Shanghai Plaster. • Repair of Shanghai Plaster 1) Hollow Shanghai plaster can be restrained using stainless steel screw fixings and injected using micro-nano lime 2) Detached Shanghai plaster can be removed, cleaned and reinstated to the original places using lime(or NHL)-based bonding mortar, or the blended binder as described in this report. 3) Patch where the detachment occurred. In the interest of saving and preserving as much as possible of the historic Shanghai Plaster, patching rather than whole replacement is preferable. 4) For better durability, use blended hybrid cement plaster (e. g. 1-part blended binder+4 parts river sand in weight) rather than historic pure lime mortar. • Repair of Shanghai plaster-ornaments (prefabricated) The spalled Shanghai plaster shall be recorded, then removed. Clean/de-rust corroded RC apply corrosion protection coatings, bonding layer and final Shanghai plaster. • Corrosion protection  It might be necessary to apply clear impregnation agent to reduce water/CO2 absorption to slow down corrosion.  Proposal for Conservation"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-082.jpg"
     },
     {
       "i": 10,
@@ -6262,7 +6262,7 @@ const { Q, P, N, notes, vocab, more } = {
       "zh": "看原样碎片、筛分、称量、配料和制样，理解配方怎样复核。",
       "en": [],
       "extra": "The photographs show sampling, sieving, weighing and preparing trial mixes.",
-      "img": ""
+      "img": "slides/10-083.jpg"
     },
     {
       "i": 10,
@@ -6274,7 +6274,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Tests in the laboratory to justify the formulation  Due to Covid-19, we have developed a tailored solution: The shanghai plaster mortars were produced in the laboratory and packed to site. The workers mixed just with water and finished repair work in very short time."
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-084.jpg"
     },
     {
       "i": 10,
@@ -6286,7 +6286,7 @@ const { Q, P, N, notes, vocab, more } = {
         "照片提供：戴仕炳  Shanghai plaster for new building-Urban Revitilization - Visible repair  Old is old, New is new!"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-085.jpg"
     },
     {
       "i": 10,
@@ -6298,7 +6298,7 @@ const { Q, P, N, notes, vocab, more } = {
         "Questions-You are welcome to Tongji University  1 - Is the entrance gate a heritage Building? 2-what kind of materials of the finishing? 3-what kinds of defects have you identified? 4-what kind of method statements should you specify if you are going to restore the gate? 5-Do you need a permission to do restoration?"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-086.jpg"
     },
     {
       "i": 10,
@@ -6310,7 +6310,7 @@ const { Q, P, N, notes, vocab, more } = {
         "In summary: Your approach must be research-led, evidence-based, and consent-driven. Start with determining the heritage status, then conduct a thorough condition survey to inform your method statements, and finally, secure all necessary permissions before any physical work begins. Consulting with a qualified architectural conservator or historic buildings professional is highly recommended. - @DEEPSEEK"
       ],
       "extra": "",
-      "img": ""
+      "img": "slides/10-087.jpg"
     },
     {
       "i": 10,
@@ -6322,7 +6322,7 @@ const { Q, P, N, notes, vocab, more } = {
         "End of lecture."
       ],
       "extra": "Thank you.",
-      "img": ""
+      "img": "slides/10-088.jpg"
     }
   ],
   "N": [
