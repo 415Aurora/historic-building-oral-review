@@ -33,14 +33,30 @@ let st={lang:'both',done:[],saved:[],known:[],plan:0,q:'Q01',page:null,note:0,wo
 try{const data=localStorage.getItem(keyName);if(data)Object.assign(st,JSON.parse(data));else st.saved=JSON.parse(localStorage.getItem('heritage.oral.v1')||'[]').filter(x=>byQ[x])}catch{temp=true}
 let toastID,clock=null,rest=st.limit,deadline=0,scrolls={},route='',course=0,pageQuery='',wordDir=false;
 function save(){try{localStorage.setItem(keyName,JSON.stringify(st))}catch{temp=true}}
+// Keep original PDF numbers in links and progress. Some pages were merged.
+const mergedPages = {
+  '01-048': '01-047', '01-073': '01-075', '02-046': '02-045',
+  '09-011': '09-064', '09-015': '09-016', '09-065': '09-064',
+  '10-002': '10-086', '10-033': '10-032', '10-034': '10-032'
+};
+function resolvePage(key) {
+  if (!/^\d{2}-\d{3}$/.test(key)) return null;
+  if (byKey[key]) return byKey[key];
+  if (mergedPages[key]) return byKey[mergedPages[key]];
+  const deck = P.filter(page => page.i === Number(key.slice(0, 2)));
+  return deck.find(page => page.key > key) || deck.at(-1) || null;
+}
+st.saved = [...new Set(st.saved.map(id => mergedPages[id] || id))]
+  .filter(id => !/^\d{2}-\d{3}$/.test(id) || byKey[id]);
 function lastCoursePage() {
   try {
     const key = localStorage.getItem(lastPageKey);
-    if (key && Object.hasOwn(byKey, key)) return byKey[key];
+    const page = resolvePage(key);
+    if (page) return page;
   } catch {
     temp = true;
   }
-  return Object.hasOwn(byKey, st.page) ? byKey[st.page] : null;
+  return resolvePage(st.page);
 }
 
 function rememberCoursePage(page) {
@@ -83,7 +99,7 @@ let topicList=groups.map((g,i)=>{let set=Q.filter(x=>x.t===g),done=set.filter(x=
 return row('note/'+i,'<div class="ico t'+i+'">'+icon(symbols[i])+'</div>',topics[i],english[i],'<span class="meta">'+(done?done+'/'+set.length+' 已练':set.length+' 道题')+'</span>')}).join('');
 main.innerHTML='<section class="hero">'+$('drawing').innerHTML+'<div class="intro"><div class="eyebrow">英文口试复习　/　ORAL EXAM</div><h1 class="display">历史建筑修复与加固</h1><p class="subtitle">Rehabilitation and Strengthening of Historic Buildings</p><div class="row actions">'+homeActions+'</div>'+readingPosition+'</div></section>'+
 '<div class="homegrid"><div>'+titleRow('专题复习','<small>7 个专题　·　42 道口试题</small>')+'<div class="panel">'+topicList+'</div><div class="row space">'+link('看现象，找原因','ScanLine','note/8')+link('核对课件易错点','CircleAlert','note/7')+'</div></div>'+
-'<div>'+titleRow('考前速练','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,42)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+'<div class="links space">'+link('复习术语','Layers','word','lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>10 份课件　/　451 页　/　42 道主问题与追问</span></div>';plan(st.plan)}
+'<div>'+titleRow('考前速练','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,42)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+'<div class="links space">'+link('复习术语','Layers','word','lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>10 份课件　/　' + P.length + ' 页　/　42 道主问题与追问</span></div>';plan(st.plan)}
 function progress(t,n,total){return '<div class="row"><span class="grow">'+t+'</span><b>'+n+' <small>/ '+total+'</small></b></div><div class="track"><i style="width:'+100*n/total+'%"></i></div>'}
 function plan(i){st.plan=i;save();let l=planIds[i],mode='p'+i;
 $('plan').innerHTML='<div class="seg">'+[10,30,90].map((n,j)=>btn(n+' 分钟','','plan('+j+')',i===j?'on':'')).join('')+'</div><h3>'+plans[i]+'</h3><p>'+descs[i]+'</p><div class="space">'+l.slice(0,4).map(n=>qlink(Q[n-1],mode,short[planIds[1].indexOf(n)]||Q[n-1].z)).join('')+'</div>'+link('开始练习 · '+l.length+' 题','Play','quiz/'+mode,'btn primary')}
@@ -100,7 +116,7 @@ function reader(key) {
   }
   main.innerHTML = head(
     '中英逐页对照',
-    '10 份课件 · 451 页。按页浏览中英对照，点图放大原页。',
+    '精选 ' + P.length + ' 页，保留原 PDF 页码。点图放大。',
     '<div class="row">' + languages() + bookmark(page.key) + '</div>'
   ) +
     '<div class="row"><select class="grow" aria-label="选择课件" id="course">' +
@@ -222,7 +238,6 @@ function showPage(page) {
   rememberCoursePage(page);
   const questions = Q.filter(question => question.refs.includes(page.key));
   const topicIndex = [0, 1, 1, 2, 2, 2, 2, 3, 4, 5, 6][page.i];
-  const coursePages = P.filter(entry => entry.i === page.i).length;
   const studyNote = page.extra
     ? '<p class="en">' + esc(page.extra) + '</p>'
     : '';
@@ -246,7 +261,7 @@ function showPage(page) {
   $('pagebody').innerHTML = previousContext +
     '<article class="panel pad text bilingual-article">' +
     '<div class="row bilingual-heading"><div class="grow"><div class="kicker">' + esc(N[page.i]) +
-    '　/　第 ' + page.j + ' / ' + coursePages + ' 页</div><h2>' +
+    '　/　原课件第 ' + page.j + ' 页</div><h2>' +
     esc(page.title) + '</h2></div></div>' + slideImage(page) +
     '<div class="bilingual-content">' + chinese + english + '</div>' +
     '<div class="divider">' + link('关联笔记 · ' + topics[topicIndex], 'BookOpen', 'note/' + topicIndex, 'lite') +
@@ -310,7 +325,8 @@ function render(){halt();if(dlg.open)dlg.close();let [tab,a,b]=location.hash.sli
 $('nav').innerHTML=nav.map(([k,t])=>link(t,'',k,'navlink '+(k===tab?'active':''))).join('');document.querySelector('.tools .square').classList.toggle('active',tab==='saved');
 if(tab==='note')note(topics[a]?+a:st.note);
 else if(tab==='page'){
-  const page = a ? byKey[a] : lastCoursePage();
+  const page = a ? resolvePage(a) : lastCoursePage();
+  if (a && page && page.key !== a) history.replaceState(null, '', '#page/' + page.key);
   if (!a || previousRoute !== 'page') {
     course = page?.i || 0;
     pageQuery = '';
