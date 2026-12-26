@@ -17,7 +17,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Evidence that the damage is still progressing would make me reconsider the cause and the timing of repair.",
       "focus": {
         "level": "A",
-        "rank": 10,
+        "rank": 13,
         "name": "修缮决策顺序",
         "zh": "先说明什么值得保留、荷载怎么传，再用证据找病因，比较方案并安排复查。",
         "en": "I would first identify what matters and how the building carries loads, then test the likely causes of damage."
@@ -40,7 +40,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Only if a structural contribution is demonstrated. Surface sealing alone primarily limits ingress.",
       "focus": {
         "level": "B",
-        "rank": 15,
+        "rank": 23,
         "name": "修复与加固",
         "zh": "同一根梁，补回剥落的保护层是修复，增贴碳纤维提高抗弯能力是加固。",
         "en": "Repair restores lost performance. Strengthening increases capacity to meet a specified demand."
@@ -63,7 +63,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "I would add level and tilt measurements to investigate differential settlement.",
       "focus": {
         "level": "B",
-        "rank": 16,
+        "rank": 24,
         "name": "裂缝是否活跃",
         "zh": "固定测点，记录温湿度和荷载。区分季节性开合与持续变宽。",
         "en": "I would compare readings under similar conditions to distinguish seasonal movement from progressive widening."
@@ -87,7 +87,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "For the same reference period and model, it corresponds to a lower target probability of failure.",
       "focus": {
         "level": "C",
-        "rank": 31,
+        "rank": 40,
         "name": "服役史与可靠度",
         "zh": "曾承受某次荷载只能说明当时的抗力。往后还要考虑劣化和目标使用期。",
         "en": "Survival tells us about past resistance. Future reliability also depends on deterioration and the time at risk."
@@ -111,7 +111,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "One critical column and one secondary component may have very different consequences of failure.",
       "focus": {
         "level": "C",
-        "rank": 32,
+        "rank": 41,
         "name": "层次分析法 AHP",
         "zh": "构件两两比较后检验一致性，把局部权重乘以楼层权重，再按安全等级汇总。",
         "en": "I would check the consistency of pairwise comparisons before combining member and floor weights."
@@ -135,7 +135,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Yes. A timber frame may include masonry or timber panel infill.",
       "focus": {
         "level": "B",
-        "rank": 17,
+        "rank": 25,
         "name": "抬梁与穿斗",
         "zh": "看柱距和连接。抬梁式柱粗、间距大，穿斗式柱细密，穿枋串联。",
         "en": "Tai-liang frames have wider bays, while Chuan-dou frames have closely spaced columns connected by horizontal ties."
@@ -158,7 +158,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Tenon fracture, splitting and bending failure of the wooden peg.",
       "focus": {
         "level": "C",
-        "rank": 33,
+        "rank": 42,
         "name": "木材纹理与破坏",
         "zh": "先标出力与木纹的方向。横纹受压可能压溃，横纹受拉容易劈裂。",
         "en": "Across the grain, compression can crush timber and tension can split it."
@@ -183,7 +183,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "It acts as a lever supporting the projecting eave purlin.",
       "focus": {
         "level": "A",
-        "rank": 7,
+        "rank": 10,
         "name": "传统木构抗震",
         "zh": "斗拱滑移摩擦耗能，浮放柱脚可摇摆，填充墙提供侧向约束。效果取决于接触和损伤。",
         "en": "Friction in bracket sets can dissipate energy, column bases may rock, and infill walls can resist lateral loads."
@@ -207,7 +207,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Relative movement between beam layers would support it.",
       "focus": {
         "level": "B",
-        "rank": 18,
+        "rank": 26,
         "name": "读滞回曲线",
         "zh": "同一振幅下，斜率看刚度，峰值看承载力，闭合环面积看每圈耗能。",
         "en": "The slope indicates stiffness, the peak shows resistance, and the loop area measures energy dissipated per cycle."
@@ -231,7 +231,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "No. A change in mass, restraint or environmental conditions can also shift the frequency.",
       "focus": {
         "level": "C",
-        "rank": 34,
+        "rank": 43,
         "name": "木塔环境振动",
         "zh": "风和交通提供激励，适合低干扰地建立基线。频率变化也可能源于质量变化。",
         "en": "Ambient vibration gives a baseline, but a frequency change can reflect a change in mass or stiffness."
@@ -256,7 +256,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Moisture and ion content can both change the reading.",
       "focus": {
         "level": "B",
-        "rank": 19,
+        "rank": 27,
         "name": "木柱脚腐朽",
         "zh": "先找湿源，用声波筛查，再用局部阻力微钻验证，评估剩余健康截面。",
         "en": "I would trace the moisture source, screen the section with sound waves and check suspect areas by resistance drilling."
@@ -280,7 +280,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "The reported recovery was 50, 86 and 125 percent for the bare, windowed and fully infilled frames respectively.",
       "focus": {
         "level": "C",
-        "rank": 35,
+        "rank": 44,
         "name": "填缝与自攻螺钉",
         "zh": "先问裂缝是否阻断传力。课件填缝例未计强度提升，跨缝螺钉可约束开裂并分担荷载。",
         "en": "In this example, filling only closes the gap. Screws can bridge the split and transfer load."
@@ -303,7 +303,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "I would compare mapped areas over time and look for renewed deposits or surface loss.",
       "focus": {
         "level": "B",
-        "rank": 20,
+        "rank": 28,
         "name": "清水砖墙泛盐",
         "zh": "水带盐迁移，蒸发后留下盐晶。先控湿，再试清洗或敷贴脱盐。",
         "en": "Water carries dissolved salts to the surface, where evaporation leaves crystals called efflorescence."
@@ -326,7 +326,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "It changes the effective span and the way lateral inertia forces reach the floor system.",
       "focus": {
         "level": "A",
-        "rank": 2,
+        "rank": 7,
         "name": "砌体面内与面外破坏",
         "zh": "沿墙面推，关注剪切和斜裂缝。垂直墙面推，关注弯曲、倒出和顶部拉结。",
         "en": "In-plane shaking can cause shear cracks. Out-of-plane shaking bends the wall and may overturn it if restraint is weak."
@@ -348,7 +348,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "About 12.72 megapascals by rebound versus 9.1 in the laboratory.",
       "focus": {
         "level": "B",
-        "rank": 21,
+        "rank": 29,
         "name": "砖回弹与校准",
         "zh": "回弹间接反映表面硬度，需要取样校准。评估整墙还要看砂浆与黏结。",
         "en": "Rebound readings need calibration against representative samples. Wall strength also depends on mortar and bond."
@@ -372,7 +372,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Joint width, moisture and the choice of testing position can affect it.",
       "focus": {
         "level": "C",
-        "rank": 36,
+        "rank": 45,
         "name": "砌体原位试验选型",
         "zh": "扁顶看受压，灰缝剪切试验看滑移，贯入法间接估计砂浆强度。",
         "en": "I would choose a flat jack for compression, a bed-joint shear test for sliding and penetration for mortar strength."
@@ -394,7 +394,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "The result reflects failure of the unit. It cannot be reported as a direct measurement of joint bond strength.",
       "focus": {
         "level": "A",
-        "rank": 4,
+        "rank": 3,
         "name": "灰缝弯拉试验",
         "zh": "先说拉应力垂直于水平灰缝。记录破坏荷载与力臂，求破坏弯矩，再结合有效截面判断强度。",
         "en": "A bond wrench applies a bending moment. I would use the failure moment and effective section to estimate flexural tensile strength."
@@ -418,7 +418,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Yes. A very stiff local detail may concentrate stress in adjacent weak masonry.",
       "focus": {
         "level": "A",
-        "rank": 6,
+        "rank": 9,
         "name": "纵横墙连接",
         "zh": "查转角咬槎和开裂。拉结件或圈梁把相交墙体连起来，锚固要落在可靠砌体中。",
         "en": "I would inspect the corner bond and anchor ties into sound masonry so the two walls can act together."
@@ -443,7 +443,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "The interface still has to transfer the force. A strong floor can separate from a poorly anchored wall.",
       "focus": {
         "level": "A",
-        "rank": 3,
+        "rank": 8,
         "name": "楼板与支承墙连接",
         "zh": "竖向看支承长度，水平看楼盖传力和锚固。约束不足时墙可能向外倒塌。",
         "en": "The floor must transfer horizontal forces and restrain the wall against out-of-plane movement. I would check bearing and anchorage."
@@ -466,7 +466,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "The condition of the original brickwork, surface preparation and the connections between layers.",
       "focus": {
         "level": "B",
-        "rank": 22,
+        "rank": 30,
         "name": "西南一楼加固识图",
         "zh": "洞边角钢绕洞传力，独立墙角钢提供侧向约束，网筋砂浆面层改善整墙抗剪。",
         "en": "Angles redirect forces around openings or restrain a free wall. A bonded reinforced overlay improves wall shear resistance."
@@ -488,7 +488,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "In the reported tests they improved seismic performance. The effect of vertical strips still required investigation.",
       "focus": {
         "level": "C",
-        "rank": 37,
+        "rank": 46,
         "name": "空斗墙几何与破坏",
         "zh": "试验中高宽比增大，承载力降低，破坏从剪切转向弯曲。洞口越高，墙肢弯曲越重要。",
         "en": "The taller, narrower test walls carried less load and tended to fail in bending."
@@ -511,7 +511,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "They enlarge the support region and affect the way shear is transferred to the column.",
       "focus": {
         "level": "B",
-        "rank": 23,
+        "rank": 31,
         "name": "历史楼盖与冲切",
         "zh": "先辨认梁板或无梁楼盖，再查配筋与锚固。无梁楼盖重点检查板柱区冲切。",
         "en": "In a flat slab, loads pass directly to the columns, so I would check punching shear around each column."
@@ -534,7 +534,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "It indicates a pH transition. It does not directly measure the corrosion rate or chloride content.",
       "focus": {
         "level": "A",
-        "rank": 8,
+        "rank": 11,
         "name": "碳化、氯盐与钢筋锈蚀",
         "zh": "碳化降低碱度，氯盐可局部破坏钝化膜。水氧充足时锈蚀发展，锈胀使保护层开裂剥落。",
         "en": "Carbonation lowers the pH, while chlorides can break down the passive film locally. Expanding rust can split the cover."
@@ -559,7 +559,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "When a specific behaviour remains uncertain and a specialist can define loading stages, measurements and stop criteria.",
       "focus": {
         "level": "B",
-        "rank": 24,
+        "rank": 32,
         "name": "无损检测与钻芯",
         "zh": "回弹比较表面，超声筛查内部差异。正常区和异常区都要有代表性芯样来验证。",
         "en": "I would map variations with rebound and ultrasonic tests, then check my interpretation with representative cores."
@@ -583,7 +583,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "They might cut existing bars or remove a significant historic surface.",
       "focus": {
         "level": "B",
-        "rank": 25,
+        "rank": 33,
         "name": "FRP 外贴与嵌贴",
         "zh": "外贴靠表面黏结，嵌贴要在保护层开槽。两者都要验证基底、传力和锚固。",
         "en": "Externally bonded FRP sits on the surface. Near-surface mounted strips need enough cover for grooves."
@@ -606,7 +606,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "It can help transfer force near the laminate end and restrain separation. Its effectiveness still requires verification.",
       "focus": {
         "level": "C",
-        "rank": 38,
+        "rank": 47,
         "name": "低强梁加固破坏",
         "zh": "区分混凝土剥落、保护层分离、纤维断裂和混凝土压碎。只看峰值会漏掉破坏位置。",
         "en": "I would identify what failed first, because a weak substrate may separate before the fibres reach their capacity."
@@ -630,7 +630,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Yes. A cast iron column can support a wrought iron beam, and a later repair may introduce steel.",
       "focus": {
         "level": "A",
-        "rank": 5,
+        "rank": 4,
         "name": "铸铁、熟铁与钢鉴别",
         "zh": "合模线提示铸造，锤痕提示锻造。熟铁和钢都能铆接，关键判断需成分和金相验证。",
         "en": "Rivets alone cannot distinguish wrought iron from steel. I would check the manufacturing marks and confirm with material tests."
@@ -654,7 +654,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "No. Graphitic residues can preserve the outline even after metal has been lost.",
       "focus": {
         "level": "A",
-        "rank": 11,
+        "rank": 16,
         "name": "铁件积水与锈胀",
         "zh": "看叠板缝、遮蔽处和埋入砌体的端部。找进水路径，恢复排水，再测剩余有效截面。",
         "en": "Water trapped between plates promotes corrosion. I would restore drainage and measure the remaining sound section."
@@ -677,7 +677,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "It may conceal defects, preserve significant evidence or contain hazardous pigments.",
       "focus": {
         "level": "B",
-        "rank": 26,
+        "rank": 34,
         "name": "金属缺陷检测",
         "zh": "渗透查表面开口，磁粉查铁磁材料近表面缺陷，校准超声查内部或测厚。",
         "en": "Penetrant reveals surface-breaking cracks. Magnetic particles require ferromagnetic material, and ultrasound can measure thickness."
@@ -700,7 +700,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Thermal gradients and restraint can produce cracking, especially when the material and weldability are uncertain.",
       "focus": {
         "level": "A",
-        "rank": 12,
+        "rank": 17,
         "name": "铸铁冷修传力",
         "zh": "盖板通过紧固件在健全部位接力，跨过裂口后把力传回。要查孔边余厚与局部拉应力。",
         "en": "A bridging plate takes force from sound metal on one side, carries it across the crack and transfers it back on the other side."
@@ -723,7 +723,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Its share depends on stiffness and on the load present when it is engaged.",
       "focus": {
         "level": "A",
-        "rank": 13,
+        "rank": 18,
         "name": "换铆钉时的施工稳定",
         "zh": "先找松开节点会失去的约束，再说明临时支撑、分步替换及每步复查。",
         "en": "I would identify the restraint lost during removal, provide temporary support and verify each stage before proceeding."
@@ -747,7 +747,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "It can treat some remaining corrosion products. It cannot replace missing metal.",
       "focus": {
         "level": "C",
-        "rank": 39,
+        "rank": 48,
         "name": "钢构涂层验收",
         "zh": "底漆接触金属，中间层提供屏障，面漆耐候。查基面、边角和干湿膜厚。",
         "en": "The primer bonds to the metal, intermediate coats build protection, and the finish resists exposure."
@@ -771,7 +771,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "No. The tests address specific scenarios and leave uncertainty about other impacts and long-term bond quality.",
       "focus": {
         "level": "A",
-        "rank": 14,
+        "rank": 19,
         "name": "Corona 桥的证据边界",
         "zh": "四点弯曲比较抗弯，夏比试验比较冲击吸能。推到整桥还要核实支承、撞击条件和黏结。",
         "en": "Specimen tests compare bending and impact response. Bridge performance also depends on supports, impact conditions and bond quality."
@@ -795,7 +795,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Unequal support movement can distort the superstructure and crack brittle finishes.",
       "focus": {
         "level": "A",
-        "rank": 9,
+        "rank": 12,
         "name": "整体迁移的传力路径",
         "zh": "沿墙柱、托换平台、滚轴、轨道、托梁一路指到地基。移动时监测差异位移。",
         "en": "The platform picks up the wall loads and transfers them through rollers, tracks and support beams to the ground."
@@ -819,7 +819,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "The reaction arrangement behind the jack has to be renewed as the building advances.",
       "focus": {
         "level": "B",
-        "rank": 27,
+        "rank": 35,
         "name": "滚动、滑动与轮式",
         "zh": "滚轴阻力小，滑动较平稳，轮式便于长距离运输。支承方式和推拉方式要分开讲。",
         "en": "Rollers reduce resistance, sliding gives steady motion, and wheeled transport suits longer routes."
@@ -843,7 +843,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Field tracks and rollers differ in flatness, diameter, contact pressure and friction conditions.",
       "focus": {
         "level": "C",
-        "rank": 40,
+        "rank": 49,
         "name": "启动牵引力估算",
         "zh": "按课件算例，F = kfG = 1.5 × 0.04 × 10,000 = 600 kN。先辨明启动还是运行。",
         "en": "The estimated force is six hundred kilonewtons. I would check whether the coefficient applies to starting or running."
@@ -867,7 +867,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "For rotation, the points follow the same angular movement but their linear travel depends on radius.",
       "focus": {
         "level": "C",
-        "rank": 41,
+        "rank": 50,
         "name": "玉佛寺与厦门车站迁移",
         "zh": "玉佛寺大殿直移并抬高，厦门车站转向 90°。转向时各点半径不同，行程也不同。",
         "en": "During rotation, the outer supports travel farther than the inner ones, so their movements must be coordinated."
@@ -889,7 +889,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "No. I would look for exposed aggregate, binder and layer evidence, and check the repair history.",
       "focus": {
         "level": "A",
-        "rank": 1,
+        "rank": 2,
         "name": "同济校门看图五问",
         "zh": "先核实保护身份，再说材料、病害、修复方案和许可。照片难以证实的部分，说明如何验证。",
         "en": "I would check the heritage status, identify the finish, map defects, prepare a repair method statement and confirm the required permissions."
@@ -912,7 +912,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Keeping gutters and downpipes clear can reduce repeated wetting of a historic façade.",
       "focus": {
         "level": "B",
-        "rank": 28,
+        "rank": 36,
         "name": "后加抹灰的价值",
         "zh": "后加层也能记录事件与工艺。先辨分层并核对档案，权衡揭露旧层会损失什么。",
         "en": "A later finish may preserve evidence of use or repair. I would investigate the layers before removing any of them."
@@ -936,7 +936,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Washing exposes the aggregate in Shanghai plaster. Grinding and polishing expose it in terrazzo.",
       "focus": {
         "level": "B",
-        "rank": 29,
+        "rank": 37,
         "name": "水刷石的成形",
         "zh": "无机胶凝料包裹石粒或玻璃，初凝前洗去表层浆体，露出骨料。",
         "en": "Shanghai plaster is an exposed-aggregate finish. The surface paste is washed away before the binder sets."
@@ -960,7 +960,7 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "A stiff patch can concentrate stress in the adjacent weaker historic material.",
       "focus": {
         "level": "B",
-        "rank": 30,
+        "rank": 38,
         "name": "水刷石空鼓处理",
         "zh": "测绘空鼓范围，查稳定性、进水与锈蚀。能保留的原层优先局部约束和相容注浆。",
         "en": "I would map the detachment, investigate moisture and consider compatible grout to retain the original finish."
@@ -983,10 +983,217 @@ const { Q, P, N, notes, vocab, more } = {
       "v": "Water entry, blocked gutters, vegetation and the causes of biological growth.",
       "focus": {
         "level": "C",
-        "rank": 42,
+        "rank": 51,
         "name": "压力水洗的适用性",
         "zh": "强水流可能冲掉风化胶凝料。小样同时比较清洁效果、材料损失和历史表面保留。",
         "en": "A strong jet may remove weakened binder. I would judge a cleaning trial by both cleanliness and surface loss."
+      }
+    },
+    {
+      "num": "Q43",
+      "t": "课程概况",
+      "kind": "自拟",
+      "refs": [
+        "11-005",
+        "11-013",
+        "11-016",
+        "11-014"
+      ],
+      "q": "What should guide the restoration of a historic building when some original details are missing?",
+      "z": "缺失细部时怎样决定修到什么程度？",
+      "h": "先查原物与档案，证据不足时停止复原。必要补配应协调、可辨，并尽量可逆。",
+      "a": "I would identify what gives the building its value and check the surviving fabric against authentic records. The Venice Charter says restoration must stop where conjecture begins. If a replacement is essential, I would make it visually compatible but distinguishable on inspection. I would keep the work as limited and reversible as possible and document it.",
+      "u": "When would a modern strengthening technique be acceptable?",
+      "v": "If traditional methods are inadequate, I would look for scientific evidence and successful practical experience supporting the modern technique.",
+      "focus": {
+        "level": "A",
+        "rank": 6,
+        "name": "保护原则与修复边界",
+        "zh": "先查原物与档案，证据不足时停止复原。必要补配应协调、可辨，并尽量可逆。",
+        "en": "I would retain original fabric and stop where conjecture begins. Essential additions should fit the whole and remain identifiable."
+      }
+    },
+    {
+      "num": "Q44",
+      "t": "课程概况",
+      "kind": "课堂看图原题",
+      "refs": [
+        "11-029",
+        "11-028",
+        "11-027"
+      ],
+      "q": "How would you strengthen the covered bridge shown in the photographs?",
+      "z": "从照片到廊桥加固方案，要补哪些证据？",
+      "h": "先定位拱腹及墙体裂缝，核查墩台位移、河床冲刷与裂缝活动性。查明原因后再选择局部修补或支承处理。",
+      "a": "I can see cracks in the masonry arch and walls. I would map them and check whether they are widening. The river bend makes scour worth investigating, so I would survey the bed and compare pier levels. If support movement is active, I would address its cause first. For stable local joint damage, I would consider compatible repointing and monitor the result.",
+      "u": "Does the photograph prove that scour caused the cracking?",
+      "v": "No. I would need riverbed surveys, movement records and a check of the masonry and its load path.",
+      "focus": {
+        "level": "A",
+        "rank": 1,
+        "name": "廊桥裂缝与加固建议",
+        "zh": "先定位拱腹及墙体裂缝，核查墩台位移、河床冲刷与裂缝活动性。查明原因后再选择局部修补或支承处理。",
+        "en": "I would map the arch cracks and check for pier movement and scour before selecting a compatible repair."
+      }
+    },
+    {
+      "num": "Q45",
+      "t": "课程概况",
+      "kind": "自拟",
+      "refs": [
+        "11-023",
+        "11-024"
+      ],
+      "q": "Can we add the full capacities of an existing member and its reinforcement?",
+      "z": "为什么新旧构件的承载力不能直接相加？",
+      "h": "原构件可能已带载，新加部分从安装后才参与。检查既有应力、界面传力和变形协调。",
+      "a": "I would establish the load already carried by the original member when the reinforcement is installed. Then I would check how the connection transfers additional force and whether the materials deform together. The two peak capacities can only be combined if the assumed stress states are compatible.",
+      "u": "Would unloading before installation make a difference?",
+      "v": "Yes. It changes the initial stress in the original member and can change how the reloaded system shares force.",
+      "focus": {
+        "level": "B",
+        "rank": 20,
+        "name": "加固前后的荷载分担",
+        "zh": "原构件可能已带载，新加部分从安装后才参与。检查既有应力、界面传力和变形协调。",
+        "en": "The original member may already be stressed, so the two parts may reach their limits at different times."
+      }
+    },
+    {
+      "num": "Q46",
+      "t": "城市更新",
+      "kind": "自拟",
+      "refs": [
+        "12-044",
+        "12-057",
+        "12-059",
+        "12-060"
+      ],
+      "q": "How would you choose an urban renewal approach for a historic neighbourhood?",
+      "z": "保留历史街区时如何选择更新方式？",
+      "h": "比较拆除重建、有机更新、综合整治。以保留范围、社区延续和功能需求说明选择。",
+      "a": "I would first identify valued buildings and community uses. Demolition and reconstruction can reorganise a site but may remove historic fabric. Organic renewal allows gradual changes while retaining local identity. Comprehensive improvement keeps the basic layout and upgrades services. For a historic lane, I would explore the latter two together, depending on the survey.",
+      "u": "Can more than one approach be used in one district?",
+      "v": "Yes. A district can upgrade utilities across the area while adapting selected buildings to new uses.",
+      "focus": {
+        "level": "A",
+        "rank": 5,
+        "name": "城市更新的三种方式",
+        "zh": "比较拆除重建、有机更新、综合整治。以保留范围、社区延续和功能需求说明选择。",
+        "en": "Reconstruction reorganises the site, organic renewal supports gradual change, and comprehensive improvement upgrades the existing layout."
+      }
+    },
+    {
+      "num": "Q47",
+      "t": "城市更新",
+      "kind": "自拟",
+      "refs": [
+        "13-076",
+        "13-080",
+        "13-086",
+        "13-078"
+      ],
+      "q": "What makes a digital twin useful for conserving a historic building?",
+      "z": "数字孪生比静态三维模型多提供什么？",
+      "h": "模型关联实测并更新，分析变化后指导复查。以上海音乐厅屋盖传感器为例。",
+      "a": "A static model can describe geometry at one time. A digital twin maintains a link to the physical asset through updated observations. At Shanghai Concert Hall, roof monitoring can be compared with structural analysis. A persistent difference could trigger a sensor check and a targeted inspection. Heritage records help the team choose an appropriate response.",
+      "u": "Does an unexpected reading prove structural damage?",
+      "v": "No. I would check the sensor, loading, environmental conditions and model assumptions before diagnosing damage.",
+      "focus": {
+        "level": "A",
+        "rank": 14,
+        "name": "数字孪生与静态模型",
+        "zh": "模型关联实测并更新，分析变化后指导复查。以上海音乐厅屋盖传感器为例。",
+        "en": "A digital twin connects a model to observations of the actual building, so changes can guide inspection and maintenance."
+      }
+    },
+    {
+      "num": "Q48",
+      "t": "城市更新",
+      "kind": "自拟",
+      "refs": [
+        "13-005",
+        "13-010",
+        "09-064"
+      ],
+      "q": "How did digital tools support the relocation of the Jade Buddha Temple hall?",
+      "z": "迁移前怎样建模，迁移中又看哪些数据？",
+      "h": "BIM 表达结构与施工措施，扫描记录装饰，航拍补环境。移动中比较设备行程和建筑响应。",
+      "a": "Before the move, BIM represented the structure and temporary works. Laser scans captured the façade and interior decoration, while aerial images recorded the site. During the move, I would compare jack strokes and pressures with deformation, levelness and the tilt of statues to identify uneven movement.",
+      "u": "Why are jack readings alone insufficient?",
+      "v": "They describe the equipment. Measurements on the hall show how the structure and sensitive contents actually respond.",
+      "focus": {
+        "level": "B",
+        "rank": 21,
+        "name": "玉佛寺的建模与监测",
+        "zh": "BIM 表达结构与施工措施，扫描记录装饰，航拍补环境。移动中比较设备行程和建筑响应。",
+        "en": "We can compare jack strokes and cylinder pressures with deformation and tilt to check how the hall responds."
+      }
+    },
+    {
+      "num": "Q49",
+      "t": "城市更新",
+      "kind": "自拟",
+      "refs": [
+        "13-046",
+        "13-050"
+      ],
+      "q": "How can a shopping centre remain open during renovation?",
+      "z": "如何兼顾客流与施工？",
+      "h": "以港汇恒隆为例，客流决定分区和时段，管线分期切换以维持服务。",
+      "a": "At Grand Gateway Plaza, entrance data helped describe pedestrian demand. I would compare demand with the proposed work zones, separate the public from construction and plan phased utility changeovers. I would check how each stage affects circulation before switching to the next arrangement.",
+      "u": "What might change the sequence?",
+      "v": "A peak in pedestrian demand or a conflict with a live service could require a different work zone or time window.",
+      "focus": {
+        "level": "C",
+        "rank": 39,
+        "name": "不停业改造与施工分区",
+        "zh": "以港汇恒隆为例，客流决定分区和时段，管线分期切换以维持服务。",
+        "en": "I would use pedestrian counts to plan work zones and phase utility changes to maintain essential services."
+      }
+    },
+    {
+      "num": "Q50",
+      "t": "中国历史建筑",
+      "kind": "自拟",
+      "refs": [
+        "14-016",
+        "10-081"
+      ],
+      "q": "How would you check whether a repair material is compatible with historic masonry?",
+      "z": "为什么不能只选强度最高的修补材料？",
+      "h": "力学比较强度和刚度，物理比较孔隙和吸水，化学核查成分及反应风险。用原材与试样对照。",
+      "a": "First I would compare strength and stiffness, since a very stiff repair can concentrate stress in adjacent weak material. Then I would compare pore characteristics and water absorption to understand moisture movement. Finally, I would check the composition for harmful reactions or salts. A trial panel helps verify how the materials work together.",
+      "u": "What could go wrong with a very dense repair?",
+      "v": "It may change where moisture evaporates and where salts crystallise, potentially shifting damage into the original material.",
+      "focus": {
+        "level": "A",
+        "rank": 15,
+        "name": "修补材料的三类相容性",
+        "zh": "力学比较强度和刚度，物理比较孔隙和吸水，化学核查成分及反应风险。用原材与试样对照。",
+        "en": "I would check mechanical, physical and chemical compatibility against the original masonry before testing a trial mix."
+      }
+    },
+    {
+      "num": "Q51",
+      "t": "中国历史建筑",
+      "kind": "自拟",
+      "refs": [
+        "14-009",
+        "14-010",
+        "14-014"
+      ],
+      "q": "Why can a successful FRP bond test alone not establish the performance of a retrofitted building?",
+      "z": "材料、构件和整体三个层次分别回答什么问题？",
+      "h": "黏结试验看界面，构件试验看变形与破坏，整体分析看传力和侧向响应。",
+      "a": "I would start with the bond between the FRP and its substrate. At member level, I would check load–deflection behaviour and failure modes. At system level, the frame, infill and connections interact. I would verify the load path and the lateral strength and stiffness before drawing a conclusion about the building.",
+      "u": "Which evidence would you add after the bond test?",
+      "v": "A representative member test and a structural analysis that accounts for the actual connections and boundary conditions.",
+      "focus": {
+        "level": "B",
+        "rank": 22,
+        "name": "从材料试验到整体表现",
+        "zh": "黏结试验看界面，构件试验看变形与破坏，整体分析看传力和侧向响应。",
+        "en": "A bond test checks an interface. It cannot capture member failure or the lateral response of the whole frame."
       }
     }
   ],
@@ -5884,6 +6091,526 @@ const { Q, P, N, notes, vocab, more } = {
       "en": [],
       "extra": "Check heritage status and survey the condition. Use the evidence to prepare a method statement, consult a conservation specialist and obtain any required permissions before work begins.",
       "img": "slides/10-087.jpg"
+    },
+    {
+      "i": 11,
+      "j": 4,
+      "key": "11-004",
+      "title": "修复要守住什么",
+      "zh": "识别建筑的科学、艺术和历史价值。先说哪一项价值会受干预影响，再提出措施。",
+      "en": [],
+      "extra": "I would identify the building’s scientific, artistic and historical value before proposing an intervention.",
+      "img": "slides/11-004.jpg"
+    },
+    {
+      "i": 11,
+      "j": 5,
+      "key": "11-005",
+      "title": "最小干预与可逆性",
+      "zh": "尽量保留历史价值，减少改动。新增部分应能辨认，方案还要考虑日后能否撤除。",
+      "en": [],
+      "extra": "Keep intervention to a minimum, retain historic fabric and make new work identifiable and reversible where possible.",
+      "img": "slides/11-005.jpg"
+    },
+    {
+      "i": 11,
+      "j": 6,
+      "key": "11-006",
+      "title": "《威尼斯宪章》第 1 条 · 保护对象",
+      "zh": "单体建筑、城乡环境以及随时间获得文化意义的普通建筑都可能有保护价值。",
+      "en": [],
+      "extra": "A monument includes its setting. Modest buildings can also acquire cultural significance over time.",
+      "img": "slides/11-006.jpg"
+    },
+    {
+      "i": 11,
+      "j": 9,
+      "key": "11-009",
+      "title": "第 5 条 · 适应性再利用",
+      "zh": "有益的社会用途有助于持续保护。改变用途时，要守住原有布局与装饰。",
+      "en": [],
+      "extra": "A useful new function can support conservation if it respects the existing layout and decoration.",
+      "img": "slides/11-009.jpg"
+    },
+    {
+      "i": 11,
+      "j": 11,
+      "key": "11-011",
+      "title": "第 7 条 · 迁移的条件",
+      "zh": "建筑与历史环境相联。迁移只在保护本体确有需要，或有极重要的国家或国际利益时才可例外考虑。",
+      "en": [],
+      "extra": "Relocation is exceptional. It requires a compelling conservation need or an overriding national or international interest.",
+      "img": "slides/11-011.jpg"
+    },
+    {
+      "i": 11,
+      "j": 13,
+      "key": "11-013",
+      "title": "第 9 条 · 证据的边界",
+      "zh": "修复以原材料和真实档案为依据，推测开始处就是复原的止点。不可缺少的新增部分要可辨。",
+      "en": [],
+      "extra": "Restoration must stop where conjecture begins. Original fabric and authentic records should guide the work.",
+      "img": "slides/11-013.jpg"
+    },
+    {
+      "i": 11,
+      "j": 14,
+      "key": "11-014",
+      "title": "第 10 条 · 现代加固技术",
+      "zh": "传统技术不足时，现代技术的有效性要有科学数据和实践经验支持。",
+      "en": [],
+      "extra": "If traditional methods are inadequate, a modern technique needs support from scientific data and practical experience.",
+      "img": "slides/11-014.jpg"
+    },
+    {
+      "i": 11,
+      "j": 15,
+      "key": "11-015",
+      "title": "第 11 条 · 历史分层",
+      "zh": "尊重各时期有价值的贡献。只有在后层价值低、下层重要且保存良好等例外条件下，才考虑揭露下层。",
+      "en": [],
+      "extra": "Respect significant layers from different periods. Exposing an earlier layer requires strong evidence that the gain justifies the loss.",
+      "img": "slides/11-015.jpg"
+    },
+    {
+      "i": 11,
+      "j": 16,
+      "key": "11-016",
+      "title": "第 12 条 · 协调与可辨",
+      "zh": "补配缺失部分时，整体外观应协调，近看仍能辨别新旧，以免混淆历史证据。",
+      "en": [],
+      "extra": "A replacement should fit the whole composition while remaining distinguishable from the original.",
+      "img": "slides/11-016.jpg"
+    },
+    {
+      "i": 11,
+      "j": 21,
+      "key": "11-021",
+      "title": "第 15 条 · 原构件归安",
+      "zh": "遗址保护中的 anastylosis 指把散落的原构件重新组装。补入材料应可辨，并限于必要用量。",
+      "en": [],
+      "extra": "Anastylosis reassembles surviving original pieces. Use only the minimum identifiable material needed to reunite them.",
+      "img": "slides/11-021.jpg"
+    },
+    {
+      "i": 11,
+      "j": 22,
+      "key": "11-022",
+      "title": "第 16 条 · 记录干预",
+      "zh": "用报告、图纸和照片逐阶段记录清理、加固、重组与补配，保存发现的构造信息。",
+      "en": [],
+      "extra": "Record each stage in drawings, photographs and analytical reports so that later investigators can trace the changes.",
+      "img": "slides/11-022.jpg"
+    },
+    {
+      "i": 11,
+      "j": 23,
+      "key": "11-023",
+      "title": "原构件与新增部分如何分担荷载",
+      "zh": "先查原构件已有应力、剩余能力和新旧部分协同条件。加固后两者未必同时达到极限，不能直接把峰值相加。",
+      "en": [],
+      "extra": "Check the initial stress and remaining capacity of the original member. Old and new parts may reach their limits at different stages.",
+      "img": "slides/11-023.jpg"
+    },
+    {
+      "i": 11,
+      "j": 24,
+      "key": "11-024",
+      "title": "从鉴定到复核",
+      "zh": "分析检测鉴定报告，现场核查，设计修复或加固方案，实施后评估效果。",
+      "en": [],
+      "extra": "Review the assessment report, verify conditions on site, design and carry out the intervention, then evaluate its performance.",
+      "img": "slides/11-024.jpg"
+    },
+    {
+      "i": 11,
+      "j": 27,
+      "key": "11-027",
+      "title": "廊桥 · 河道与桥位",
+      "zh": "先在平面图上定位河弯、桥轴和桥墩。河流条件提示要调查冲刷，单张照片无法证明基础受损。",
+      "en": [],
+      "extra": "Use the river plan to locate the piers and identify where to investigate possible scour. The photograph alone cannot establish the cause.",
+      "img": "slides/11-027.jpg"
+    },
+    {
+      "i": 11,
+      "j": 28,
+      "key": "11-028",
+      "title": "廊桥 · 墙体裂缝",
+      "zh": "分别记录东西侧墙面裂缝的方向、范围和端部位置，核对裂缝是否贯通或仍在发展。",
+      "en": [],
+      "extra": "Map the cracks on both walls, check their depth and monitor whether they are still opening.",
+      "img": "slides/11-028.jpg"
+    },
+    {
+      "i": 11,
+      "j": 29,
+      "key": "11-029",
+      "title": "廊桥 · 拱圈与桥墩看图题",
+      "zh": "课堂原题要求提出廊桥加固建议。先描述拱腹开裂和接缝，再核查墩台位移、冲刷和砌体状态，依据病因选择措施。",
+      "en": [],
+      "extra": "How would you strengthen this covered bridge? I would map the cracks in the arch, check pier movement and scour, and establish the cause before choosing a repair.",
+      "img": "slides/11-029.jpg"
+    },
+    {
+      "i": 12,
+      "j": 13,
+      "key": "12-013",
+      "title": "城市更新理念的演变",
+      "zh": "从战后重建、街区复兴到综合再生，评价重点逐渐扩展到社区生活、环境和经济。",
+      "en": [],
+      "extra": "The emphasis shifted from physical reconstruction towards regeneration that also addresses community life, the environment and the economy.",
+      "img": "slides/12-013.jpg"
+    },
+    {
+      "i": 12,
+      "j": 24,
+      "key": "12-024",
+      "title": "纽约高线公园 · 再利用",
+      "zh": "废弃货运高架铁路成为线性公共花园。举例时说清原有设施、保留部分和新增公共用途。",
+      "en": [],
+      "extra": "The High Line reused an elevated freight railway as a linear park, retaining industrial infrastructure while creating public space.",
+      "img": "slides/12-024.jpg"
+    },
+    {
+      "i": 12,
+      "j": 34,
+      "key": "12-034",
+      "title": "上海 · 从单体到片区",
+      "zh": "黄浦江与苏州河沿线更新展示了尺度变化。把单幢建筑与连续公共空间、街区和滨水岸线一起考虑。",
+      "en": [],
+      "extra": "Shanghai’s waterfront projects illustrate the shift from individual buildings to connected districts along the Huangpu River and Suzhou Creek.",
+      "img": "slides/12-034.jpg"
+    },
+    {
+      "i": 12,
+      "j": 44,
+      "key": "12-044",
+      "title": "城市更新的定义",
+      "zh": "通过维护、改造、拆除或扩建调整既有建成区，改善土地利用、城市功能和居住质量。",
+      "en": [],
+      "extra": "Urban renewal adapts existing built-up areas to improve land use, urban functions and quality of life.",
+      "img": "slides/12-044.jpg"
+    },
+    {
+      "i": 12,
+      "j": 56,
+      "key": "12-056",
+      "title": "项目层面的六类需求",
+      "zh": "历史延续、安全、建筑品质、城市功能、资源利用与产业升级。答题时挑一对可能冲突的目标展开。",
+      "en": [],
+      "extra": "A project may need to balance heritage continuity, safety, building quality, urban functions, resource efficiency and industrial change.",
+      "img": "slides/12-056.jpg"
+    },
+    {
+      "i": 12,
+      "j": 57,
+      "key": "12-057",
+      "title": "三种更新方式",
+      "zh": "拆除重建、有机更新、综合整治可在同一片区组合。判断时先看保留范围、功能需求与社区影响。",
+      "en": [],
+      "extra": "The three approaches are demolition and reconstruction, organic renewal, and comprehensive improvement. A district can combine them.",
+      "img": "slides/12-057.jpg"
+    },
+    {
+      "i": 12,
+      "j": 58,
+      "key": "12-058",
+      "title": "拆除重建",
+      "zh": "重整用地与空间结构，可调整功能和开发方式。比较方案时交代会失去的原有建筑及社会联系。",
+      "en": [],
+      "extra": "Redevelopment can reorganise land use and urban functions. Its benefits must be weighed against the loss of existing fabric and social ties.",
+      "img": "slides/12-058.jpg"
+    },
+    {
+      "i": 12,
+      "j": 59,
+      "key": "12-059",
+      "title": "有机更新",
+      "zh": "通过渐进调整兼顾历史文化、社区、产业和生态，使新用途与原有生活延续相协调。",
+      "en": [],
+      "extra": "Organic renewal balances change with continuity in local culture, community life, industry and ecology.",
+      "img": "slides/12-059.jpg"
+    },
+    {
+      "i": 12,
+      "j": 60,
+      "key": "12-060",
+      "title": "综合整治",
+      "zh": "基本维持既有格局，通过修缮和局部改善提升基础设施、消防及公共服务。",
+      "en": [],
+      "extra": "Comprehensive improvement largely retains the existing layout while upgrading infrastructure, fire protection and public services.",
+      "img": "slides/12-060.jpg"
+    },
+    {
+      "i": 12,
+      "j": 65,
+      "key": "12-065",
+      "title": "建筑更新的五个阶段",
+      "zh": "策划用途，检测鉴定，多专业设计，施工，运营维护。施工期关注本体及周边环境，运营信息也可触发再次更新。",
+      "en": [],
+      "extra": "Building renewal moves from planning and assessment to coordinated design, construction, and operation and maintenance.",
+      "img": "slides/12-065.jpg"
+    },
+    {
+      "i": 12,
+      "j": 67,
+      "key": "12-067",
+      "title": "档案与实物不一致",
+      "zh": "旧图可能缺失，历次改造又会改变构造。把图纸与实测对照，标出存疑部位后再核验。",
+      "en": [],
+      "extra": "Incomplete records and later alterations can make drawings unreliable. Compare them with an as-built survey and investigate discrepancies.",
+      "img": "slides/12-067.jpg"
+    },
+    {
+      "i": 12,
+      "j": 73,
+      "key": "12-073",
+      "title": "按任务选择数字技术",
+      "zh": "几何测绘用点云和摄影，材料看检测结果，损伤用影像筛查，设计协调检查不同专业之间的冲突。",
+      "en": [],
+      "extra": "Use scans for geometry, tests for material properties, images to screen for damage and coordinated models to identify clashes.",
+      "img": "slides/12-073.jpg"
+    },
+    {
+      "i": 12,
+      "j": 77,
+      "key": "12-077",
+      "title": "倾斜摄影与激光扫描",
+      "zh": "倾斜摄影补充街区及屋面影像，激光扫描获取表面点云。两者结合记录建筑形态和复杂细部。",
+      "en": [],
+      "extra": "Oblique photography captures wider context and roof surfaces. Laser scanning supplies point clouds for detailed geometry.",
+      "img": "slides/12-077.jpg"
+    },
+    {
+      "i": 12,
+      "j": 79,
+      "key": "12-079",
+      "title": "红外热像筛查空鼓",
+      "zh": "从热像中的温差圈定疑似空鼓区，结合现场检查复核，再确定修复范围。",
+      "en": [],
+      "extra": "Thermal contrasts can indicate possible detachment. Verify suspect areas on site before defining repair boundaries.",
+      "img": "slides/12-079.jpg"
+    },
+    {
+      "i": 12,
+      "j": 80,
+      "key": "12-080",
+      "title": "图像识别外墙裂缝",
+      "zh": "识别模型定位损伤，图像分割提取范围。裂缝是否活动、为何出现，仍需监测与调查。",
+      "en": [],
+      "extra": "Image recognition locates cracks and segmentation outlines them. The images alone cannot establish activity or cause.",
+      "img": "slides/12-080.jpg"
+    },
+    {
+      "i": 12,
+      "j": 85,
+      "key": "12-085",
+      "title": "改造设计中的数值模拟",
+      "zh": "新旧体系组合后，重点检查关键连接和不同材料界面，评估新用途荷载与抗震需求。",
+      "en": [],
+      "extra": "Model critical connections between new and existing systems to assess changed loads and seismic demands.",
+      "img": "slides/12-085.jpg"
+    },
+    {
+      "i": 12,
+      "j": 87,
+      "key": "12-087",
+      "title": "施工监测与模型对比",
+      "zh": "把实测位移、变形和应力与相同施工阶段的计算值对照。偏差出现时先检查测量与模型假设。",
+      "en": [],
+      "extra": "Compare measured displacement, deformation and stress with predictions for the same construction stage. Investigate discrepancies.",
+      "img": "slides/12-087.jpg"
+    },
+    {
+      "i": 13,
+      "j": 5,
+      "key": "13-005",
+      "title": "玉佛寺 · 多源建模",
+      "zh": "BIM 表达主体结构和施工措施，激光扫描记录立面与室内装饰，航拍补足周边环境。",
+      "en": [],
+      "extra": "At the Jade Buddha Temple, BIM described the structure and temporary works, laser scans captured finishes, and aerial images supplied the site context.",
+      "img": "slides/13-005.jpg"
+    },
+    {
+      "i": 13,
+      "j": 10,
+      "key": "13-010",
+      "title": "玉佛寺 · 移动过程监测",
+      "zh": "设备侧看顶推行程和油缸压力，建筑侧看变形、佛像倾斜和整体平整度。两类数据相互核对。",
+      "en": [],
+      "extra": "Compare jack strokes and cylinder pressures with structural deformation, statue tilt and overall levelness during the move.",
+      "img": "slides/13-010.jpg"
+    },
+    {
+      "i": 13,
+      "j": 24,
+      "key": "13-024",
+      "title": "金仓文华 · 过渡工况",
+      "zh": "拆除原结构和搭建过渡钢结构时受力路径改变。图中区分临时与永久构件，逐工况分析稳定性。",
+      "en": [],
+      "extra": "The load path changes during demolition and transfer to temporary steelwork. Check stability at each intermediate stage.",
+      "img": "slides/13-024.jpg"
+    },
+    {
+      "i": 13,
+      "j": 36,
+      "key": "13-036",
+      "title": "金仓文华 · 周边监测",
+      "zh": "跟踪主体位移、倾斜、楼板平整度，以及管线位移和基坑周边地面沉降。",
+      "en": [],
+      "extra": "Monitor building displacement, tilt and floor levels alongside movement of nearby utilities and settlement around the excavation.",
+      "img": "slides/13-036.jpg"
+    },
+    {
+      "i": 13,
+      "j": 46,
+      "key": "13-046",
+      "title": "港汇恒隆 · 不停业改造",
+      "zh": "按出入口跟踪客流密度。用客流变化调整施工分区、通行路线和作业时段。",
+      "en": [],
+      "extra": "Footfall data at different entrances can guide work zones, pedestrian routes and scheduling while the mall stays open.",
+      "img": "slides/13-046.jpg"
+    },
+    {
+      "i": 13,
+      "j": 50,
+      "key": "13-050",
+      "title": "港汇恒隆 · 分区与管线切换",
+      "zh": "划分施工隔离区，规划设备和管线的分期切换与临时替代，保障持续使用。",
+      "en": [],
+      "extra": "Isolate work zones and plan phased utility changeovers with temporary services to maintain operation.",
+      "img": "slides/13-050.jpg"
+    },
+    {
+      "i": 13,
+      "j": 73,
+      "key": "13-073",
+      "title": "数字孪生 · 多源信息",
+      "zh": "点云、高清影像、平面图和描述性档案互补。几何之外还需记录历史价值与构件特征。",
+      "en": [],
+      "extra": "A heritage model combines point clouds, photographs, drawings and descriptive records to represent both geometry and significance.",
+      "img": "slides/13-073.jpg"
+    },
+    {
+      "i": 13,
+      "j": 76,
+      "key": "13-076",
+      "title": "数字孪生 · 状态更新",
+      "zh": "把监测数据关联到结构模型并持续更新，分析实际状态变化，支持整体安全评估。",
+      "en": [],
+      "extra": "A digital twin links the model to changing observations of the physical structure so its condition can be reassessed.",
+      "img": "slides/13-076.jpg"
+    },
+    {
+      "i": 13,
+      "j": 78,
+      "key": "13-078",
+      "title": "数字孪生 · 预防性保护",
+      "zh": "映射实时事件，综合评估状态，识别异常发展趋势，为现场复查和预防性维护提供依据。",
+      "en": [],
+      "extra": "Mapping events to the model helps identify adverse trends and prioritise inspections before serious damage develops.",
+      "img": "slides/13-078.jpg"
+    },
+    {
+      "i": 13,
+      "j": 80,
+      "key": "13-080",
+      "title": "上海音乐厅 · 数字档案与运维",
+      "zh": "把历史记录、传统工艺和特色部位与健康监测及运维关联，解释同一模型怎样服务保护和管理。",
+      "en": [],
+      "extra": "The Shanghai Concert Hall platform links historical records and craft knowledge with condition monitoring and maintenance.",
+      "img": "slides/13-080.jpg"
+    },
+    {
+      "i": 13,
+      "j": 86,
+      "key": "13-086",
+      "title": "上海音乐厅 · 屋盖监测",
+      "zh": "对照屋盖有限元分析与监测传感器布置，说明如何核查关键区域的实测响应。",
+      "en": [],
+      "extra": "Compare readings from roof sensors with the finite element model to check how critical areas respond in service.",
+      "img": "slides/13-086.jpg"
+    },
+    {
+      "i": 13,
+      "j": 96,
+      "key": "13-096",
+      "title": "里弄更新 · 留墙换结构",
+      "zh": "保留外墙、置换内部结构时，先交代临时支承体系，再解释 BIM 施工策划与分步模拟的作用。",
+      "en": [],
+      "extra": "When replacing an internal structure behind a retained façade, plan temporary support and simulate the sequence before construction.",
+      "img": "slides/13-096.jpg"
+    },
+    {
+      "i": 13,
+      "j": 98,
+      "key": "13-098",
+      "title": "里弄更新 · 构件分类保护",
+      "zh": "分类登记可再用砖瓦和特色构件，拆解前记录位置。重点建筑还应比较原址保护与迁移的影响。",
+      "en": [],
+      "extra": "Catalogue reusable bricks, tiles and distinctive components before dismantling. Assess what would be lost if a building were moved.",
+      "img": "slides/13-098.jpg"
+    },
+    {
+      "i": 14,
+      "j": 7,
+      "key": "14-007",
+      "title": "历史建筑为何需要专门鉴定",
+      "zh": "原设计与施工条件、抗震设防不足、材料低强、长期劣化和多次修缮都可能影响现状。",
+      "en": [],
+      "extra": "Earlier construction methods, limited seismic provision, weak materials, deterioration and previous repairs all affect present performance.",
+      "img": "slides/14-007.jpg"
+    },
+    {
+      "i": 14,
+      "j": 8,
+      "key": "14-008",
+      "title": "低强构件的保护性加固",
+      "zh": "课件以低强受损构件的可恢复加固为目标。口试时说明哪些原构件可保留，干预如何影响将来修复。",
+      "en": [],
+      "extra": "For a weak or damaged member, ask what original material can be retained and how the intervention affects future repairs.",
+      "img": "slides/14-008.jpg"
+    },
+    {
+      "i": 14,
+      "j": 9,
+      "key": "14-009",
+      "title": "材料层 · FRP 黏结",
+      "zh": "观察模型系数随黏结长度的变化。若误差随输入参数系统变化，应检查模型偏差再谈可靠度。",
+      "en": [],
+      "extra": "At the FRP interface, check whether the model factor varies systematically with bond length before relying on the prediction.",
+      "img": "slides/14-009.jpg"
+    },
+    {
+      "i": 14,
+      "j": 10,
+      "key": "14-010",
+      "title": "构件层 · 混凝土加固",
+      "zh": "对比加固前后的荷载与挠度曲线、包裹效果及破坏位置，分别讨论刚度和承载力。",
+      "en": [],
+      "extra": "Compare load–deflection curves, wrapping details and failure locations. The slope and peak load describe different aspects of performance.",
+      "img": "slides/14-010.jpg"
+    },
+    {
+      "i": 14,
+      "j": 14,
+      "key": "14-014",
+      "title": "结构层 · 填充钢框架",
+      "zh": "框架、填墙和 CFRP 共同影响侧向强度与刚度。不能用单个试件的增幅直接代替整体评估。",
+      "en": [],
+      "extra": "Frame action, infill and CFRP interact. The lateral strength and stiffness of the whole system require a system-level assessment.",
+      "img": "slides/14-014.jpg"
+    },
+    {
+      "i": 14,
+      "j": 16,
+      "key": "14-016",
+      "title": "修补材料的三类相容性",
+      "zh": "力学看强度和刚度匹配，物理看孔隙与吸水，化学看成分和潜在反应。先测原材，再试配与验证。",
+      "en": [],
+      "extra": "Check mechanical, physical and chemical compatibility. Compare strength and stiffness, water absorption and composition before selecting a repair material.",
+      "img": "slides/14-016.jpg"
     }
   ],
   "N": [
@@ -5897,7 +6624,11 @@ const { Q, P, N, notes, vocab, more } = {
     "钢筋混凝土修复",
     "历史铁与钢结构",
     "历史建筑迁移",
-    "建筑饰面与水刷石"
+    "建筑饰面与水刷石",
+    "课程概况与保护原则",
+    "城市更新与数字技术",
+    "更新案例与数字孪生",
+    "中国历史建筑保护性加固"
   ],
   "notes": [
     [
@@ -5999,6 +6730,41 @@ const { Q, P, N, notes, vocab, more } = {
     [
       "\u003cdiv class=\"table\">\u003ctable>\n\u003cthead>\n\u003ctr>\n\u003cth>出处\u003c/th>\n\u003cth>复习处理\u003c/th>\n\u003c/tr>\n\u003c/thead>\n\u003ctbody>\u003ctr>\n\u003ctd>01 p.50\u003c/td>\n\u003ctd>初始刚度 k 的单位为 kN/mm，读力增量除以位移增量。表中倒置的比值疑为笔误。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>02 pp.31–32\u003c/td>\n\u003ctd>bᵤ 与 cᵤ 不等式重复。按下页表6区分未调整和括号内调整分界，避免把两套数字拼在一起。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>04 pp.6–7\u003c/td>\n\u003ctd>“红砖比青砖高40%”与所列均值不完全吻合。另一句“回弹比室内高37%–40%”指同一种砖跨方法比较。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>09 pp.6–7\u003c/td>\n\u003ctd>音乐厅水平距离一页写66.46，一页写66.4。口述用 about sixty-six and a half metres。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>10 p.20\u003c/td>\n\u003ctd>雷士德奠基石的中英文岩性不一致。可说 the captions disagree, so I would verify the stone type。\u003c/td>\n\u003c/tr>\n\u003c/tbody>\u003c/table>\u003c/div>\n\u003cp>以上是课程复习材料。课件年代、数值和标准版本按讲义语境理解，案例参数用于解释思路，不能直接用于现场设计。\u003c/p>\n",
       []
+    ],
+    [
+      "\u003cp>\u003cstrong>修复前先问什么\u003c/strong>　指出有价值的原物和环境，判断继续使用会改变什么。课件把科学、艺术、历史价值并列。最小干预要求说明为什么需要这一步、还可保留什么。\u003c/p>\n\u003cp>\u003cstrong>《威尼斯宪章》如何用在判断题里\u003c/strong>　缺少证据时停止复原（第 9 条）。有价值的后加层也要尊重（第 11 条）。补配既要协调，又要能辨认（第 12 条）。若考官问迁移，先说明原址与环境价值，再谈第 7 条的例外。\u003c/p>\n\u003cp>\u003cstrong>为什么不能直接加承载力\u003c/strong>　原构件可能已经带载。新增部分何时开始受力、连接能否传力、两者何时达到极限，共同决定加固效果。\u003c/p>\n\u003cp>\u003cstrong>看图练习 · 廊桥\u003c/strong>　按 27 页看河弯，28 页记墙裂，29 页看拱腹。先说 I can see cracks in the arch. 再把推测改成待验证的问题，例如 Could the piers have moved? 最后根据调查结果给出有条件的方案。\u003c/p>\n",
+      [
+        "11-005",
+        "11-011",
+        "11-013",
+        "11-016",
+        "11-023",
+        "11-024",
+        "11-029"
+      ]
+    ],
+    [
+      "\u003cp>\u003cstrong>更新方式怎么选\u003c/strong>　先说明要保留的建筑、空间和社区关系。拆除重建能改变空间格局，有机更新兼顾渐进变化与生活延续，综合整治在既有格局下补足消防和公共服务。街区内可以组合使用。\u003c/p>\n\u003cp>\u003cstrong>从图纸到现场\u003c/strong>　旧图与现状可能不同。用点云和照片核实几何，检测材料与损伤，协调各专业设计。施工阶段模拟临时传力，再用监测数据校验。\u003c/p>\n\u003cp>\u003cstrong>玉佛寺和上海音乐厅不要混答\u003c/strong>　玉佛寺讲迁移施工，比较千斤顶行程、压力和殿体变形。上海音乐厅讲长期运维，把屋盖实测和分析结果对照。静态模型能展示几何，数字孪生还要依据实际状态持续更新。\u003c/p>\n\u003cp>\u003cstrong>准备一个反问\u003c/strong>　If the readings differ from the model, what would you check first? 先排查传感器、环境和荷载差异，再检查模型假设与真实损伤。\u003c/p>\n",
+      [
+        "12-044",
+        "12-057",
+        "12-065",
+        "13-005",
+        "13-010",
+        "13-076",
+        "13-086"
+      ]
+    ],
+    [
+      "\u003cp>\u003cstrong>先查修缮史\u003c/strong>　早期材料低强、原设计条件、长期劣化和历次改动可能共同影响现状。先核对实物与记录，再判断哪些原构件还能保留。\u003c/p>\n\u003cp>\u003cstrong>材料相容性 · 三个问题\u003c/strong>　力学上，刚度或强度差异会不会让旧材料先受损？物理上，孔隙和吸水差异会不会改变水分路径？化学上，成分接触后有没有有害反应？把修补试样与原材对照。\u003c/p>\n\u003cp>\u003cstrong>证据分三层\u003c/strong>　材料层看 FRP 与基材的黏结，构件层看荷载与挠度、峰值和破坏方式，结构层看框架、填墙与连接共同提供的抗侧能力。每上一个层次都要补充证据。\u003c/p>\n\u003cp>\u003cstrong>口试收尾\u003c/strong>　A strong repair can still damage weak original material. 接着举一个验证办法，例如比较试样与原材的吸水性。\u003c/p>\n",
+      [
+        "14-007",
+        "14-008",
+        "14-009",
+        "14-010",
+        "14-014",
+        "14-016"
+      ]
     ]
   ],
   "vocab": [
@@ -6234,6 +7000,46 @@ const { Q, P, N, notes, vocab, more } = {
         "病害测绘、试样板",
         "condition mapping, trial panel",
         "assess the repair on a trial panel"
+      ],
+      [
+        "廊桥、拱腹",
+        "covered bridge, arch soffit",
+        "map cracks on the arch soffit"
+      ],
+      [
+        "冲刷、墩台位移",
+        "scour, support movement",
+        "check the piers for signs of scour"
+      ],
+      [
+        "原构件归安",
+        "anastylosis",
+        "reassemble surviving original pieces"
+      ],
+      [
+        "有机更新、综合整治",
+        "organic renewal, comprehensive improvement",
+        "upgrade services while retaining the street layout"
+      ],
+      [
+        "点云、倾斜摄影",
+        "point cloud, oblique photography",
+        "compare the point cloud with the original drawings"
+      ],
+      [
+        "数字孪生",
+        "digital twin",
+        "update the model with measurements from the building"
+      ],
+      [
+        "临时工程、分期施工",
+        "temporary works, phased construction",
+        "check the load path at every stage"
+      ],
+      [
+        "吸水性、材料相容性",
+        "water absorption, material compatibility",
+        "test a trial mix against the original substrate"
       ]
     ],
     [
