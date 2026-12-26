@@ -252,3 +252,17 @@ main{padding:30px 0 60px}.hero{background:linear-gradient(105deg,#f4eee2,#f3eddf
  .focus-top .bar .btn .icon { display:none; }
  .focus-top h1 { font-size:19px; }
 }
+
+.shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 22px}
+.shortcuts a{min-height:40px;display:flex;justify-content:center;align-items:center;padding:6px 17px;border-radius:10px;font-size:14px}
+.shortcuts a:last-child{background:#e8eceb;color:#354952}
+.concept{padding:21px 0 15px;border-top:1px solid var(--bd)}
+.concept h3{font-size:17px;line-height:1.55;min-width:120px;margin:0}
+.concept p{margin:9px 0;line-height:1.8}
+.concept .en{color:var(--green);font-size:16px}
+.concept .sources{margin:0;padding:0;border:0;font-size:14px;color:var(--muted)}
+.sources[open]{width:100%}
+table.pairs{table-layout:fixed;width:100%;min-width:0;margin:12px 0;overflow-wrap:anywhere}
+.pairs th,.pairs td{padding:10px 8px;text-align:left;white-space:normal;vertical-align:top;border-bottom:1px solid var(--bd);font-size:15px;line-height:1.55}
+.pairs th{width:40%;background:var(--paper)}
+@media(max-width:600px){.shortcuts{display:grid;grid-template-columns:1fr 1fr}.shortcuts a{padding:6px}.concept h3{flex-basis:50%}.concept .row{flex-wrap:wrap}.pairs th,.pairs td{font-size:14px}}

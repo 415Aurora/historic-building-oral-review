@@ -2,1778 +2,1486 @@ const { Q, P, N, notes, vocab, more } = {
   "Q": [
     {
       "num": "Q01",
-      "t": "总论",
+      "code": "1.1",
+      "t": "遗产保护通用理论",
       "kind": "自拟",
       "refs": [
-        "02-007",
-        "07-024",
-        "10-043"
+        "11-005"
       ],
-      "q": "How would you approach the rehabilitation of a historic building?",
-      "z": "从哪一步开始？",
-      "h": "先价值和建造史，再病因、需求、相容性、复检。",
-      "a": "I would first establish what is significant and how the building carries loads. Then I would review alterations, map the damage and test the most plausible causes. I would compare options against the required performance and the amount of original material they retain. After a small trial, I would document the work and plan inspections.",
-      "u": "What would make you change your proposal?",
-      "v": "Evidence that the damage is still progressing would make me reconsider the cause and the timing of repair.",
+      "q": "What four principles guide conservation?",
+      "z": "四大保护原则",
+      "h": "最小干预，最大限度保留历史价值。新增部分应可辨认，尽可能可逆。",
+      "a": "Minimise intervention and retain as much historical value as possible. Make new work distinguishable and reversible where possible. For a damaged window, I would retain the sound frame, document the repair and mark any replacement pieces discreetly.",
+      "u": "How would you apply this to a damaged window?",
+      "v": "I would keep the sound frame, repair the damaged area and document any new pieces.",
       "focus": {
         "level": "A",
-        "rank": 13,
-        "name": "修缮决策顺序",
-        "zh": "先说明什么值得保留、荷载怎么传，再用证据找病因，比较方案并安排复查。",
-        "en": "I would first identify what matters and how the building carries loads, then test the likely causes of damage."
+        "rank": 6,
+        "name": "四大保护原则",
+        "zh": "最小干预，最大限度保留历史价值。新增部分应可辨认，尽可能可逆。",
+        "en": "Minimise intervention and retain as much historical value as possible. Make new work distinguishable and reversible where possible."
       }
     },
     {
       "num": "Q02",
-      "t": "总论",
+      "code": "1.2",
+      "t": "遗产保护通用理论",
       "kind": "自拟",
       "refs": [
-        "03-005",
-        "07-031",
-        "07-032"
+        "11-013",
+        "11-015",
+        "11-016",
+        "11-021"
       ],
-      "q": "How do repair and strengthening differ? Give one example of each.",
-      "z": "修复与加固有什么区别？",
-      "h": "先说目标，再举同一构件的两个例子。",
-      "a": "Repair addresses damage and helps recover lost performance. Strengthening increases capacity or changes the way loads are resisted to meet a defined demand. For a corroded beam, treating the steel and replacing unsound cover are repairs. Adding a properly anchored carbon fibre laminate to increase flexural capacity is strengthening. A project may need both.",
-      "u": "Would sealing a crack count as strengthening?",
-      "v": "Only if a structural contribution is demonstrated. Surface sealing alone primarily limits ingress.",
+      "q": "What does the Venice Charter ask us to respect?",
+      "z": "《威尼斯宪章》",
+      "h": "尊重原材、史料与有价值的历代叠加。补配协调可辨。考古遗址可用现存原件归安。",
+      "a": "Respect original fabric, records and significant later layers. Make replacements harmonious but identifiable. At archaeological sites, anastylosis reassembles surviving pieces.",
+      "u": "What is anastylosis?",
+      "v": "It means reassembling surviving original parts.",
       "focus": {
-        "level": "B",
-        "rank": 23,
-        "name": "修复与加固",
-        "zh": "同一根梁，补回剥落的保护层是修复，增贴碳纤维提高抗弯能力是加固。",
-        "en": "Repair restores lost performance. Strengthening increases capacity to meet a specified demand."
+        "level": "C",
+        "rank": 50,
+        "name": "《威尼斯宪章》",
+        "zh": "尊重原材、史料与有价值的历代叠加。补配协调可辨。考古遗址可用现存原件归安。",
+        "en": "Respect original fabric, records and significant later layers. Make replacements harmonious but identifiable. At archaeological sites, anastylosis reassembles surviving pieces."
       }
     },
     {
       "num": "Q03",
-      "t": "总论",
+      "code": "1.3",
+      "t": "遗产保护通用理论",
       "kind": "自拟",
       "refs": [
-        "02-007",
-        "07-026",
-        "07-027"
+        "11-023"
       ],
-      "q": "How would you tell whether a crack is still active?",
-      "z": "怎样判断裂缝是否还在发展？",
-      "h": "基线、固定测点、环境、趋势、行动阈值。",
-      "a": "I would map the crack, photograph it with a scale and install a gauge at a fixed location. I would repeat readings under recorded temperature, humidity and loading conditions. A seasonal opening that closes again differs from a progressive increase. I would define what change should trigger a review.",
-      "u": "What if several cracks appear near one corner?",
-      "v": "I would add level and tilt measurements to investigate differential settlement.",
+      "q": "Can we add the peak capacities of old and new members?",
+      "z": "新旧构件协同受力",
+      "h": "原构件可能已带载。先看初始应力、连接传力和变形协调，两者未必同时达到极限。",
+      "a": "The original member may already carry load. Check how the connection transfers force and whether both parts can reach their limits together.",
+      "u": "What if the original member has very little capacity left?",
+      "v": "The lecture considers a limiting case in which its contribution is neglected. At the other extreme, the original member may nearly meet demand on its own.",
       "focus": {
         "level": "B",
-        "rank": 24,
-        "name": "裂缝是否活跃",
-        "zh": "固定测点，记录温湿度和荷载。区分季节性开合与持续变宽。",
-        "en": "I would compare readings under similar conditions to distinguish seasonal movement from progressive widening."
+        "rank": 20,
+        "name": "新旧构件协同受力",
+        "zh": "原构件可能已带载。先看初始应力、连接传力和变形协调，两者未必同时达到极限。",
+        "en": "The original member may already carry load. Check how the connection transfers force and whether both parts can reach their limits together."
       }
     },
     {
       "num": "Q04",
-      "t": "总论",
+      "code": "1.4",
+      "t": "遗产保护通用理论",
       "kind": "自拟",
       "refs": [
-        "02-020",
-        "02-022",
-        "02-025",
-        "02-026"
+        "11-024"
       ],
-      "q": "How can service history inform a reliability assessment?",
-      "z": "服役史怎样更新可靠度判断？",
-      "h": "存活证据、目标使用期、时变抗力。",
-      "a": "If a member survived a known load, that is evidence about its resistance at that time. We can update the resistance distribution by conditioning it on survival. We still need to examine deterioration and define the future service period. A longer period gives more opportunities for an extreme load to occur.",
-      "u": "What does a higher target reliability index mean?",
-      "v": "For the same reference period and model, it corresponds to a lower target probability of failure.",
+      "q": "How would you organise a rehabilitation project?",
+      "z": "修复加固工作流程",
+      "h": "分析鉴定报告，现场核实，设计并实施修复或加固，最后评估效果。",
+      "a": "I would review the assessment report, verify it on site, design and carry out the intervention, then check the result.",
+      "u": "Why visit the site after reading the report?",
+      "v": "I need to check whether the recorded conditions still match the building.",
       "focus": {
-        "level": "C",
-        "rank": 40,
-        "name": "服役史与可靠度",
-        "zh": "曾承受某次荷载只能说明当时的抗力。往后还要考虑劣化和目标使用期。",
-        "en": "Survival tells us about past resistance. Future reliability also depends on deterioration and the time at risk."
+        "level": "B",
+        "rank": 21,
+        "name": "修复加固工作流程",
+        "zh": "分析鉴定报告，现场核实，设计并实施修复或加固，最后评估效果。",
+        "en": "I would review the assessment report, verify it on site, design and carry out the intervention, then check the result."
       }
     },
     {
       "num": "Q05",
-      "t": "总论",
-      "kind": "自拟",
-      "refs": [
-        "02-031",
-        "02-032",
-        "02-033",
-        "02-036"
-      ],
-      "q": "How does the analytical hierarchy process link members to the whole building?",
-      "z": "AHP 怎样从构件评到体系？",
-      "h": "分层、成对比较、检验、归一、按等级加权。",
-      "a": "I would group members by floor, then compare their importance in pairs. After checking the consistency of the judgments, I would combine local weights with floor weights. Summing the weights of members in each safety grade gives a basis for the system rating. The location of a damaged member matters.",
-      "u": "Why can a simple count be misleading?",
-      "v": "One critical column and one secondary component may have very different consequences of failure.",
-      "focus": {
-        "level": "C",
-        "rank": 41,
-        "name": "层次分析法 AHP",
-        "zh": "构件两两比较后检验一致性，把局部权重乘以楼层权重，再按安全等级汇总。",
-        "en": "I would check the consistency of pairwise comparisons before combining member and floor weights."
-      }
-    },
-    {
-      "num": "Q06",
-      "t": "木结构",
-      "kind": "自拟",
-      "refs": [
-        "01-024",
-        "01-025",
-        "01-028",
-        "01-029"
-      ],
-      "q": "Compare the Tai-liang and Chuan-dou framing systems.",
-      "z": "抬梁与穿斗如何辨认？",
-      "h": "柱径、柱距、水平构件、用途。",
-      "a": "Tai-liang frames use substantial columns at wider intervals, with beams supporting the roof structure above. They suit large open spaces such as palace halls. Chuan-dou frames use more closely spaced slender columns connected by horizontal ties. They are common in houses. I would look at the framing arrangement before naming the system.",
-      "u": "Could masonry appear in a timber frame?",
-      "v": "Yes. A timber frame may include masonry or timber panel infill.",
-      "focus": {
-        "level": "B",
-        "rank": 25,
-        "name": "抬梁与穿斗",
-        "zh": "看柱距和连接。抬梁式柱粗、间距大，穿斗式柱细密，穿枋串联。",
-        "en": "Tai-liang frames have wider bays, while Chuan-dou frames have closely spaced columns connected by horizontal ties."
-      }
-    },
-    {
-      "num": "Q07",
-      "t": "木结构",
-      "kind": "自拟",
-      "refs": [
-        "01-031",
-        "01-032",
-        "01-038"
-      ],
-      "q": "Why does grain direction matter in a timber connection?",
-      "z": "木节点为何要看纹理？",
-      "h": "正交各向异性，横纹受压、劈裂。",
-      "a": "Timber behaves differently along and across the grain. In the lecture example, tensile strength along the grain was much higher than across it. At a joint, local bearing may crush the wood across the grain, while transverse tension may initiate splitting. I would check the force direction and the remaining section around the mortise.",
-      "u": "What would you look for in a straight tenon test?",
-      "v": "Tenon fracture, splitting and bending failure of the wooden peg.",
-      "focus": {
-        "level": "C",
-        "rank": 42,
-        "name": "木材纹理与破坏",
-        "zh": "先标出力与木纹的方向。横纹受压可能压溃，横纹受拉容易劈裂。",
-        "en": "Across the grain, compression can crush timber and tension can split it."
-      }
-    },
-    {
-      "num": "Q08",
-      "t": "木结构",
-      "kind": "自拟",
-      "refs": [
-        "01-040",
-        "01-054",
-        "01-056",
-        "01-057",
-        "01-058"
-      ],
-      "q": "How can a traditional timber building respond to an earthquake?",
-      "z": "传统木结构怎样抗震？",
-      "h": "斗拱、浮柱脚、填墙各讲一种机制和局限。",
-      "a": "Several mechanisms can work together. Sliding at bracket contacts can dissipate energy through friction. A column resting on a stone base may rock or slide. Infill walls can add lateral and torsional resistance. Their contribution depends on contact, restraint and condition. I would check for excessive movement and local crushing before judging the response.",
-      "u": "What is the role of the ang in a bracket set?",
-      "v": "It acts as a lever supporting the projecting eave purlin.",
-      "focus": {
-        "level": "A",
-        "rank": 10,
-        "name": "传统木构抗震",
-        "zh": "斗拱滑移摩擦耗能，浮放柱脚可摇摆，填充墙提供侧向约束。效果取决于接触和损伤。",
-        "en": "Friction in bracket sets can dissipate energy, column bases may rock, and infill walls can resist lateral loads."
-      }
-    },
-    {
-      "num": "Q09",
-      "t": "木结构",
-      "kind": "自拟",
-      "refs": [
-        "01-039",
-        "01-050",
-        "01-051",
-        "02-064"
-      ],
-      "q": "How would you read a cyclic load–displacement plot?",
-      "z": "滞回图怎么看？",
-      "h": "坐标、斜率、峰值、环面积、滑移。",
-      "a": "First I check the axes, units and displacement amplitude. The slope gives a measure of stiffness, and the peak force indicates resistance. The area enclosed by a complete cycle represents energy dissipated in that cycle. A narrow waist can suggest slip or opening and closing of joints. I would compare cycles at the same amplitude.",
-      "u": "What observation might support a slip interpretation?",
-      "v": "Relative movement between beam layers would support it.",
-      "focus": {
-        "level": "B",
-        "rank": 26,
-        "name": "读滞回曲线",
-        "zh": "同一振幅下，斜率看刚度，峰值看承载力，闭合环面积看每圈耗能。",
-        "en": "The slope indicates stiffness, the peak shows resistance, and the loop area measures energy dissipated per cycle."
-      }
-    },
-    {
-      "num": "Q10",
-      "t": "木结构",
-      "kind": "自拟",
-      "refs": [
-        "01-060",
-        "01-062",
-        "01-066",
-        "01-075"
-      ],
-      "q": "When would you use ambient vibration testing on a timber pagoda?",
-      "z": "木塔何时用环境振动？",
-      "h": "环境激励、优缺点、实测范围、排除混杂。",
-      "a": "I would use it to establish a baseline with minimal disturbance. Wind and traffic provide the excitation. It is quick and economical, although the signal can be weak. The first frequencies reported for the Yingxian Pagoda were around zero point six to zero point six four hertz. Forced vibration can help identify higher modes.",
-      "u": "Does a lower frequency prove damage?",
-      "v": "No. A change in mass, restraint or environmental conditions can also shift the frequency.",
-      "focus": {
-        "level": "C",
-        "rank": 43,
-        "name": "木塔环境振动",
-        "zh": "风和交通提供激励，适合低干扰地建立基线。频率变化也可能源于质量变化。",
-        "en": "Ambient vibration gives a baseline, but a frequency change can reflect a change in mass or stiffness."
-      }
-    },
-    {
-      "num": "Q11",
-      "t": "木结构",
-      "kind": "自拟",
-      "refs": [
-        "02-016",
-        "02-017",
-        "02-018",
-        "02-037",
-        "02-042"
-      ],
-      "q": "How would you investigate decay at the foot of a timber column?",
-      "z": "柱脚疑似腐朽怎么查？",
-      "h": "湿源、声波筛查、微钻验证、保留健康木材。",
-      "a": "I would look for persistent moisture and map visible decay. Sonic tomography can screen the section for unusual wave paths. A limited resistance-drilling profile could then check a suspected void. I would assess the remaining sound wood and the bearing area before choosing local replacement or another repair. The moisture source also needs attention.",
-      "u": "Why is resistivity alone inconclusive?",
-      "v": "Moisture and ion content can both change the reading.",
-      "focus": {
-        "level": "B",
-        "rank": 27,
-        "name": "木柱脚腐朽",
-        "zh": "先找湿源，用声波筛查，再用局部阻力微钻验证，评估剩余健康截面。",
-        "en": "I would trace the moisture source, screen the section with sound waves and check suspect areas by resistance drilling."
-      }
-    },
-    {
-      "num": "Q12",
-      "t": "木结构",
-      "kind": "自拟",
-      "refs": [
-        "02-043",
-        "02-047",
-        "02-054",
-        "02-059"
-      ],
-      "q": "Would you fill a split or reinforce it with screws?",
-      "z": "填缝与自攻螺钉如何选？",
-      "h": "填缝目的、跨缝传力、试验边界。",
-      "a": "I would first ask whether the split interrupts force transfer. The filling treatment shown in the lecture was given no mechanical benefit. Long self-tapping screws can bridge a split, restrain its growth and share load. Their effectiveness depends on the failure mode and layout. Results from an isolated column do not automatically apply to a whole frame.",
-      "u": "How did the three frames perform?",
-      "v": "The reported recovery was 50, 86 and 125 percent for the bare, windowed and fully infilled frames respectively.",
-      "focus": {
-        "level": "C",
-        "rank": 44,
-        "name": "填缝与自攻螺钉",
-        "zh": "先问裂缝是否阻断传力。课件填缝例未计强度提升，跨缝螺钉可约束开裂并分担荷载。",
-        "en": "In this example, filling only closes the gap. Screws can bridge the split and transfer load."
-      }
-    },
-    {
-      "num": "Q13",
-      "t": "砌体",
-      "kind": "自拟",
-      "refs": [
-        "03-004",
-        "03-005",
-        "05-002"
-      ],
-      "q": "Why might white deposits return after a brick wall is cleaned?",
-      "z": "清水砖墙泛白为何反复？",
-      "h": "水溶盐随水迁移，蒸发结晶，先控湿。",
-      "a": "Water can dissolve salts and carry them towards the surface. As the water evaporates, the salts crystallise and leave a white deposit called efflorescence. I would investigate rainwater disposal and other moisture sources. After dealing with the source, I would test a gentle cleaning method and consider a poultice to reduce soluble salts.",
-      "u": "How would you check the result?",
-      "v": "I would compare mapped areas over time and look for renewed deposits or surface loss.",
-      "focus": {
-        "level": "B",
-        "rank": 28,
-        "name": "清水砖墙泛盐",
-        "zh": "水带盐迁移，蒸发后留下盐晶。先控湿，再试清洗或敷贴脱盐。",
-        "en": "Water carries dissolved salts to the surface, where evaporation leaves crystals called efflorescence."
-      }
-    },
-    {
-      "num": "Q14",
-      "t": "砌体",
-      "kind": "自拟",
-      "refs": [
-        "04-002",
-        "04-003",
-        "05-005"
-      ],
-      "q": "Explain in-plane and out-of-plane failure in unreinforced masonry.",
-      "z": "怎样用方向解释两种倒塌机制？",
-      "h": "平行墙面剪切，垂直墙面弯曲，楼墙界面。",
-      "a": "For shaking parallel to a wall, the wall can resist load in its plane and develop diagonal or stepped shear cracks. A perpendicular wall bends out of its plane and may overturn if restraint is poor. The same earthquake can produce both mechanisms in different walls. I would check corners and floor supports first.",
-      "u": "Why does the top restraint matter?",
-      "v": "It changes the effective span and the way lateral inertia forces reach the floor system.",
-      "focus": {
-        "level": "A",
-        "rank": 7,
-        "name": "砌体面内与面外破坏",
-        "zh": "沿墙面推，关注剪切和斜裂缝。垂直墙面推，关注弯曲、倒出和顶部拉结。",
-        "en": "In-plane shaking can cause shear cracks. Out-of-plane shaking bends the wall and may overturn it if restraint is weak."
-      }
-    },
-    {
-      "num": "Q15",
-      "t": "砌体",
-      "kind": "自拟",
-      "refs": [
-        "04-006",
-        "04-007"
-      ],
-      "q": "Would you trust a rebound reading on historic brick?",
-      "z": "历史砖回弹数据能直接用吗？",
-      "h": "间接量、校准、砖与砌体不可混淆。",
-      "a": "A rebound reading is an indirect indicator. In the lecture case, grey bricks gave about 8.35 megapascals by rebound and 6.1 in laboratory compression. The rebound estimate was roughly 37 percent higher. I would calibrate it using representative samples and investigate the mortar and bond separately before assessing the wall.",
-      "u": "What was the corresponding red brick comparison?",
-      "v": "About 12.72 megapascals by rebound versus 9.1 in the laboratory.",
-      "focus": {
-        "level": "B",
-        "rank": 29,
-        "name": "砖回弹与校准",
-        "zh": "回弹间接反映表面硬度，需要取样校准。评估整墙还要看砂浆与黏结。",
-        "en": "Rebound readings need calibration against representative samples. Wall strength also depends on mortar and bond."
-      }
-    },
-    {
-      "num": "Q16",
-      "t": "砌体",
-      "kind": "自拟",
-      "refs": [
-        "02-015",
-        "04-004",
-        "04-005",
-        "04-008"
-      ],
-      "q": "How would you select a field test for an old masonry wall?",
-      "z": "怎样按目标选原位试验？",
-      "h": "墙、砖、砂浆分开，试验局部性。",
-      "a": "I would start with the property I need. A flat-jack arrangement can investigate compressive behaviour. A bed-joint shear test targets sliding resistance, while a penetration test gives an indirect indication of mortar strength. For a diagonal compression test I would record the crack path and use a conversion appropriate to the setup.",
-      "u": "What affects a penetration result?",
-      "v": "Joint width, moisture and the choice of testing position can affect it.",
-      "focus": {
-        "level": "C",
-        "rank": 45,
-        "name": "砌体原位试验选型",
-        "zh": "扁顶看受压，灰缝剪切试验看滑移，贯入法间接估计砂浆强度。",
-        "en": "I would choose a flat jack for compression, a bed-joint shear test for sliding and penetration for mortar strength."
-      }
-    },
-    {
-      "num": "Q17",
-      "t": "砌体",
-      "kind": "课件报告题",
-      "refs": [
-        "04-008",
-        "04-009"
-      ],
-      "q": "How could you determine flexural tensile strength normal to the bed joints at a floor–wall interface in situ?",
-      "z": "楼板与墙体交界处垂直灰缝的弯拉强度如何测？",
-      "h": "明确界面，扳手法或自平衡侧向加载，破坏弯矩，适用性。",
-      "a": "I would first identify the interface and the direction of tension. For a suitable accessible joint, a bond wrench can apply a measured bending moment. I would record the failure load, lever arm, effective section and failure plane. If the floor restraint prevents that setup, I would investigate a self-balancing lateral loading arrangement that represents the actual boundary conditions.",
-      "u": "What if the brick breaks first?",
-      "v": "The result reflects failure of the unit. It cannot be reported as a direct measurement of joint bond strength.",
-      "focus": {
-        "level": "A",
-        "rank": 3,
-        "name": "灰缝弯拉试验",
-        "zh": "先说拉应力垂直于水平灰缝。记录破坏荷载与力臂，求破坏弯矩，再结合有效截面判断强度。",
-        "en": "A bond wrench applies a bending moment. I would use the failure moment and effective section to estimate flexural tensile strength."
-      }
-    },
-    {
-      "num": "Q18",
-      "t": "砌体",
-      "kind": "课件报告题",
-      "refs": [
-        "05-010",
-        "05-011",
-        "05-017",
-        "06-009"
-      ],
-      "q": "How would you improve the connection between longitudinal and transverse walls?",
-      "z": "如何改善纵横墙连接？",
-      "h": "查咬槎与裂缝、角部拉结、圈梁和构造柱、锚入可靠处。",
-      "a": "I would check whether the walls are bonded at the corner and whether the joint has opened. Depending on the substrate, ties across the junction or a continuous ring beam connected to tie columns could help the walls work together. The corner detail at Southwest Dormitory No. 1 is a useful example. I would verify anchorage in sound masonry.",
-      "u": "Could local strengthening introduce a new problem?",
-      "v": "Yes. A very stiff local detail may concentrate stress in adjacent weak masonry.",
-      "focus": {
-        "level": "A",
-        "rank": 9,
-        "name": "纵横墙连接",
-        "zh": "查转角咬槎和开裂。拉结件或圈梁把相交墙体连起来，锚固要落在可靠砌体中。",
-        "en": "I would inspect the corner bond and anchor ties into sound masonry so the two walls can act together."
-      }
-    },
-    {
-      "num": "Q19",
-      "t": "砌体",
-      "kind": "课件报告题",
-      "refs": [
-        "04-003",
-        "05-012",
-        "05-017",
-        "06-005",
-        "06-006"
-      ],
-      "q": "How would you improve the connection between a floor slab and its supporting walls?",
-      "z": "如何改善楼板与支承墙的连接？",
-      "h": "支承长度、滑移、锚固、楼盖传力、增加自重。",
-      "a": "I would inspect bearing length, existing anchors and signs of sliding. The floor needs a continuous path for horizontal forces as well as vertical support. Ties or an anchored ring beam may provide restraint. For a timber floor I would also check diaphragm action. Replacing it with a concrete slab changes the mass and stiffness, so I would reassess the walls.",
-      "u": "Would strengthening the floor alone solve the problem?",
-      "v": "The interface still has to transfer the force. A strong floor can separate from a poorly anchored wall.",
-      "focus": {
-        "level": "A",
-        "rank": 8,
-        "name": "楼板与支承墙连接",
-        "zh": "竖向看支承长度，水平看楼盖传力和锚固。约束不足时墙可能向外倒塌。",
-        "en": "The floor must transfer horizontal forces and restrain the wall against out-of-plane movement. I would check bearing and anchorage."
-      }
-    },
-    {
-      "num": "Q20",
-      "t": "砌体",
-      "kind": "看图",
-      "refs": [
-        "06-003",
-        "06-007",
-        "06-008"
-      ],
-      "q": "What different roles do steel angles and a reinforced mortar overlay play in the dormitory?",
-      "z": "西南一楼角钢与网筋砂浆各做什么？",
-      "h": "洞边、独立墙、整片墙分别说。",
-      "a": "Around a new opening, steel angles can help redirect forces around the missing masonry. Around the freestanding wall, the angles provide restraint against collapse. A reinforced mortar overlay works over a larger wall area and can improve shear resistance if it is properly connected. I would distinguish these three purposes when describing the photographs.",
-      "u": "What would you check behind the overlay?",
-      "v": "The condition of the original brickwork, surface preparation and the connections between layers.",
-      "focus": {
-        "level": "B",
-        "rank": 30,
-        "name": "西南一楼加固识图",
-        "zh": "洞边角钢绕洞传力，独立墙角钢提供侧向约束，网筋砂浆面层改善整墙抗剪。",
-        "en": "Angles redirect forces around openings or restrain a free wall. A bonded reinforced overlay improves wall shear resistance."
-      }
-    },
-    {
-      "num": "Q21",
-      "t": "砌体",
-      "kind": "自拟",
-      "refs": [
-        "05-013",
-        "05-015"
-      ],
-      "q": "How did wall geometry affect the cavity-wall tests?",
-      "z": "空斗墙几何改变了什么？",
-      "h": "高宽比和洞高分开说，剪切转弯曲。",
-      "a": "As the height-to-width ratio increased, the tested walls carried less load but reached larger ultimate displacements. Failure shifted from shear towards bending. Taller openings also reduced shear capacity and energy dissipation, and bending of the side piers became more important. These observations help explain why the strengthening layout should follow the failure mode.",
-      "u": "What did the X-shaped strips achieve?",
-      "v": "In the reported tests they improved seismic performance. The effect of vertical strips still required investigation.",
-      "focus": {
-        "level": "C",
-        "rank": 46,
-        "name": "空斗墙几何与破坏",
-        "zh": "试验中高宽比增大，承载力降低，破坏从剪切转向弯曲。洞口越高，墙肢弯曲越重要。",
-        "en": "The taller, narrower test walls carried less load and tended to fail in bending."
-      }
-    },
-    {
-      "num": "Q22",
-      "t": "混凝土",
-      "kind": "自拟",
-      "refs": [
-        "07-007",
-        "07-015",
-        "07-017"
-      ],
-      "q": "Why does construction history matter when assessing a reinforced concrete floor?",
-      "z": "历史楼盖先查什么？",
-      "h": "体系、光圆钢筋、锚固、冲切。",
-      "a": "An early floor may have plain bars, unfamiliar anchorage or a proprietary arrangement. I would compare historical drawings with a reinforcement survey and selective opening-up. In a beam-supported floor I would trace the load through the beams. In a flat slab I would examine the slab–column region for punching shear.",
-      "u": "Why are mushroom heads relevant?",
-      "v": "They enlarge the support region and affect the way shear is transferred to the column.",
-      "focus": {
-        "level": "B",
-        "rank": 31,
-        "name": "历史楼盖与冲切",
-        "zh": "先辨认梁板或无梁楼盖，再查配筋与锚固。无梁楼盖重点检查板柱区冲切。",
-        "en": "In a flat slab, loads pass directly to the columns, so I would check punching shear around each column."
-      }
-    },
-    {
-      "num": "Q23",
-      "t": "混凝土",
-      "kind": "自拟",
-      "refs": [
-        "07-022",
-        "07-023",
-        "07-031"
-      ],
-      "q": "How do carbonation and chlorides lead to corrosion of reinforcement?",
-      "z": "碳化和氯盐如何引起锈蚀？",
-      "h": "高碱钝化、两条失钝路径、水氧、锈胀。",
-      "a": "The alkaline pore solution normally keeps steel passive. Carbonation lowers the pH. Chlorides can break down the passive film locally even when the concrete is still alkaline. With sufficient moisture and oxygen, corrosion can continue. Expanding corrosion products can crack the cover and cause spalling. I would compare the depth of carbonation and chloride profiles with the actual cover.",
-      "u": "What does phenolphthalein tell you?",
-      "v": "It indicates a pH transition. It does not directly measure the corrosion rate or chloride content.",
-      "focus": {
-        "level": "A",
-        "rank": 11,
-        "name": "碳化、氯盐与钢筋锈蚀",
-        "zh": "碳化降低碱度，氯盐可局部破坏钝化膜。水氧充足时锈蚀发展，锈胀使保护层开裂剥落。",
-        "en": "Carbonation lowers the pH, while chlorides can break down the passive film locally. Expanding rust can split the cover."
-      }
-    },
-    {
-      "num": "Q24",
-      "t": "混凝土",
-      "kind": "自拟",
-      "refs": [
-        "02-010",
-        "02-011",
-        "02-012",
-        "07-024",
-        "07-025"
-      ],
-      "q": "How would you combine non-destructive testing and sampling?",
-      "z": "如何结合无损和取样？",
-      "h": "表面、内部、直接样本验证。",
-      "a": "I would first map visible defects. Rebound readings help compare surface hardness, and ultrasonic pulse velocity can reveal differences in uniformity or possible discontinuities. I would then select representative cores from typical and suspect areas to check the interpretation. Sampling locations should avoid damaging important reinforcement or heritage features.",
-      "u": "When could a load test help?",
-      "v": "When a specific behaviour remains uncertain and a specialist can define loading stages, measurements and stop criteria.",
-      "focus": {
-        "level": "B",
-        "rank": 32,
-        "name": "无损检测与钻芯",
-        "zh": "回弹比较表面，超声筛查内部差异。正常区和异常区都要有代表性芯样来验证。",
-        "en": "I would map variations with rebound and ultrasonic tests, then check my interpretation with representative cores."
-      }
-    },
-    {
-      "num": "Q25",
-      "t": "混凝土",
-      "kind": "自拟",
-      "refs": [
-        "07-032",
-        "07-033",
-        "07-034",
-        "07-041"
-      ],
-      "q": "Compare externally bonded and near-surface mounted FRP.",
-      "z": "外贴与近表面嵌贴怎样选？",
-      "h": "贴面或开槽，基材、净保护层、端部，防火。",
-      "a": "Externally bonded sheets or plates are attached to the prepared surface. Near-surface mounted strips sit in grooves within the concrete cover. Grooves can give some physical protection, but I would first locate the reinforcement and check the available cover. Both systems depend on a sound substrate, force development and anchorage. Fire and temperature exposure also matter.",
-      "u": "What is a reason to reject grooves?",
-      "v": "They might cut existing bars or remove a significant historic surface.",
-      "focus": {
-        "level": "B",
-        "rank": 33,
-        "name": "FRP 外贴与嵌贴",
-        "zh": "外贴靠表面黏结，嵌贴要在保护层开槽。两者都要验证基底、传力和锚固。",
-        "en": "Externally bonded FRP sits on the surface. Near-surface mounted strips need enough cover for grooves."
-      }
-    },
-    {
-      "num": "Q26",
-      "t": "混凝土",
-      "kind": "看图",
-      "refs": [
-        "07-039",
-        "07-038",
-        "07-040"
-      ],
-      "q": "What did the low-strength concrete beam tests teach us about FRP strengthening?",
-      "z": "低强梁图中有哪些加固后破坏模式？",
-      "h": "低强基底、破坏顺序、长期效应。",
-      "a": "The beam series used concrete with a reported strength of 10.1 megapascals. The figures show concrete peeling, partial fibre rupture, cover separation and concrete crushing. The peak force alone would hide these differences. I would check how the laminate is anchored and whether the substrate can develop the force. Under sustained load, deflection and steel stress may govern.",
-      "u": "Why add a U-shaped strip?",
-      "v": "It can help transfer force near the laminate end and restrain separation. Its effectiveness still requires verification.",
-      "focus": {
-        "level": "C",
-        "rank": 47,
-        "name": "低强梁加固破坏",
-        "zh": "区分混凝土剥落、保护层分离、纤维断裂和混凝土压碎。只看峰值会漏掉破坏位置。",
-        "en": "I would identify what failed first, because a weak substrate may separate before the fibres reach their capacity."
-      }
-    },
-    {
-      "num": "Q27",
-      "t": "铁与钢",
-      "kind": "课堂讨论",
-      "refs": [
-        "08-011",
-        "08-023",
-        "08-024",
-        "08-025"
-      ],
-      "q": "What evidence would confirm the material identification?",
-      "z": "怎样确认是铸铁、熟铁还是钢？",
-      "h": "年代、形态、连接都只是线索，成分金相验证。",
-      "a": "I would combine the date, section shape, surface and connection details. Mould lines and integral ends suggest casting. Hammer marks or forge welds may indicate wrought iron. Rivets occur in both wrought iron and steel. I would confirm a critical identification with representative chemical and metallographic tests, and test mechanical properties where necessary.",
-      "u": "Can the material change within one frame?",
-      "v": "Yes. A cast iron column can support a wrought iron beam, and a later repair may introduce steel.",
-      "focus": {
-        "level": "A",
-        "rank": 4,
-        "name": "铸铁、熟铁与钢鉴别",
-        "zh": "合模线提示铸造，锤痕提示锻造。熟铁和钢都能铆接，关键判断需成分和金相验证。",
-        "en": "Rivets alone cannot distinguish wrought iron from steel. I would check the manufacturing marks and confirm with material tests."
-      }
-    },
-    {
-      "num": "Q28",
-      "t": "铁与钢",
-      "kind": "课堂讨论",
-      "refs": [
-        "08-032",
-        "08-033",
-        "08-035",
-        "08-037"
-      ],
-      "q": "Where does water remain, and how can it leave?",
-      "z": "积水在哪里，怎样排出？",
-      "h": "搭接缝、包埋端、锈胀、排水与剩余厚度。",
-      "a": "I would inspect crevices between built-up plates, sheltered ledges and metal ends embedded in masonry. Trapped moisture promotes corrosion. Expanding rust can separate plates or crack the surrounding masonry. I would trace the entry route, restore drainage and measure the remaining sound section before specifying a coating.",
-      "u": "Can you rely on the external profile of cast iron?",
-      "v": "No. Graphitic residues can preserve the outline even after metal has been lost.",
-      "focus": {
-        "level": "A",
-        "rank": 16,
-        "name": "铁件积水与锈胀",
-        "zh": "看叠板缝、遮蔽处和埋入砌体的端部。找进水路径，恢复排水，再测剩余有效截面。",
-        "en": "Water trapped between plates promotes corrosion. I would restore drainage and measure the remaining sound section."
-      }
-    },
-    {
-      "num": "Q29",
-      "t": "铁与钢",
-      "kind": "自拟",
-      "refs": [
-        "08-037",
-        "08-039",
-        "08-040"
-      ],
-      "q": "Which test would you choose for a suspected crack in historic metalwork?",
-      "z": "渗透、磁粉、超声怎样选？",
-      "h": "开口、铁磁、内部反射和校准。",
-      "a": "For a surface-breaking crack I could use dye penetrant testing on a clean, compatible surface. For ferromagnetic material, magnetic particles can reveal leakage fields around surface or near-surface flaws. For internal interfaces or remaining thickness I would consider calibrated ultrasound. Geometry and material structure affect the interpretation.",
-      "u": "Why investigate the paint first?",
-      "v": "It may conceal defects, preserve significant evidence or contain hazardous pigments.",
-      "focus": {
-        "level": "B",
-        "rank": 34,
-        "name": "金属缺陷检测",
-        "zh": "渗透查表面开口，磁粉查铁磁材料近表面缺陷，校准超声查内部或测厚。",
-        "en": "Penetrant reveals surface-breaking cracks. Magnetic particles require ferromagnetic material, and ultrasound can measure thickness."
-      }
-    },
-    {
-      "num": "Q30",
-      "t": "铁与钢",
-      "kind": "课堂讨论",
-      "refs": [
-        "08-028",
-        "08-047",
-        "08-049"
-      ],
-      "q": "How does the repair transfer force into sound original material?",
-      "z": "铸铁冷修如何传力？",
-      "h": "跨过缺陷，传入健全部位，局部应力与余厚。",
-      "a": "A bridging plate takes force through fasteners on one side of the defect, carries it across the break and transfers it back on the other side. Metal stitching uses locks or pins that engage the casting mechanically. Both require enough sound material around the holes. I would also check local tension because cast iron has limited tensile ductility.",
-      "u": "Why might you avoid welding?",
-      "v": "Thermal gradients and restraint can produce cracking, especially when the material and weldability are uncertain.",
-      "focus": {
-        "level": "A",
-        "rank": 17,
-        "name": "铸铁冷修传力",
-        "zh": "盖板通过紧固件在健全部位接力，跨过裂口后把力传回。要查孔边余厚与局部拉应力。",
-        "en": "A bridging plate takes force from sound metal on one side, carries it across the crack and transfers it back on the other side."
-      }
-    },
-    {
-      "num": "Q31",
-      "t": "铁与钢",
-      "kind": "课堂讨论",
-      "refs": [
-        "08-030",
-        "08-042",
-        "08-046"
-      ],
-      "q": "How will the structure remain stable during the work?",
-      "z": "拆换铆钉期间怎样维持稳定？",
-      "h": "现有传力、临时支承、分步参与、检查。",
-      "a": "I would trace the forces through the existing joint and identify what restraint would be lost. Temporary supports or bracing may be needed before releasing a connection. I would plan a staged sequence, verify that each replacement can engage, and monitor movement before proceeding. The condition of the holes and plates also needs recording.",
-      "u": "Will a new member automatically take the existing dead load?",
-      "v": "Its share depends on stiffness and on the load present when it is engaged.",
-      "focus": {
-        "level": "A",
-        "rank": 18,
-        "name": "换铆钉时的施工稳定",
-        "zh": "先找松开节点会失去的约束，再说明临时支撑、分步替换及每步复查。",
-        "en": "I would identify the restraint lost during removal, provide temporary support and verify each stage before proceeding."
-      }
-    },
-    {
-      "num": "Q32",
-      "t": "铁与钢",
-      "kind": "自拟",
-      "refs": [
-        "08-051",
-        "08-057",
-        "08-058",
-        "08-059"
-      ],
-      "q": "How would you select and inspect a protective paint system?",
-      "z": "钢构防护涂层如何选和验？",
-      "h": "保护旧层证据、基面、三层各司其职、验膜厚。",
-      "a": "I would investigate the old paint, exposure and moisture source. After a cleaning trial I would check cleanliness and surface profile. The primer contacts the metal, intermediate coats build protection, and the finish resists exposure and provides colour. I would check compatibility, stripe-coat difficult edges and record wet and dry film thickness.",
-      "u": "Can a rust converter recover lost capacity?",
-      "v": "It can treat some remaining corrosion products. It cannot replace missing metal.",
-      "focus": {
-        "level": "C",
-        "rank": 48,
-        "name": "钢构涂层验收",
-        "zh": "底漆接触金属，中间层提供屏障，面漆耐候。查基面、边角和干湿膜厚。",
-        "en": "The primer bonds to the metal, intermediate coats build protection, and the finish resists exposure."
-      }
-    },
-    {
-      "num": "Q33",
-      "t": "铁与钢",
-      "kind": "课堂讨论",
-      "refs": [
-        "08-062",
-        "08-063",
-        "08-064",
-        "08-065"
-      ],
-      "q": "Which conclusions are supported at specimen and bridge scale in the Corona case?",
-      "z": "Corona 桥的试件证据能说明什么？",
-      "h": "四点弯曲、夏比吸能、数值假设、现场复检。",
-      "a": "Four-point bending compares the flexural response of notched cast iron specimens. Charpy tests compare absorbed impact energy. Those results help evaluate aramid fibre reinforcement under test conditions. At bridge scale, impact mass, velocity, contact, supports and bond behaviour enter the model. I would check field preparation and curing, then monitor the interface against a baseline.",
-      "u": "Would you claim the bridge is impact-proof?",
-      "v": "No. The tests address specific scenarios and leave uncertainty about other impacts and long-term bond quality.",
-      "focus": {
-        "level": "A",
-        "rank": 19,
-        "name": "Corona 桥的证据边界",
-        "zh": "四点弯曲比较抗弯，夏比试验比较冲击吸能。推到整桥还要核实支承、撞击条件和黏结。",
-        "en": "Specimen tests compare bending and impact response. Bridge performance also depends on supports, impact conditions and bond quality."
-      }
-    },
-    {
-      "num": "Q34",
-      "t": "迁移",
-      "kind": "自拟",
-      "refs": [
-        "09-003",
-        "09-027",
-        "09-029",
-        "09-059"
-      ],
-      "q": "How is the load carried during a whole-building move?",
-      "z": "整体平移时重量传到哪里？",
-      "h": "原承重件→平台→滚轴→轨道→托梁与地基。",
-      "a": "Before the move I would check the structure, the soil along the route and the receiving foundation. During a roller move, the platform picks up loads from the original walls or columns. The loads pass through rollers to tracks, supporting beams and the ground. The platform also distributes horizontal forces. I would monitor differential movement throughout the transfer.",
-      "u": "Why must the platform be stiff?",
-      "v": "Unequal support movement can distort the superstructure and crack brittle finishes.",
-      "focus": {
-        "level": "A",
-        "rank": 12,
-        "name": "整体迁移的传力路径",
-        "zh": "沿墙柱、托换平台、滚轴、轨道、托梁一路指到地基。移动时监测差异位移。",
-        "en": "The platform picks up the wall loads and transfers them through rollers, tracks and support beams to the ground."
-      }
-    },
-    {
-      "num": "Q35",
-      "t": "迁移",
-      "kind": "自拟",
-      "refs": [
-        "09-050",
-        "09-052",
-        "09-057",
-        "09-058"
-      ],
-      "q": "Compare rolling, sliding and wheeled relocation systems.",
-      "z": "滚动、滑动和轮式怎样比较？",
-      "h": "支承方式与驱动力分两组。",
-      "a": "Rollers give low resistance but may deform under high bearing loads. Sliding can be steady and smooth, although friction is higher. Wheeled transport is useful over longer routes, with specialised modular transporters for very heavy loads. I would choose the support system separately from the driving method, which can involve pushing or pulling.",
-      "u": "Why is pushing difficult over a long distance?",
-      "v": "The reaction arrangement behind the jack has to be renewed as the building advances.",
-      "focus": {
-        "level": "B",
-        "rank": 35,
-        "name": "滚动、滑动与轮式",
-        "zh": "滚轴阻力小，滑动较平稳，轮式便于长距离运输。支承方式和推拉方式要分开讲。",
-        "en": "Rollers reduce resistance, sliding gives steady motion, and wheeled transport suits longer routes."
-      }
-    },
-    {
-      "num": "Q36",
-      "t": "迁移",
-      "kind": "自拟",
-      "refs": [
-        "09-053",
-        "09-054",
-        "09-055",
-        "09-056"
-      ],
-      "q": "Estimate the traction for a weight of 10,000 kilonewtons, a friction coefficient of 0.04 and a correction factor of 1.5.",
-      "z": "按课件公式估算牵引力。",
-      "h": "F=kfG，乘出600 kN。先分清启动和运行。",
-      "a": "Using the lecture model, I multiply the correction factor by the friction coefficient and the building weight. One point five times zero point zero four times ten thousand gives six hundred kilonewtons. This is an estimate. I would check whether the selected coefficient represents starting or running conditions before adding any allowance.",
-      "u": "Why might a laboratory coefficient be too low?",
-      "v": "Field tracks and rollers differ in flatness, diameter, contact pressure and friction conditions.",
-      "focus": {
-        "level": "C",
-        "rank": 49,
-        "name": "启动牵引力估算",
-        "zh": "按课件算例，F = kfG = 1.5 × 0.04 × 10,000 = 600 kN。先辨明启动还是运行。",
-        "en": "The estimated force is six hundred kilonewtons. I would check whether the coefficient applies to starting or running."
-      }
-    },
-    {
-      "num": "Q37",
-      "t": "迁移",
-      "kind": "自拟",
-      "refs": [
-        "09-007",
-        "09-064",
-        "09-068",
-        "09-069"
-      ],
-      "q": "Compare the Shanghai temple move with the Xiamen terminal move.",
-      "z": "玉佛寺和厦门车站最关键的差别是什么？",
-      "h": "直移与转向，不同半径不同路程。",
-      "a": "The main hall of the Jade Buddha Temple moved 30.66 metres north and was raised by 1.05 metres. The Xiamen terminal had to turn through ninety degrees. A point farther from the centre of rotation travels a longer arc. The challenge is to coordinate all supports so the building follows the intended geometry without distortion.",
-      "u": "Does synchronisation mean equal travel at all points?",
-      "v": "For rotation, the points follow the same angular movement but their linear travel depends on radius.",
-      "focus": {
-        "level": "C",
-        "rank": 50,
-        "name": "玉佛寺与厦门车站迁移",
-        "zh": "玉佛寺大殿直移并抬高，厦门车站转向 90°。转向时各点半径不同，行程也不同。",
-        "en": "During rotation, the outer supports travel farther than the inner ones, so their movements must be coordinated."
-      }
-    },
-    {
-      "num": "Q38",
-      "t": "饰面",
-      "kind": "看图原题",
-      "refs": [
-        "10-086",
-        "10-087"
-      ],
-      "q": "Look at the university gate. What would you investigate before restoring it?",
-      "z": "同济校门五问合练。",
-      "h": "身份、材质、现象、方法说明、许可。",
-      "a": "I would check the heritage register and records before claiming a protected status. The photograph suggests a grey finish, but I would inspect the layers and aggregate before naming it. I would map staining, cracks and possible detachment, then investigate moisture. My method statement would describe trials, compatible repairs and acceptance checks. I would confirm the permissions required before physical work.",
-      "u": "Can the photograph prove that this is Shanghai plaster?",
-      "v": "No. I would look for exposed aggregate, binder and layer evidence, and check the repair history.",
-      "focus": {
-        "level": "A",
-        "rank": 2,
-        "name": "同济校门看图五问",
-        "zh": "先核实保护身份，再说材料、病害、修复方案和许可。照片难以证实的部分，说明如何验证。",
-        "en": "I would check the heritage status, identify the finish, map defects, prepare a repair method statement and confirm the required permissions."
-      }
-    },
-    {
-      "num": "Q39",
-      "t": "饰面",
-      "kind": "自拟",
-      "refs": [
-        "10-043",
-        "10-044",
-        "10-071"
-      ],
-      "q": "Can a later layer of plaster have heritage value?",
-      "z": "后加抹灰值得保留吗？",
-      "h": "历史事件、工艺、分层、局部试验。",
-      "a": "Yes. A later layer may record an important event, a change of use or a traditional repair technique. I would investigate the sequence of layers and compare it with documentary evidence. Before exposing an earlier finish, I would weigh the information gained against the evidence lost and consider a small investigation area.",
-      "u": "Give an example of preventive conservation.",
-      "v": "Keeping gutters and downpipes clear can reduce repeated wetting of a historic façade.",
-      "focus": {
-        "level": "B",
-        "rank": 36,
-        "name": "后加抹灰的价值",
-        "zh": "后加层也能记录事件与工艺。先辨分层并核对档案，权衡揭露旧层会损失什么。",
-        "en": "A later finish may preserve evidence of use or repair. I would investigate the layers before removing any of them."
-      }
-    },
-    {
-      "num": "Q40",
-      "t": "饰面",
-      "kind": "自拟",
-      "refs": [
-        "10-057",
-        "10-064",
-        "10-073",
-        "10-074"
-      ],
-      "q": "What is Shanghai plaster, and how is its texture produced?",
-      "z": "水刷石是什么、如何成形？",
-      "h": "胶凝料、骨料、初凝前洗浆、三层与例外。",
-      "a": "Shanghai plaster is an exposed-aggregate finish. A mineral binder holds stone or glass particles. Before the initial set, the surface paste is washed away to reveal the aggregate. A typical system has a base coat, a bonding layer and a top coat over the substrate. Local examples can have fewer layers, which may help us understand their history.",
-      "u": "How does it differ from terrazzo?",
-      "v": "Washing exposes the aggregate in Shanghai plaster. Grinding and polishing expose it in terrazzo.",
-      "focus": {
-        "level": "B",
-        "rank": 37,
-        "name": "水刷石的成形",
-        "zh": "无机胶凝料包裹石粒或玻璃，初凝前洗去表层浆体，露出骨料。",
-        "en": "Shanghai plaster is an exposed-aggregate finish. The surface paste is washed away before the binder sets."
-      }
-    },
-    {
-      "num": "Q41",
-      "t": "饰面",
-      "kind": "自拟",
-      "refs": [
-        "10-068",
-        "10-075",
-        "10-081",
-        "10-082"
-      ],
-      "q": "How would you conserve a hollow area of Shanghai plaster at the consulate?",
-      "z": "领事馆水刷石空鼓怎么处理？",
-      "h": "先判风险与原因，稳定、注浆、局补、验证相容。",
-      "a": "I would map the hollow area, check its stability and trace water entry or corrosion. If the original layer can be retained, the case proposal considers local restraint and compatible injection. Detached pieces may be reinstated. For a missing patch I would match the aggregate, binder and texture on a trial panel and verify compatibility with the base coat.",
-      "u": "Why might a stronger patch be undesirable?",
-      "v": "A stiff patch can concentrate stress in the adjacent weaker historic material.",
-      "focus": {
-        "level": "B",
-        "rank": 38,
-        "name": "水刷石空鼓处理",
-        "zh": "测绘空鼓范围，查稳定性、进水与锈蚀。能保留的原层优先局部约束和相容注浆。",
-        "en": "I would map the detachment, investigate moisture and consider compatible grout to retain the original finish."
-      }
-    },
-    {
-      "num": "Q42",
-      "t": "饰面",
-      "kind": "自拟",
-      "refs": [
-        "05-001",
-        "10-051",
-        "10-082"
-      ],
-      "q": "Why was pressure washing excluded in the Shanghai consulate proposal?",
-      "z": "课件有压力水洗，为何领事馆不用？",
-      "h": "通用方法和特定基材分开，古锈、清洁试验、盐。",
-      "a": "A general list of cleaning methods is only a starting point. On weathered exposed aggregate, a strong jet may remove weakened binder or alter the historic surface. The consulate proposal favoured steam and a modified poultice to reduce dirt and soluble salts while retaining the patina. I would judge a trial by material loss as well as cleanliness.",
-      "u": "What should be addressed before cleaning?",
-      "v": "Water entry, blocked gutters, vegetation and the causes of biological growth.",
-      "focus": {
-        "level": "C",
-        "rank": 51,
-        "name": "压力水洗的适用性",
-        "zh": "强水流可能冲掉风化胶凝料。小样同时比较清洁效果、材料损失和历史表面保留。",
-        "en": "A strong jet may remove weakened binder. I would judge a cleaning trial by both cleanliness and surface loss."
-      }
-    },
-    {
-      "num": "Q43",
-      "t": "课程概况",
-      "kind": "自拟",
-      "refs": [
-        "11-005",
-        "11-013",
-        "11-016",
-        "11-014"
-      ],
-      "q": "What should guide the restoration of a historic building when some original details are missing?",
-      "z": "缺失细部时怎样决定修到什么程度？",
-      "h": "先查原物与档案，证据不足时停止复原。必要补配应协调、可辨，并尽量可逆。",
-      "a": "I would identify what gives the building its value and check the surviving fabric against authentic records. The Venice Charter says restoration must stop where conjecture begins. If a replacement is essential, I would make it visually compatible but distinguishable on inspection. I would keep the work as limited and reversible as possible and document it.",
-      "u": "When would a modern strengthening technique be acceptable?",
-      "v": "If traditional methods are inadequate, I would look for scientific evidence and successful practical experience supporting the modern technique.",
-      "focus": {
-        "level": "A",
-        "rank": 6,
-        "name": "保护原则与修复边界",
-        "zh": "先查原物与档案，证据不足时停止复原。必要补配应协调、可辨，并尽量可逆。",
-        "en": "I would retain original fabric and stop where conjecture begins. Essential additions should fit the whole and remain identifiable."
-      }
-    },
-    {
-      "num": "Q44",
-      "t": "课程概况",
+      "code": "1.5",
+      "t": "遗产保护通用理论",
       "kind": "课堂看图原题",
       "refs": [
         "11-029",
         "11-028",
         "11-027"
       ],
-      "q": "How would you strengthen the covered bridge shown in the photographs?",
-      "z": "从照片到廊桥加固方案，要补哪些证据？",
-      "h": "先定位拱腹及墙体裂缝，核查墩台位移、河床冲刷与裂缝活动性。查明原因后再选择局部修补或支承处理。",
-      "a": "I can see cracks in the masonry arch and walls. I would map them and check whether they are widening. The river bend makes scour worth investigating, so I would survey the bed and compare pier levels. If support movement is active, I would address its cause first. For stable local joint damage, I would consider compatible repointing and monitor the result.",
-      "u": "Does the photograph prove that scour caused the cracking?",
-      "v": "No. I would need riverbed surveys, movement records and a check of the masonry and its load path.",
+      "q": "How would you strengthen this covered bridge?",
+      "z": "廊桥裂缝与加固建议",
+      "h": "先描述拱腹与墙体裂缝，再查墩台位移、冲刷和裂缝活动性。按病因提出有条件的修复方案。",
+      "a": "I can see cracks in the arch and walls. I would check for movement and scour before deciding how to repair the masonry. I would compare both sides, survey the piers and monitor crack widths. If a support is moving, I would stabilise it first. I could then repoint open joints with compatible mortar and monitor the repair.",
+      "u": "Does the photograph prove that scour caused the cracks?",
+      "v": "No. I would compare riverbed surveys, pier levels and crack readings over time.",
       "focus": {
         "level": "A",
         "rank": 1,
         "name": "廊桥裂缝与加固建议",
-        "zh": "先定位拱腹及墙体裂缝，核查墩台位移、河床冲刷与裂缝活动性。查明原因后再选择局部修补或支承处理。",
-        "en": "I would map the arch cracks and check for pier movement and scour before selecting a compatible repair."
+        "zh": "先描述拱腹与墙体裂缝，再查墩台位移、冲刷和裂缝活动性。按病因提出有条件的修复方案。",
+        "en": "I can see cracks in the arch and walls. I would check for movement and scour before deciding how to repair the masonry."
+      }
+    },
+    {
+      "num": "Q06",
+      "code": "2.1",
+      "t": "砌体结构修复与加固",
+      "kind": "自拟",
+      "refs": [
+        "03-004",
+        "03-005"
+      ],
+      "q": "What defects would you look for in a masonry wall?",
+      "z": "砌体六类损伤",
+      "h": "受潮、霉菌、剥落、砂浆劣化、泛盐、开裂。水带盐迁移，蒸发后结晶。裂缝可能与收缩、温度、沉降或地震有关。",
+      "a": "Look for dampness, mould, spalling, mortar deterioration, efflorescence and cracking. Salts crystallise as moisture evaporates.",
+      "u": "Could a diagonal crack be caused by settlement?",
+      "v": "Yes. I would check level differences and the history of movement as well as possible seismic loading.",
+      "focus": {
+        "level": "B",
+        "rank": 22,
+        "name": "砌体六类损伤",
+        "zh": "受潮、霉菌、剥落、砂浆劣化、泛盐、开裂。水带盐迁移，蒸发后结晶。裂缝可能与收缩、温度、沉降或地震有关。",
+        "en": "Look for dampness, mould, spalling, mortar deterioration, efflorescence and cracking. Salts crystallise as moisture evaporates."
+      }
+    },
+    {
+      "num": "Q07",
+      "code": "2.2.1",
+      "t": "砌体结构修复与加固",
+      "kind": "自拟",
+      "refs": [
+        "04-002"
+      ],
+      "q": "Which laboratory tests are used for masonry?",
+      "z": "室内试验",
+      "h": "抗压、抗剪、抗弯测相应性能。拟静力看循环受力，振动台看动力响应。",
+      "a": "Compression, shear and bending tests measure resistance. Quasi-static cyclic tests show repeated-load behaviour, and shaking tables show dynamic response.",
+      "u": "Which test reproduces ground motion?",
+      "v": "A shaking-table test.",
+      "focus": {
+        "level": "C",
+        "rank": 51,
+        "name": "室内试验",
+        "zh": "抗压、抗剪、抗弯测相应性能。拟静力看循环受力，振动台看动力响应。",
+        "en": "Compression, shear and bending tests measure resistance. Quasi-static cyclic tests show repeated-load behaviour, and shaking tables show dynamic response."
+      }
+    },
+    {
+      "num": "Q08",
+      "code": "2.2.2",
+      "t": "砌体结构修复与加固",
+      "kind": "自拟",
+      "refs": [
+        "04-005",
+        "04-004",
+        "04-008"
+      ],
+      "q": "How would you select an in-situ test for masonry?",
+      "z": "四种原位检测",
+      "h": "回弹估砖或砂浆强度，必须校准。贯入看砂浆，扁顶看砌体受压，对角斜压估抗剪。",
+      "a": "Choose the test by the property required. Calibrate rebound readings, use penetration for mortar, a flat jack for compression and diagonal compression for shear. For example, I would check a rebound estimate against local samples. I would also record moisture and choose several representative test locations.",
+      "u": "Can a rebound reading give the strength of the wall directly?",
+      "v": "No. It is an indirect surface measurement. Mortar, bond and the wall arrangement also matter.",
+      "focus": {
+        "level": "A",
+        "rank": 7,
+        "name": "四种原位检测",
+        "zh": "回弹估砖或砂浆强度，必须校准。贯入看砂浆，扁顶看砌体受压，对角斜压估抗剪。",
+        "en": "Choose the test by the property required. Calibrate rebound readings, use penetration for mortar, a flat jack for compression and diagonal compression for shear."
+      },
+      "table": [
+        [
+          "回弹 · 砖或砂浆",
+          "Rebound estimates strength indirectly. Calibrate against local samples."
+        ],
+        [
+          "贯入 · 砂浆",
+          "Penetration depth indicates near-surface mortar strength. Avoid damaged joints."
+        ],
+        [
+          "扁千斤顶 · 砌体受压",
+          "A flat jack tests local compressive behaviour. Cutting slots disturbs the wall."
+        ],
+        [
+          "对角斜压 · 砌体受剪",
+          "Diagonal compression estimates shear resistance. The result depends on panel boundaries."
+        ]
+      ]
+    },
+    {
+      "num": "Q09",
+      "code": "2.2.3",
+      "t": "砌体结构修复与加固",
+      "kind": "自拟",
+      "refs": [
+        "04-003",
+        "05-005"
+      ],
+      "q": "How does shaking direction affect masonry failure?",
+      "z": "面内剪切与面外弯曲",
+      "h": "沿墙面作用易发生面内剪切，出现斜裂缝或阶梯裂缝。垂直墙面作用引起面外弯曲，约束弱时墙可能倒出。",
+      "a": "Shaking parallel to the wall can cause in-plane shear cracks. Perpendicular shaking bends the wall out of plane and may overturn it. In-plane failure may leave diagonal or stepped cracks. To assess out-of-plane stability, I would check the returns and the floor-to-wall ties.",
+      "u": "Why can two walls fail differently in one earthquake?",
+      "v": "Their orientations and restraints differ, so the same ground motion acts differently on each wall.",
+      "focus": {
+        "level": "A",
+        "rank": 8,
+        "name": "面内剪切与面外弯曲",
+        "zh": "沿墙面作用易发生面内剪切，出现斜裂缝或阶梯裂缝。垂直墙面作用引起面外弯曲，约束弱时墙可能倒出。",
+        "en": "Shaking parallel to the wall can cause in-plane shear cracks. Perpendicular shaking bends the wall out of plane and may overturn it."
+      }
+    },
+    {
+      "num": "Q10",
+      "code": "2.3",
+      "t": "砌体结构修复与加固",
+      "kind": "自拟",
+      "refs": [
+        "05-001",
+        "05-002"
+      ],
+      "q": "How would you approach salts and cracks in historic masonry?",
+      "z": "清洗、脱盐与裂缝修复",
+      "h": "先控湿，小样比较水洗、化学与磨蚀清洗，敷贴脱盐。先查裂缝是否活动，再考虑填补、灌浆、外贴网或局部置换。",
+      "a": "Control the moisture source and test cleaning locally. A poultice can draw out salts. Check crack movement before choosing filling, grouting, mesh or local replacement.",
+      "u": "Why can white deposits return?",
+      "v": "Water can bring more soluble salts to the surface.",
+      "focus": {
+        "level": "B",
+        "rank": 23,
+        "name": "清洗、脱盐与裂缝修复",
+        "zh": "先控湿，小样比较水洗、化学与磨蚀清洗，敷贴脱盐。先查裂缝是否活动，再考虑填补、灌浆、外贴网或局部置换。",
+        "en": "Control the moisture source and test cleaning locally. A poultice can draw out salts. Check crack movement before choosing filling, grouting, mesh or local replacement."
+      }
+    },
+    {
+      "num": "Q11",
+      "code": "2.4",
+      "t": "砌体结构修复与加固",
+      "kind": "自拟",
+      "refs": [
+        "05-010",
+        "05-006",
+        "05-008",
+        "05-009",
+        "06-003"
+      ],
+      "q": "How would you match strengthening methods to masonry failure modes?",
+      "z": "砌体加固方法怎么选",
+      "h": "混凝土面层改善受压和受剪，钢筋网砂浆面层改善抗剪。FRP 可抗剪或抗弯，注意脱粘。角钢补洞口，构造柱、圈梁和拉杆加强整体性。",
+      "a": "I would match overlays or FRP to wall demand, frame new openings with steel and use ties or ring beams to connect the building. A reinforced concrete overlay can improve compression and shear resistance. A mesh and mortar overlay can resist shear. For FRP in shear or bending, I would check anchorage and the risk of debonding.",
+      "u": "What can limit the benefit of FRP?",
+      "v": "A weak substrate or poor anchorage may cause debonding before the fibres develop their strength.",
+      "focus": {
+        "level": "A",
+        "rank": 9,
+        "name": "砌体加固方法怎么选",
+        "zh": "混凝土面层改善受压和受剪，钢筋网砂浆面层改善抗剪。FRP 可抗剪或抗弯，注意脱粘。角钢补洞口，构造柱、圈梁和拉杆加强整体性。",
+        "en": "I would match overlays or FRP to wall demand, frame new openings with steel and use ties or ring beams to connect the building."
+      }
+    },
+    {
+      "num": "Q12",
+      "code": "2.5",
+      "t": "砌体结构修复与加固",
+      "kind": "看图练习",
+      "refs": [
+        "06-003",
+        "06-005",
+        "06-006",
+        "06-007",
+        "06-008",
+        "06-009",
+        "06-002"
+      ],
+      "q": "What do the strengthening details at Southwest Dormitory No. 1 achieve?",
+      "z": "西南一楼现场识图",
+      "h": "辨认洞口角钢、独立墙约束、网筋砂浆、转角构造柱、木楼盖拉索、叠合楼板与基础加宽。每张照片讲出传力或约束变化。",
+      "a": "Angles redirect forces around openings. A reinforced mortar overlay improves wall shear resistance, while ties and corner columns help the building act together. I would also check the lateral restraint of free-standing walls, how the composite floor bears on masonry, and how the widened footing receives load from the wall.",
+      "u": "What changes when a timber floor is replaced with a concrete slab?",
+      "v": "The mass and stiffness change. I would reassess the supports and connections.",
+      "focus": {
+        "level": "A",
+        "rank": 10,
+        "name": "西南一楼现场识图",
+        "zh": "辨认洞口角钢、独立墙约束、网筋砂浆、转角构造柱、木楼盖拉索、叠合楼板与基础加宽。每张照片讲出传力或约束变化。",
+        "en": "Angles redirect forces around openings. A reinforced mortar overlay improves wall shear resistance, while ties and corner columns help the building act together."
+      }
+    },
+    {
+      "num": "Q13",
+      "code": "2.6",
+      "t": "砌体结构修复与加固",
+      "kind": "课件报告题",
+      "refs": [
+        "04-008",
+        "04-009"
+      ],
+      "q": "How would you determine flexural tensile strength normal to the bed joints at a floor–wall interface in situ?",
+      "z": "灰缝弯拉原位试验",
+      "h": "先确定受拉方向和试验边界。扳手法记录破坏荷载与力臂，结合有效截面推算强度。",
+      "a": "I would use the failure moment from a bond wrench and the effective section to estimate flexural tensile strength normal to the bed joints. I would isolate a representative unit, apply a measured force at a known lever arm and record where failure occurs. I would repeat the test at several locations and report the variability.",
+      "u": "What if floor restraint prevents use of the wrench?",
+      "v": "I would consider a self-balancing lateral loading arrangement that represents the actual restraints.",
+      "focus": {
+        "level": "A",
+        "rank": 3,
+        "name": "灰缝弯拉原位试验",
+        "zh": "先确定受拉方向和试验边界。扳手法记录破坏荷载与力臂，结合有效截面推算强度。",
+        "en": "I would use the failure moment from a bond wrench and the effective section to estimate flexural tensile strength normal to the bed joints."
+      }
+    },
+    {
+      "num": "Q14",
+      "code": "2.6",
+      "t": "砌体结构修复与加固",
+      "kind": "课件报告题",
+      "refs": [
+        "05-017",
+        "06-009",
+        "05-010"
+      ],
+      "q": "How would you improve the connection between longitudinal and transverse walls?",
+      "z": "纵横墙连接",
+      "h": "检查转角咬槎和开裂。用拉结件或圈梁与构造柱连接两墙，核实锚固部位。",
+      "a": "I would check the corner bond and anchor ties into sound masonry so that the two walls can act together. Where the existing bond is poor, a ring beam linked to tie columns may improve continuity. I would check the anchorage and the impact on historic fabric.",
+      "u": "Which site detail illustrates this idea?",
+      "v": "The added corner column at Southwest Dormitory No. 1 helps tie intersecting walls together.",
+      "focus": {
+        "level": "A",
+        "rank": 4,
+        "name": "纵横墙连接",
+        "zh": "检查转角咬槎和开裂。用拉结件或圈梁与构造柱连接两墙，核实锚固部位。",
+        "en": "I would check the corner bond and anchor ties into sound masonry so that the two walls can act together."
+      }
+    },
+    {
+      "num": "Q15",
+      "code": "2.6",
+      "t": "砌体结构修复与加固",
+      "kind": "课件报告题",
+      "refs": [
+        "05-017",
+        "06-005",
+        "06-006"
+      ],
+      "q": "How would you improve the connection between a floor slab and its supporting wall?",
+      "z": "楼板与支承墙连接",
+      "h": "竖向查支承长度，水平查楼盖传力、锚固及滑移。可靠拉结有助于防止墙面外倒塌。",
+      "a": "I would check bearing length and anchorage. The floor must transfer horizontal forces and restrain the wall against out-of-plane movement. I would trace the load path through the slab and its connections. Where necessary, I would add anchored ties and check sliding and local failure of the masonry.",
+      "u": "Why check the floor itself?",
+      "v": "Weak diaphragm action can interrupt the load path even if local anchors are strong.",
+      "focus": {
+        "level": "A",
+        "rank": 5,
+        "name": "楼板与支承墙连接",
+        "zh": "竖向查支承长度，水平查楼盖传力、锚固及滑移。可靠拉结有助于防止墙面外倒塌。",
+        "en": "I would check bearing length and anchorage. The floor must transfer horizontal forces and restrain the wall against out-of-plane movement."
+      }
+    },
+    {
+      "num": "Q16",
+      "code": "3.1",
+      "t": "钢与混凝土",
+      "kind": "自拟",
+      "refs": [
+        "07-023"
+      ],
+      "q": "What controls concrete durability?",
+      "z": "混凝土耐久性",
+      "h": "看材料、构造细节和使用环境。记住碳化、氯盐锈蚀、碱骨料反应、冻融和硫酸盐侵蚀。",
+      "a": "Durability depends on materials, detailing and exposure. Risks include carbonation, chloride-induced corrosion, alkali–aggregate reaction, freeze–thaw damage and sulphate attack.",
+      "u": "Give an example of poor detailing.",
+      "v": "Inadequate cover leaves reinforcement closer to the exposed surface.",
+      "focus": {
+        "level": "B",
+        "rank": 24,
+        "name": "混凝土耐久性",
+        "zh": "看材料、构造细节和使用环境。记住碳化、氯盐锈蚀、碱骨料反应、冻融和硫酸盐侵蚀。",
+        "en": "Durability depends on materials, detailing and exposure. Risks include carbonation, chloride-induced corrosion, alkali–aggregate reaction, freeze–thaw damage and sulphate attack."
+      }
+    },
+    {
+      "num": "Q17",
+      "code": "3.2",
+      "t": "钢与混凝土",
+      "kind": "自拟",
+      "refs": [
+        "07-022"
+      ],
+      "q": "How do carbonation and chlorides lead to reinforcement corrosion?",
+      "z": "碳化、氯盐与钢筋锈蚀",
+      "h": "混凝土高碱环境使钢筋钝化。碳化降低 pH，氯盐局部破坏钝化膜。锈胀使保护层开裂剥落，黏结和钢筋截面受损。",
+      "a": "Carbonation lowers the pH, while chlorides can break down the passive film locally. Expanding rust can crack and detach the cover. Once the steel loses its protection, moisture and oxygen can sustain corrosion. Section loss weakens the bar and damage to the surrounding concrete can impair bond.",
+      "u": "How would you check which mechanism is active?",
+      "v": "Compare carbonation depth and chloride profiles with the measured depth of the reinforcement.",
+      "focus": {
+        "level": "A",
+        "rank": 11,
+        "name": "碳化、氯盐与钢筋锈蚀",
+        "zh": "混凝土高碱环境使钢筋钝化。碳化降低 pH，氯盐局部破坏钝化膜。锈胀使保护层开裂剥落，黏结和钢筋截面受损。",
+        "en": "Carbonation lowers the pH, while chlorides can break down the passive film locally. Expanding rust can crack and detach the cover."
+      }
+    },
+    {
+      "num": "Q18",
+      "code": "3.3",
+      "t": "钢与混凝土",
+      "kind": "自拟",
+      "refs": [
+        "07-025",
+        "07-026",
+        "02-011"
+      ],
+      "q": "How would you combine inspection, testing and monitoring?",
+      "z": "混凝土调查与检测",
+      "h": "目视测绘，回弹、超声与钢筋扫描用于筛查，钻芯或取样核实。荷载试验回答特定性能问题，长期监测看变化。",
+      "a": "I would map defects, screen the concrete with non-destructive tests and verify findings with samples. Monitoring shows whether movement continues.",
+      "u": "Why take samples from apparently sound areas too?",
+      "v": "They provide a reference for interpreting results from suspect areas.",
+      "focus": {
+        "level": "B",
+        "rank": 25,
+        "name": "混凝土调查与检测",
+        "zh": "目视测绘，回弹、超声与钢筋扫描用于筛查，钻芯或取样核实。荷载试验回答特定性能问题，长期监测看变化。",
+        "en": "I would map defects, screen the concrete with non-destructive tests and verify findings with samples. Monitoring shows whether movement continues."
+      }
+    },
+    {
+      "num": "Q19",
+      "code": "3.4",
+      "t": "钢与混凝土",
+      "kind": "自拟",
+      "refs": [
+        "07-028",
+        "07-030",
+        "07-031"
+      ],
+      "q": "How would you repair concrete damaged by reinforcement corrosion?",
+      "z": "以病因为导向的修复",
+      "h": "先阻断进水或盐分来源，再清除疏松、受污染混凝土，评估并处理钢筋，最后用相容材料恢复保护层。",
+      "a": "Control the source, remove unsound concrete, assess and treat the steel, then restore the cover with a compatible material. I would check how far contamination extends and measure any loss of steel section before specifying a patch. After the repair, I would monitor for renewed cracking.",
+      "u": "Why might a patch fail again?",
+      "v": "Water or chlorides may still reach the reinforcement, allowing corrosion to continue.",
+      "focus": {
+        "level": "A",
+        "rank": 12,
+        "name": "以病因为导向的修复",
+        "zh": "先阻断进水或盐分来源，再清除疏松、受污染混凝土，评估并处理钢筋，最后用相容材料恢复保护层。",
+        "en": "Control the source, remove unsound concrete, assess and treat the steel, then restore the cover with a compatible material."
+      }
+    },
+    {
+      "num": "Q20",
+      "code": "3.5",
+      "t": "钢与混凝土",
+      "kind": "自拟",
+      "refs": [
+        "07-026",
+        "07-029"
+      ],
+      "q": "How do you decide whether to seal, inject or strengthen a cracked member?",
+      "z": "混凝土裂缝处理",
+      "h": "分别判断裂缝是否活动、是否影响受力。稳定细裂缝可考虑封闭，活动裂缝先查原因，结构性裂缝还需评估承载力。",
+      "a": "I would check movement and structural significance separately. A dormant surface crack may need sealing. A structural crack calls for assessment before injection or strengthening.",
+      "u": "Is width enough to select a repair?",
+      "v": "No. I also need the cause, movement history and effect on force transfer.",
+      "focus": {
+        "level": "B",
+        "rank": 26,
+        "name": "混凝土裂缝处理",
+        "zh": "分别判断裂缝是否活动、是否影响受力。稳定细裂缝可考虑封闭，活动裂缝先查原因，结构性裂缝还需评估承载力。",
+        "en": "I would check movement and structural significance separately. A dormant surface crack may need sealing. A structural crack calls for assessment before injection or strengthening."
+      }
+    },
+    {
+      "num": "Q21",
+      "code": "3.6",
+      "t": "钢与混凝土",
+      "kind": "自拟",
+      "refs": [
+        "08-031",
+        "08-033"
+      ],
+      "q": "What corrosion mechanisms affect historic iron and steel?",
+      "z": "钢铁腐蚀机理",
+      "h": "理解电化学腐蚀、异种金属接触引起的电偶腐蚀、积水处的缝隙腐蚀和铸铁石墨化腐蚀。",
+      "a": "Moisture supports electrochemical corrosion. Dissimilar metals can form a galvanic couple, and crevices can trap water. Graphitic corrosion can leave cast iron looking intact.",
+      "u": "Why is appearance misleading in graphitic corrosion?",
+      "v": "The graphite residue may retain the outline even after sound metal has been lost.",
+      "focus": {
+        "level": "B",
+        "rank": 27,
+        "name": "钢铁腐蚀机理",
+        "zh": "理解电化学腐蚀、异种金属接触引起的电偶腐蚀、积水处的缝隙腐蚀和铸铁石墨化腐蚀。",
+        "en": "Moisture supports electrochemical corrosion. Dissimilar metals can form a galvanic couple, and crevices can trap water. Graphitic corrosion can leave cast iron looking intact."
+      }
+    },
+    {
+      "num": "Q22",
+      "code": "3.7",
+      "t": "钢与混凝土",
+      "kind": "自拟",
+      "refs": [
+        "08-050",
+        "08-057"
+      ],
+      "q": "What does each layer of a protective coating do?",
+      "z": "钢材表面处理与涂层",
+      "h": "先处理水源，检查旧漆、清除污染和松锈。底漆附着，中间层阻隔，面漆耐候并决定外观。",
+      "a": "Prepare the surface first. The primer adheres to the metal, intermediate coats build a barrier, and the topcoat provides weather resistance and colour.",
+      "u": "What else matters on historic steelwork?",
+      "v": "Check compatibility with surviving paint, appearance and whether future removal would damage the original material.",
+      "focus": {
+        "level": "B",
+        "rank": 28,
+        "name": "钢材表面处理与涂层",
+        "zh": "先处理水源，检查旧漆、清除污染和松锈。底漆附着，中间层阻隔，面漆耐候并决定外观。",
+        "en": "Prepare the surface first. The primer adheres to the metal, intermediate coats build a barrier, and the topcoat provides weather resistance and colour."
+      }
+    },
+    {
+      "num": "Q23",
+      "code": "4.1",
+      "t": "中国历史建筑保护性加固",
+      "kind": "自拟",
+      "refs": [
+        "14-007"
+      ],
+      "q": "Why may a historic structure require retrofitting?",
+      "z": "历史建筑五大常见问题",
+      "h": "原始设计与施工局限、缺少抗震设计、材料低强、长期劣化和多次修缮都可能影响性能。",
+      "a": "I would consider original design and workmanship, limited seismic provision, low material strength, deterioration and previous interventions.",
+      "u": "Why investigate earlier repairs?",
+      "v": "They may have changed stiffness, connections or load paths.",
+      "focus": {
+        "level": "B",
+        "rank": 29,
+        "name": "历史建筑五大常见问题",
+        "zh": "原始设计与施工局限、缺少抗震设计、材料低强、长期劣化和多次修缮都可能影响性能。",
+        "en": "I would consider original design and workmanship, limited seismic provision, low material strength, deterioration and previous interventions."
+      }
+    },
+    {
+      "num": "Q24",
+      "code": "4.2",
+      "t": "中国历史建筑保护性加固",
+      "kind": "自拟",
+      "refs": [
+        "14-008"
+      ],
+      "q": "At what levels would you assess a protective retrofit?",
+      "z": "三个研究层级与可恢复式加固",
+      "h": "材料层看相容和黏结，构件层看承载与变形，整体层看传力与抗侧表现。低强受损构件强调可恢复式加固。",
+      "a": "I would assess materials, individual members and the whole structure. For weak, damaged members, I would consider recoverable retrofitting. I would test compatibility and bond first, check member capacity and deformation, then trace the lateral load path. I would ask how the original fabric could be recovered in a future repair.",
+      "u": "Why is a successful material test insufficient?",
+      "v": "It does not show how the member will fail or how connections will redistribute loads in the building.",
+      "focus": {
+        "level": "A",
+        "rank": 13,
+        "name": "三个研究层级与可恢复式加固",
+        "zh": "材料层看相容和黏结，构件层看承载与变形，整体层看传力与抗侧表现。低强受损构件强调可恢复式加固。",
+        "en": "I would assess materials, individual members and the whole structure. For weak, damaged members, I would consider recoverable retrofitting."
+      }
+    },
+    {
+      "num": "Q25",
+      "code": "4.3",
+      "t": "中国历史建筑保护性加固",
+      "kind": "自拟",
+      "refs": [
+        "14-008"
+      ],
+      "q": "Can you match each type of member to a strengthening method?",
+      "z": "四类构件与加固方法",
+      "h": "混凝土用 FRP 包裹，砌体用 ECC、FRP 或钢筋网砂浆，木结构加固胶合木螺栓节点，钢构件用 CFRP 改善疲劳性能。",
+      "a": "Examples are FRP wraps for concrete, reinforced mortar for masonry, reinforcement of bolted glulam joints and CFRP for fatigue-prone steel members. Masonry can also be strengthened with engineered cementitious composites or FRP. The choice depends on the failure mode and compatibility with the existing material.",
+      "u": "Which example addresses repeated loading?",
+      "v": "The steel example uses carbon fibre reinforcement to improve fatigue performance.",
+      "focus": {
+        "level": "A",
+        "rank": 14,
+        "name": "四类构件与加固方法",
+        "zh": "混凝土用 FRP 包裹，砌体用 ECC、FRP 或钢筋网砂浆，木结构加固胶合木螺栓节点，钢构件用 CFRP 改善疲劳性能。",
+        "en": "Examples are FRP wraps for concrete, reinforced mortar for masonry, reinforcement of bolted glulam joints and CFRP for fatigue-prone steel members."
+      },
+      "table": [
+        [
+          "钢筋混凝土 · FRP 包裹",
+          "Confine reinforced concrete members with FRP wraps."
+        ],
+        [
+          "砌体 · ECC、FRP 或钢筋网砂浆",
+          "Strengthen masonry with ECC, FRP or mesh-reinforced mortar."
+        ],
+        [
+          "木结构 · 胶合木螺栓节点",
+          "Reinforce bolted connections in glued laminated timber."
+        ],
+        [
+          "钢构件 · CFRP 抗疲劳",
+          "Use carbon fibre reinforced polymer to improve fatigue performance."
+        ]
+      ]
+    },
+    {
+      "num": "Q26",
+      "code": "4.4",
+      "t": "中国历史建筑保护性加固",
+      "kind": "自拟",
+      "refs": [
+        "14-016"
+      ],
+      "q": "How would you check material compatibility?",
+      "z": "修补材料的相容性",
+      "h": "力学看强度和刚度，物理看孔隙和吸水，化学看成分和潜在反应。",
+      "a": "Check mechanical, physical and chemical compatibility by comparing stiffness, water absorption and composition with the original material.",
+      "u": "Why might a stiff repair be unsuitable?",
+      "v": "It can concentrate stress in weaker original material.",
+      "focus": {
+        "level": "B",
+        "rank": 30,
+        "name": "修补材料的相容性",
+        "zh": "力学看强度和刚度，物理看孔隙和吸水，化学看成分和潜在反应。",
+        "en": "Check mechanical, physical and chemical compatibility by comparing stiffness, water absorption and composition with the original material."
+      }
+    },
+    {
+      "num": "Q27",
+      "code": "5.1",
+      "t": "中国传统木结构概论",
+      "kind": "自拟",
+      "refs": [
+        "01-056",
+        "01-057",
+        "01-058"
+      ],
+      "q": "How can a traditional timber building resist earthquakes?",
+      "z": "传统木结构三大抗震机理",
+      "h": "浮搁柱脚可摇摆滑移，斗拱接触面摩擦耗能，填充墙提供抗侧和抗扭能力。",
+      "a": "Column bases can rock and slide. Friction in dou-gong brackets dissipates energy. Infill panels add lateral and torsional resistance.",
+      "u": "What affects friction in the brackets?",
+      "v": "The clamping force and contact conditions affect resistance to sliding.",
+      "focus": {
+        "level": "B",
+        "rank": 31,
+        "name": "传统木结构三大抗震机理",
+        "zh": "浮搁柱脚可摇摆滑移，斗拱接触面摩擦耗能，填充墙提供抗侧和抗扭能力。",
+        "en": "Column bases can rock and slide. Friction in dou-gong brackets dissipates energy. Infill panels add lateral and torsional resistance."
+      }
+    },
+    {
+      "num": "Q28",
+      "code": "5.2",
+      "t": "中国传统木结构概论",
+      "kind": "自拟",
+      "refs": [
+        "01-059"
+      ],
+      "q": "What are the main risks for the Yingxian Wooden Pagoda?",
+      "z": "应县木塔的两大风险",
+      "h": "整体倾斜、扭转变形。",
+      "a": "The main risks are overall inclination and torsional deformation.",
+      "u": "Which term describes twisting?",
+      "v": "Torsional deformation.",
+      "focus": {
+        "level": "B",
+        "rank": 32,
+        "name": "应县木塔的两大风险",
+        "zh": "整体倾斜、扭转变形。",
+        "en": "The main risks are overall inclination and torsional deformation."
+      }
+    },
+    {
+      "num": "Q29",
+      "code": "5.3",
+      "t": "中国传统木结构概论",
+      "kind": "看图练习",
+      "refs": [
+        "01-025",
+        "01-028"
+      ],
+      "q": "How can you distinguish Tai-liang from Chuan-dou frames?",
+      "z": "抬梁式与穿斗式识图",
+      "h": "抬梁式柱粗、间距大，常见于宫殿庙宇。穿斗式柱细密，穿枋串联，常见于民居。",
+      "a": "Tai-liang frames use substantial columns at wide intervals. Chuan-dou frames have closely spaced slender columns connected by horizontal ties.",
+      "u": "Which suits a large open hall?",
+      "v": "The wider spacing of a Tai-liang frame leaves more open space.",
+      "focus": {
+        "level": "B",
+        "rank": 33,
+        "name": "抬梁式与穿斗式识图",
+        "zh": "抬梁式柱粗、间距大，常见于宫殿庙宇。穿斗式柱细密，穿枋串联，常见于民居。",
+        "en": "Tai-liang frames use substantial columns at wide intervals. Chuan-dou frames have closely spaced slender columns connected by horizontal ties."
+      }
+    },
+    {
+      "num": "Q30",
+      "code": "6.1",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "自拟",
+      "refs": [
+        "02-005"
+      ],
+      "q": "When would you reassess an existing timber building?",
+      "z": "何时开展木结构鉴定",
+      "h": "明显倾斜开裂、构件劣化、邻近施工、改扩建或用途变化、遗产保护、超期服役、灾后。",
+      "a": "Triggers include visible distress, decay, nearby construction, changes in use, conservation work, extended service life and damage after a disaster.",
+      "u": "Why reassess after a change of use?",
+      "v": "The new use may change loads or exposure.",
+      "focus": {
+        "level": "B",
+        "rank": 34,
+        "name": "何时开展木结构鉴定",
+        "zh": "明显倾斜开裂、构件劣化、邻近施工、改扩建或用途变化、遗产保护、超期服役、灾后。",
+        "en": "Triggers include visible distress, decay, nearby construction, changes in use, conservation work, extended service life and damage after a disaster."
+      }
+    },
+    {
+      "num": "Q31",
+      "code": "6.2.1",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "自拟",
+      "refs": [
+        "02-042",
+        "02-043"
+      ],
+      "q": "When would you replace timber or fill a crack?",
+      "z": "腐木置换与裂缝填补",
+      "h": "先查湿源与虫害，尽量保留健康木材。课件中的填缝主要改善外观，不能据此认定承载力恢复。",
+      "a": "I would control moisture and pests before replacing decayed wood. Filling a split may improve appearance without restoring force transfer.",
+      "u": "What should you check before filling a split?",
+      "v": "Whether it is moving or interrupts the load path.",
+      "focus": {
+        "level": "B",
+        "rank": 35,
+        "name": "腐木置换与裂缝填补",
+        "zh": "先查湿源与虫害，尽量保留健康木材。课件中的填缝主要改善外观，不能据此认定承载力恢复。",
+        "en": "I would control moisture and pests before replacing decayed wood. Filling a split may improve appearance without restoring force transfer."
+      }
+    },
+    {
+      "num": "Q32",
+      "code": "6.2.2",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "自拟",
+      "refs": [
+        "02-045",
+        "02-047",
+        "02-044",
+        "02-048",
+        "02-049",
+        "02-050"
+      ],
+      "q": "How do self-tapping screws and FRP wraps strengthen timber differently?",
+      "z": "现代木结构加固与 STS、FRP 比较",
+      "h": "自攻螺钉跨缝传力并限制开裂，FRP 包裹约束受压木柱，须查脱粘。另记植入胶合杆、后张预应力、纳米防护。",
+      "a": "Self-tapping screws bridge splits and transfer force through their threads. FRP wraps confine columns, but bond quality matters. Glued-in rods can form connections in new work. Post-tensioning can help a joint re-centre. Coatings or impregnation may protect against moisture, decay or fire, depending on the treatment.",
+      "u": "Do screws always restore full capacity?",
+      "v": "No. Full recovery was observed in particular tests. It depends on the damage, screw layout and load path.",
+      "focus": {
+        "level": "A",
+        "rank": 15,
+        "name": "现代木结构加固与 STS、FRP 比较",
+        "zh": "自攻螺钉跨缝传力并限制开裂，FRP 包裹约束受压木柱，须查脱粘。另记植入胶合杆、后张预应力、纳米防护。",
+        "en": "Self-tapping screws bridge splits and transfer force through their threads. FRP wraps confine columns, but bond quality matters."
+      }
+    },
+    {
+      "num": "Q33",
+      "code": "6.3",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "自拟",
+      "refs": [
+        "02-037",
+        "02-038",
+        "02-039",
+        "02-040"
+      ],
+      "q": "What damage would you look for in a timber structure?",
+      "z": "木结构典型损伤",
+      "h": "真菌腐朽、虫蛀、劈裂与干缩裂缝、节点失效、挠度及倾斜。",
+      "a": "I would look for fungal decay, insect attack, splits and checks, joint failure, excessive deflection and inclination.",
+      "u": "Where might moisture-related decay occur?",
+      "v": "I would examine column bases and other places where water can remain.",
+      "focus": {
+        "level": "B",
+        "rank": 36,
+        "name": "木结构典型损伤",
+        "zh": "真菌腐朽、虫蛀、劈裂与干缩裂缝、节点失效、挠度及倾斜。",
+        "en": "I would look for fungal decay, insect attack, splits and checks, joint failure, excessive deflection and inclination."
+      }
+    },
+    {
+      "num": "Q34",
+      "code": "6.4",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "自拟",
+      "refs": [
+        "02-018"
+      ],
+      "q": "What is a resistograph used for?",
+      "z": "阻力微钻检测",
+      "h": "微钻沿钻进路径记录阻力变化，辅助识别内部腐朽或空洞。",
+      "a": "A resistograph records drilling resistance to help locate decay or voids in timber.",
+      "u": "What does it measure?",
+      "v": "Resistance along the drilling path.",
+      "focus": {
+        "level": "C",
+        "rank": 52,
+        "name": "阻力微钻检测",
+        "zh": "微钻沿钻进路径记录阻力变化，辅助识别内部腐朽或空洞。",
+        "en": "A resistograph records drilling resistance to help locate decay or voids in timber."
+      }
+    },
+    {
+      "num": "Q35",
+      "code": "6.5",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "自拟",
+      "refs": [
+        "02-033"
+      ],
+      "q": "What is the purpose of AHP in structural assessment?",
+      "z": "层次分析法 AHP",
+      "h": "对不同构件赋权，辅助评估整体结构可靠性等级。",
+      "a": "The analytic hierarchy process weights individual members to help assess overall structural reliability.",
+      "u": "Why use weights?",
+      "v": "Members differ in their importance to the system.",
+      "focus": {
+        "level": "C",
+        "rank": 53,
+        "name": "层次分析法 AHP",
+        "zh": "对不同构件赋权，辅助评估整体结构可靠性等级。",
+        "en": "The analytic hierarchy process weights individual members to help assess overall structural reliability."
+      }
+    },
+    {
+      "num": "Q36",
+      "code": "7.1",
+      "t": "历史建筑整体移位技术",
+      "kind": "自拟",
+      "refs": [
+        "09-003"
+      ],
+      "q": "What are the two ways to relocate a building?",
+      "z": "拆解重组与整体移位",
+      "h": "拆解后异地重组，或保留原有连接整体平移、旋转。",
+      "a": "A building can be dismantled and reassembled, or moved intact by translation, rotation or both.",
+      "u": "What is preserved by moving it intact?",
+      "v": "Many original connections and relationships between components remain in place.",
+      "focus": {
+        "level": "B",
+        "rank": 37,
+        "name": "拆解重组与整体移位",
+        "zh": "拆解后异地重组，或保留原有连接整体平移、旋转。",
+        "en": "A building can be dismantled and reassembled, or moved intact by translation, rotation or both."
+      }
+    },
+    {
+      "num": "Q37",
+      "code": "7.2",
+      "t": "历史建筑整体移位技术",
+      "kind": "自拟",
+      "refs": [
+        "09-005"
+      ],
+      "q": "Why might a building be moved?",
+      "z": "建筑移位动因",
+      "h": "城市更新、土地权属变化、原址危险时的遗产保护。",
+      "a": "Possible reasons include urban renewal, a change in ownership and conservation when the original site is threatened.",
+      "u": "Which reason relates directly to conservation?",
+      "v": "Protecting a building threatened at its original site.",
+      "focus": {
+        "level": "C",
+        "rank": 54,
+        "name": "建筑移位动因",
+        "zh": "城市更新、土地权属变化、原址危险时的遗产保护。",
+        "en": "Possible reasons include urban renewal, a change in ownership and conservation when the original site is threatened."
+      }
+    },
+    {
+      "num": "Q38",
+      "code": "7.3",
+      "t": "历史建筑整体移位技术",
+      "kind": "自拟",
+      "refs": [
+        "09-029",
+        "09-030"
+      ],
+      "q": "What would you investigate before a move?",
+      "z": "移位前的勘察检测",
+      "h": "核对地勘、图纸和使用记录。查沉降、倾斜、裂缝、构件强度及沿途地基承载力。",
+      "a": "I would review records, measure settlement and tilt, map cracks, assess the members and check ground conditions along the route.",
+      "u": "Why is differential settlement important?",
+      "v": "Unequal movement can distort the building and cause cracking.",
+      "focus": {
+        "level": "B",
+        "rank": 38,
+        "name": "移位前的勘察检测",
+        "zh": "核对地勘、图纸和使用记录。查沉降、倾斜、裂缝、构件强度及沿途地基承载力。",
+        "en": "I would review records, measure settlement and tilt, map cracks, assess the members and check ground conditions along the route."
+      }
+    },
+    {
+      "num": "Q39",
+      "code": "7.4",
+      "t": "历史建筑整体移位技术",
+      "kind": "自拟",
+      "refs": [
+        "09-040"
+      ],
+      "q": "How can pre-strengthening differ by material?",
+      "z": "移位前的预加固",
+      "h": "混凝土可增大截面、施加预应力、粘钢或 CFRP。木构可夹固或局部托换。砌体可注浆或设钢框。",
+      "a": "Options include section enlargement or bonded plates for concrete, clamps or local underpinning for timber, and grouting or steel frames for masonry.",
+      "u": "What is the common aim?",
+      "v": "To maintain integrity while the support conditions change.",
+      "focus": {
+        "level": "B",
+        "rank": 39,
+        "name": "移位前的预加固",
+        "zh": "混凝土可增大截面、施加预应力、粘钢或 CFRP。木构可夹固或局部托换。砌体可注浆或设钢框。",
+        "en": "Options include section enlargement or bonded plates for concrete, clamps or local underpinning for timber, and grouting or steel frames for masonry."
+      }
+    },
+    {
+      "num": "Q40",
+      "code": "7.5",
+      "t": "历史建筑整体移位技术",
+      "kind": "自拟",
+      "refs": [
+        "09-047",
+        "09-048"
+      ],
+      "q": "How does the lecture distinguish permanent and temporary load cases?",
+      "z": "永久与临时构件荷载",
+      "h": "考虑恒、活、风、地震和移动附加作用。课件只对移位期间工作的临时构件假设十年一遇风、忽略地震。",
+      "a": "The lecture distinguishes permanent members from moving-only supports. Its temporary case assumes a ten-year return-period wind and neglects seismic action.",
+      "u": "Does slow movement by itself justify neglecting earthquakes?",
+      "v": "No. Low speed relates to acceleration from the move. The seismic assumption is specific to the lecture case.",
+      "focus": {
+        "level": "B",
+        "rank": 40,
+        "name": "永久与临时构件荷载",
+        "zh": "考虑恒、活、风、地震和移动附加作用。课件只对移位期间工作的临时构件假设十年一遇风、忽略地震。",
+        "en": "The lecture distinguishes permanent members from moving-only supports. Its temporary case assumes a ten-year return-period wind and neglects seismic action."
+      }
+    },
+    {
+      "num": "Q41",
+      "code": "7.6",
+      "t": "历史建筑整体移位技术",
+      "kind": "自拟",
+      "refs": [
+        "09-050",
+        "09-052",
+        "09-024",
+        "09-057",
+        "09-058"
+      ],
+      "q": "How do the three transport systems differ?",
+      "z": "滚动、滑动和轮式运输",
+      "h": "滚轴阻力小，滑动平稳但摩擦大，轮式适合长距离。SPMT 可运重物。另区分顶推和牵拉。",
+      "a": "Rollers reduce resistance, sliding gives smooth motion with more friction, and wheeled transport suits longer routes. The drive can push or pull.",
+      "u": "What does SPMT stand for?",
+      "v": "Self-propelled modular transporter.",
+      "focus": {
+        "level": "B",
+        "rank": 41,
+        "name": "滚动、滑动和轮式运输",
+        "zh": "滚轴阻力小，滑动平稳但摩擦大，轮式适合长距离。SPMT 可运重物。另区分顶推和牵拉。",
+        "en": "Rollers reduce resistance, sliding gives smooth motion with more friction, and wheeled transport suits longer routes. The drive can push or pull."
+      }
+    },
+    {
+      "num": "Q42",
+      "code": "7.7",
+      "t": "历史建筑整体移位技术",
+      "kind": "看图练习",
+      "refs": [
+        "09-027",
+        "09-059"
+      ],
+      "q": "What must the transfer platform do during a building move?",
+      "z": "移位平台与传力路径",
+      "h": "与原墙柱可靠连接，传递竖向荷载和水平驱动力。平台强度和刚度要足够，以控制变形。",
+      "a": "The platform must connect securely to the original walls and columns, transmit vertical and horizontal forces and limit distortion through adequate stiffness and strength. I would trace gravity loads from the walls through the platform to the moving supports and tracks. I would also check how the driving force enters the building and monitor differential movement.",
+      "u": "Can you trace the vertical load path in a roller move?",
+      "v": "Walls or columns transfer load to the platform, then through rollers, tracks and supporting beams to the ground.",
+      "focus": {
+        "level": "A",
+        "rank": 16,
+        "name": "移位平台与传力路径",
+        "zh": "与原墙柱可靠连接，传递竖向荷载和水平驱动力。平台强度和刚度要足够，以控制变形。",
+        "en": "The platform must connect securely to the original walls and columns, transmit vertical and horizontal forces and limit distortion through adequate stiffness and strength."
+      }
+    },
+    {
+      "num": "Q43",
+      "code": "7.8",
+      "t": "历史建筑整体移位技术",
+      "kind": "自拟",
+      "refs": [
+        "09-063",
+        "09-028"
+      ],
+      "q": "What is the sequence of a whole-building move?",
+      "z": "整体移位流程与监测",
+      "h": "勘察与预加固，施工平台轨道，安装液压系统，试移后正式移动，落位连接新基础，再拆临时设施。全程监测倾斜、差异沉降与裂缝扩展。",
+      "a": "Inspect and strengthen the building, install the platform, tracks and hydraulic system, make a trial move, then relocate and connect it to the new foundation before removing temporary works. Monitor tilt, differential settlement and crack growth.",
+      "u": "What would you monitor?",
+      "v": "Tilt, differential settlement and changes in existing cracks.",
+      "focus": {
+        "level": "B",
+        "rank": 42,
+        "name": "整体移位流程与监测",
+        "zh": "勘察与预加固，施工平台轨道，安装液压系统，试移后正式移动，落位连接新基础，再拆临时设施。全程监测倾斜、差异沉降与裂缝扩展。",
+        "en": "Inspect and strengthen the building, install the platform, tracks and hydraulic system, make a trial move, then relocate and connect it to the new foundation before removing temporary works. Monitor tilt, differential settlement and crack growth."
+      }
+    },
+    {
+      "num": "Q44",
+      "code": "7.9",
+      "t": "历史建筑整体移位技术",
+      "kind": "自拟",
+      "refs": [
+        "09-012"
+      ],
+      "q": "What advantages can relocation have over rebuilding?",
+      "z": "移位相对重建的优势",
+      "h": "可能节省费用和工期，减少垃圾、扬尘与噪声。课件估算节约造价 30%–60%、时间 25%–30%，仅作参考。",
+      "a": "Relocation can save time and cost while reducing construction waste, dust and noise.",
+      "u": "Are the quoted savings guaranteed?",
+      "v": "No. They depend on the project.",
+      "focus": {
+        "level": "C",
+        "rank": 55,
+        "name": "移位相对重建的优势",
+        "zh": "可能节省费用和工期，减少垃圾、扬尘与噪声。课件估算节约造价 30%–60%、时间 25%–30%，仅作参考。",
+        "en": "Relocation can save time and cost while reducing construction waste, dust and noise."
       }
     },
     {
       "num": "Q45",
-      "t": "课程概况",
+      "code": "8.1",
+      "t": "城市更新理论",
       "kind": "自拟",
       "refs": [
-        "11-023",
-        "11-024"
-      ],
-      "q": "Can we add the full capacities of an existing member and its reinforcement?",
-      "z": "为什么新旧构件的承载力不能直接相加？",
-      "h": "原构件可能已带载，新加部分从安装后才参与。检查既有应力、界面传力和变形协调。",
-      "a": "I would establish the load already carried by the original member when the reinforcement is installed. Then I would check how the connection transfers additional force and whether the materials deform together. The two peak capacities can only be combined if the assumed stress states are compatible.",
-      "u": "Would unloading before installation make a difference?",
-      "v": "Yes. It changes the initial stress in the original member and can change how the reloaded system shares force.",
-      "focus": {
-        "level": "B",
-        "rank": 20,
-        "name": "加固前后的荷载分担",
-        "zh": "原构件可能已带载，新加部分从安装后才参与。检查既有应力、界面传力和变形协调。",
-        "en": "The original member may already be stressed, so the two parts may reach their limits at different times."
-      }
-    },
-    {
-      "num": "Q46",
-      "t": "城市更新",
-      "kind": "自拟",
-      "refs": [
-        "12-044",
         "12-057",
         "12-059",
         "12-060"
       ],
-      "q": "How would you choose an urban renewal approach for a historic neighbourhood?",
-      "z": "保留历史街区时如何选择更新方式？",
-      "h": "比较拆除重建、有机更新、综合整治。以保留范围、社区延续和功能需求说明选择。",
-      "a": "I would first identify valued buildings and community uses. Demolition and reconstruction can reorganise a site but may remove historic fabric. Organic renewal allows gradual changes while retaining local identity. Comprehensive improvement keeps the basic layout and upgrades services. For a historic lane, I would explore the latter two together, depending on the survey.",
-      "u": "Can more than one approach be used in one district?",
-      "v": "Yes. A district can upgrade utilities across the area while adapting selected buildings to new uses.",
+      "q": "What are the three approaches to urban renewal?",
+      "z": "城市更新三种实施模式",
+      "h": "拆除重建重整用地，有机更新兼顾历史文化与空间品质，综合整治保留基本格局并完善设施。",
+      "a": "Demolition and reconstruction reorganise a site. Organic renewal balances continuity and change. Comprehensive improvement upgrades services within the existing layout.",
+      "u": "How would you apply organic renewal to a historic street?",
+      "v": "I would adapt selected buildings while retaining valued features and community uses.",
       "focus": {
-        "level": "A",
-        "rank": 5,
-        "name": "城市更新的三种方式",
-        "zh": "比较拆除重建、有机更新、综合整治。以保留范围、社区延续和功能需求说明选择。",
-        "en": "Reconstruction reorganises the site, organic renewal supports gradual change, and comprehensive improvement upgrades the existing layout."
+        "level": "B",
+        "rank": 43,
+        "name": "城市更新三种实施模式",
+        "zh": "拆除重建重整用地，有机更新兼顾历史文化与空间品质，综合整治保留基本格局并完善设施。",
+        "en": "Demolition and reconstruction reorganise a site. Organic renewal balances continuity and change. Comprehensive improvement upgrades services within the existing layout."
+      }
+    },
+    {
+      "num": "Q46",
+      "code": "8.2",
+      "t": "城市更新理论",
+      "kind": "自拟",
+      "refs": [
+        "12-048"
+      ],
+      "q": "How has the priority of urban renewal changed?",
+      "z": "从拆建保到保改拆",
+      "h": "从优先拆建转向优先保留、改造，最后再考虑拆除。比较方案时看全生命周期碳排放。",
+      "a": "The priority has shifted towards preserving and adapting buildings before considering demolition. Compare carbon emissions over the whole life cycle.",
+      "u": "Why examine the whole life cycle?",
+      "v": "Construction, operation and eventual demolition all contribute to emissions.",
+      "focus": {
+        "level": "B",
+        "rank": 44,
+        "name": "从拆建保到保改拆",
+        "zh": "从优先拆建转向优先保留、改造，最后再考虑拆除。比较方案时看全生命周期碳排放。",
+        "en": "The priority has shifted towards preserving and adapting buildings before considering demolition. Compare carbon emissions over the whole life cycle."
       }
     },
     {
       "num": "Q47",
-      "t": "城市更新",
+      "code": "8.3.1",
+      "t": "城市更新理论",
       "kind": "自拟",
       "refs": [
-        "13-076",
-        "13-080",
-        "13-086",
-        "13-078"
+        "12-047",
+        "12-048",
+        "12-049"
       ],
-      "q": "What makes a digital twin useful for conserving a historic building?",
-      "z": "数字孪生比静态三维模型多提供什么？",
-      "h": "模型关联实测并更新，分析变化后指导复查。以上海音乐厅屋盖传感器为例。",
-      "a": "A static model can describe geometry at one time. A digital twin maintains a link to the physical asset through updated observations. At Shanghai Concert Hall, roof monitoring can be compared with structural analysis. A persistent difference could trigger a sensor check and a targeted inspection. Heritage records help the team choose an appropriate response.",
-      "u": "Does an unexpected reading prove structural damage?",
-      "v": "No. I would check the sensor, loading, environmental conditions and model assumptions before diagnosing damage.",
+      "q": "What are the three broad demands driving renewal?",
+      "z": "宏观三大需求",
+      "h": "可持续发展、绿色低碳、数字化转型。",
+      "a": "The three priorities are sustainable development, green and low-carbon development, and digital transformation.",
+      "u": "How can digital information support sustainability?",
+      "v": "It can help compare resource use and maintenance needs over time.",
       "focus": {
-        "level": "A",
-        "rank": 14,
-        "name": "数字孪生与静态模型",
-        "zh": "模型关联实测并更新，分析变化后指导复查。以上海音乐厅屋盖传感器为例。",
-        "en": "A digital twin connects a model to observations of the actual building, so changes can guide inspection and maintenance."
+        "level": "B",
+        "rank": 45,
+        "name": "宏观三大需求",
+        "zh": "可持续发展、绿色低碳、数字化转型。",
+        "en": "The three priorities are sustainable development, green and low-carbon development, and digital transformation."
       }
     },
     {
       "num": "Q48",
-      "t": "城市更新",
+      "code": "8.3.2",
+      "t": "城市更新理论",
       "kind": "自拟",
       "refs": [
-        "13-005",
-        "13-010",
-        "09-064"
+        "12-056"
       ],
-      "q": "How did digital tools support the relocation of the Jade Buddha Temple hall?",
-      "z": "迁移前怎样建模，迁移中又看哪些数据？",
-      "h": "BIM 表达结构与施工措施，扫描记录装饰，航拍补环境。移动中比较设备行程和建筑响应。",
-      "a": "Before the move, BIM represented the structure and temporary works. Laser scans captured the façade and interior decoration, while aerial images recorded the site. During the move, I would compare jack strokes and pressures with deformation, levelness and the tilt of statues to identify uneven movement.",
-      "u": "Why are jack readings alone insufficient?",
-      "v": "They describe the equipment. Measurements on the hall show how the structure and sensitive contents actually respond.",
+      "q": "What can renewal improve at project level?",
+      "z": "项目六大需求",
+      "h": "历史文脉、结构安全、建筑品质、城市功能、资源效率、产业升级。",
+      "a": "Projects address heritage continuity, safety, building quality, urban functions, resource efficiency and industrial upgrading.",
+      "u": "Give two examples.",
+      "v": "Safer structures and more efficient use of resources.",
       "focus": {
-        "level": "B",
-        "rank": 21,
-        "name": "玉佛寺的建模与监测",
-        "zh": "BIM 表达结构与施工措施，扫描记录装饰，航拍补环境。移动中比较设备行程和建筑响应。",
-        "en": "We can compare jack strokes and cylinder pressures with deformation and tilt to check how the hall responds."
+        "level": "C",
+        "rank": 56,
+        "name": "项目六大需求",
+        "zh": "历史文脉、结构安全、建筑品质、城市功能、资源效率、产业升级。",
+        "en": "Projects address heritage continuity, safety, building quality, urban functions, resource efficiency and industrial upgrading."
       }
     },
     {
       "num": "Q49",
-      "t": "城市更新",
+      "code": "9.1",
+      "t": "城市更新、数字技术与数字孪生",
       "kind": "自拟",
       "refs": [
-        "13-046",
-        "13-050"
+        "12-065"
       ],
-      "q": "How can a shopping centre remain open during renovation?",
-      "z": "如何兼顾客流与施工？",
-      "h": "以港汇恒隆为例，客流决定分区和时段，管线分期切换以维持服务。",
-      "a": "At Grand Gateway Plaza, entrance data helped describe pedestrian demand. I would compare demand with the proposed work zones, separate the public from construction and plan phased utility changeovers. I would check how each stage affects circulation before switching to the next arrangement.",
-      "u": "What might change the sequence?",
-      "v": "A peak in pedestrian demand or a conflict with a live service could require a different work zone or time window.",
+      "q": "What are the stages of urban renewal?",
+      "z": "城市更新工作流程",
+      "h": "规划、检测鉴定、多专业设计、施工、运维，再根据反馈更新。",
+      "a": "Planning leads to inspection and assessment, coordinated design, construction, operation and maintenance. Feedback informs the next renewal.",
+      "u": "Why involve different disciplines?",
+      "v": "Structural, architectural, conservation and service requirements can conflict.",
       "focus": {
-        "level": "C",
-        "rank": 39,
-        "name": "不停业改造与施工分区",
-        "zh": "以港汇恒隆为例，客流决定分区和时段，管线分期切换以维持服务。",
-        "en": "I would use pedestrian counts to plan work zones and phase utility changes to maintain essential services."
+        "level": "B",
+        "rank": 46,
+        "name": "城市更新工作流程",
+        "zh": "规划、检测鉴定、多专业设计、施工、运维，再根据反馈更新。",
+        "en": "Planning leads to inspection and assessment, coordinated design, construction, operation and maintenance. Feedback informs the next renewal."
       }
     },
     {
       "num": "Q50",
-      "t": "中国历史建筑",
+      "code": "9.2",
+      "t": "城市更新、数字技术与数字孪生",
       "kind": "自拟",
       "refs": [
-        "14-016",
-        "10-081"
+        "12-067"
       ],
-      "q": "How would you check whether a repair material is compatible with historic masonry?",
-      "z": "为什么不能只选强度最高的修补材料？",
-      "h": "力学比较强度和刚度，物理比较孔隙和吸水，化学核查成分及反应风险。用原材与试样对照。",
-      "a": "First I would compare strength and stiffness, since a very stiff repair can concentrate stress in adjacent weak material. Then I would compare pore characteristics and water absorption to understand moisture movement. Finally, I would check the composition for harmful reactions or salts. A trial panel helps verify how the materials work together.",
-      "u": "What could go wrong with a very dense repair?",
-      "v": "It may change where moisture evaporates and where salts crystallise, potentially shifting damage into the original material.",
+      "q": "What makes renewal technically challenging?",
+      "z": "城市更新技术难点",
+      "h": "档案缺失或图实不符，保护与周边限制多，加固、地下施工和不停业改造风险复杂。",
+      "a": "Records may be incomplete, heritage and site constraints overlap, and the building may remain in use during complex work.",
+      "u": "How would you handle unreliable drawings?",
+      "v": "Compare them with an as-built survey and investigate discrepancies.",
       "focus": {
-        "level": "A",
-        "rank": 15,
-        "name": "修补材料的三类相容性",
-        "zh": "力学比较强度和刚度，物理比较孔隙和吸水，化学核查成分及反应风险。用原材与试样对照。",
-        "en": "I would check mechanical, physical and chemical compatibility against the original masonry before testing a trial mix."
+        "level": "B",
+        "rank": 47,
+        "name": "城市更新技术难点",
+        "zh": "档案缺失或图实不符，保护与周边限制多，加固、地下施工和不停业改造风险复杂。",
+        "en": "Records may be incomplete, heritage and site constraints overlap, and the building may remain in use during complex work."
       }
     },
     {
       "num": "Q51",
-      "t": "中国历史建筑",
+      "code": "9.3",
+      "t": "城市更新、数字技术与数字孪生",
       "kind": "自拟",
       "refs": [
-        "14-009",
-        "14-010",
-        "14-014"
+        "12-073",
+        "12-077",
+        "12-079",
+        "12-080",
+        "12-085",
+        "12-087"
       ],
-      "q": "Why can a successful FRP bond test alone not establish the performance of a retrofitted building?",
-      "z": "材料、构件和整体三个层次分别回答什么问题？",
-      "h": "黏结试验看界面，构件试验看变形与破坏，整体分析看传力和侧向响应。",
-      "a": "I would start with the bond between the FRP and its substrate. At member level, I would check load–deflection behaviour and failure modes. At system level, the frame, infill and connections interact. I would verify the load path and the lateral strength and stiffness before drawing a conclusion about the building.",
-      "u": "Which evidence would you add after the bond test?",
-      "v": "A representative member test and a structural analysis that accounts for the actual connections and boundary conditions.",
+      "q": "Which digital tools would you use at different stages of renewal?",
+      "z": "六类数字技术及用途",
+      "h": "测绘获取几何，影像诊断损伤，材料检测识别成分，数值模拟检验方案，传感器监测变化，BIM 协调专业。",
+      "a": "I would survey the geometry, map damage, test materials, simulate construction, monitor the response and coordinate disciplines through BIM. Drone images and laser scans record geometry. Thermography and image recognition flag possible defects. Microscopy helps characterise materials. I would compare sensor readings with finite element predictions and use BIM to check for clashes.",
+      "u": "Does a thermal image prove that plaster is detached?",
+      "v": "No. A thermal anomaly identifies a suspect area for on-site checks.",
+      "focus": {
+        "level": "A",
+        "rank": 17,
+        "name": "六类数字技术及用途",
+        "zh": "测绘获取几何，影像诊断损伤，材料检测识别成分，数值模拟检验方案，传感器监测变化，BIM 协调专业。",
+        "en": "I would survey the geometry, map damage, test materials, simulate construction, monitor the response and coordinate disciplines through BIM."
+      },
+      "table": [
+        [
+          "数字测绘 · 无人机、激光扫描",
+          "Drone photography and laser scanning record geometry."
+        ],
+        [
+          "损伤诊断 · 红外热像、图像识别",
+          "Thermal imaging and AI help locate detachment and cracks."
+        ],
+        [
+          "材料检测 · 扫描电镜",
+          "Scanning electron microscopy (SEM) reveals microstructure."
+        ],
+        [
+          "数值模拟 · 有限元分析",
+          "Finite element analysis predicts structural response."
+        ],
+        [
+          "安全监测 · 联网传感器",
+          "Connected sensors track changes in real time."
+        ],
+        [
+          "BIM 协同 · 碰撞检查",
+          "Building information modelling helps teams detect clashes."
+        ]
+      ]
+    },
+    {
+      "num": "Q52",
+      "code": "9.4",
+      "t": "城市更新、数字技术与数字孪生",
+      "kind": "自拟",
+      "refs": [
+        "13-010",
+        "13-046",
+        "13-080"
+      ],
+      "q": "Give an example of digital technology in a renovation project.",
+      "z": "三个项目与数字技术",
+      "h": "玉佛寺监测迁移，港汇恒隆监测客流并分区施工，上海音乐厅用数字孪生监测屋盖。",
+      "a": "The temple tracked movement, the mall used pedestrian counts to plan work zones, and the concert hall linked roof monitoring to its digital twin.",
+      "u": "Which case involved a live shopping centre?",
+      "v": "Grand Gateway Plaza.",
+      "focus": {
+        "level": "C",
+        "rank": 57,
+        "name": "三个项目与数字技术",
+        "zh": "玉佛寺监测迁移，港汇恒隆监测客流并分区施工，上海音乐厅用数字孪生监测屋盖。",
+        "en": "The temple tracked movement, the mall used pedestrian counts to plan work zones, and the concert hall linked roof monitoring to its digital twin."
+      }
+    },
+    {
+      "num": "Q53",
+      "code": "9.5.1",
+      "t": "城市更新、数字技术与数字孪生",
+      "kind": "自拟",
+      "refs": [
+        "13-071"
+      ],
+      "q": "What six stages does the lecture describe?",
+      "z": "数字孪生六个阶段",
+      "h": "实体孪生、虚实同步、机理孪生、智能预测、自主学习、自动优化。",
+      "a": "Physical twin, virtual–real synchronisation, mechanistic twin, intelligent prediction, autonomous learning and automatic optimisation.",
+      "u": "What follows synchronisation?",
+      "v": "The mechanistic twin stage.",
+      "focus": {
+        "level": "C",
+        "rank": 58,
+        "name": "数字孪生六个阶段",
+        "zh": "实体孪生、虚实同步、机理孪生、智能预测、自主学习、自动优化。",
+        "en": "Physical twin, virtual–real synchronisation, mechanistic twin, intelligent prediction, autonomous learning and automatic optimisation."
+      }
+    },
+    {
+      "num": "Q54",
+      "code": "9.5.2",
+      "t": "城市更新、数字技术与数字孪生",
+      "kind": "自拟",
+      "refs": [
+        "13-073",
+        "13-076",
+        "13-078"
+      ],
+      "q": "How can a digital twin support heritage conservation?",
+      "z": "数字孪生与预防性保护",
+      "h": "融合几何、历史与工艺档案，实测数据持续更新模型，支持全生命周期管理、健康监测、损伤预判与预防性保护。",
+      "a": "A digital twin links records and a model to updated measurements. Tracking changes over time helps prioritise inspections and preventive maintenance. For example, I would link roof deflections to specific members and compare trends against expected behaviour. An unusual trend would prompt a site check. The results would become part of the maintenance record.",
+      "u": "How does this differ from a static model?",
+      "v": "A static model represents one recorded state. A twin uses new observations to reassess the physical asset.",
+      "focus": {
+        "level": "A",
+        "rank": 18,
+        "name": "数字孪生与预防性保护",
+        "zh": "融合几何、历史与工艺档案，实测数据持续更新模型，支持全生命周期管理、健康监测、损伤预判与预防性保护。",
+        "en": "A digital twin links records and a model to updated measurements. Tracking changes over time helps prioritise inspections and preventive maintenance."
+      }
+    },
+    {
+      "num": "Q55",
+      "code": "10.1",
+      "t": "建筑饰面材料保护",
+      "kind": "自拟",
+      "refs": [
+        "10-043",
+        "10-044",
+        "10-075"
+      ],
+      "q": "Which principles guide the conservation of architectural finishes?",
+      "z": "饰面保护五大原则",
+      "h": "真实性、最小干预、预防性保护、材料相容性、可识别与可逆。保留原物，先控制病因，再验证修补材料。",
+      "a": "Respect authenticity, minimise intervention, prevent further damage, choose compatible materials and make new work identifiable and reversible where possible. I would stop water ingress before patching a damaged finish. A trial panel would help check adhesion, moisture behaviour, texture and colour against the original.",
+      "u": "Give an example of preventive conservation.",
+      "v": "Keeping drains clear can reduce moisture exposure before the finish deteriorates.",
+      "focus": {
+        "level": "A",
+        "rank": 19,
+        "name": "饰面保护五大原则",
+        "zh": "真实性、最小干预、预防性保护、材料相容性、可识别与可逆。保留原物，先控制病因，再验证修补材料。",
+        "en": "Respect authenticity, minimise intervention, prevent further damage, choose compatible materials and make new work identifiable and reversible where possible."
+      }
+    },
+    {
+      "num": "Q56",
+      "code": "10.2",
+      "t": "建筑饰面材料保护",
+      "kind": "自拟",
+      "refs": [
+        "10-045",
+        "10-087"
+      ],
+      "q": "What steps would you take before and after repairing a historic finish?",
+      "z": "饰面保护七步流程",
+      "h": "核实保护身份，现场调查与病害测绘，取样分析，编制方案，取得必要许可，施工，长期监测。",
+      "a": "I would verify heritage status, map defects, analyse samples, prepare a method statement and obtain any required permissions. After the work, I would monitor performance.",
+      "u": "What belongs in the method statement?",
+      "v": "The proposed materials, trial areas, procedures and checks for acceptance.",
       "focus": {
         "level": "B",
-        "rank": 22,
-        "name": "从材料试验到整体表现",
-        "zh": "黏结试验看界面，构件试验看变形与破坏，整体分析看传力和侧向响应。",
-        "en": "A bond test checks an interface. It cannot capture member failure or the lateral response of the whole frame."
+        "rank": 48,
+        "name": "饰面保护七步流程",
+        "zh": "核实保护身份，现场调查与病害测绘，取样分析，编制方案，取得必要许可，施工，长期监测。",
+        "en": "I would verify heritage status, map defects, analyse samples, prepare a method statement and obtain any required permissions. After the work, I would monitor performance."
+      }
+    },
+    {
+      "num": "Q57",
+      "code": "10.3",
+      "t": "建筑饰面材料保护",
+      "kind": "自拟",
+      "refs": [
+        "10-049",
+        "10-050",
+        "10-052"
+      ],
+      "q": "How do structural and non-structural interventions differ?",
+      "z": "结构性与非结构性干预",
+      "h": "按目的区分。稳定支承或恢复连接可涉及锚固、注浆。表面养护可包括清洗、去除生物、局补、勾缝和防护。",
+      "a": "Structural measures stabilise supports or restore connections. Surface treatments include cleaning, biological removal, local patching and repointing.",
+      "u": "What determines the category?",
+      "v": "The purpose of the intervention and the part of the building affected.",
+      "focus": {
+        "level": "B",
+        "rank": 49,
+        "name": "结构性与非结构性干预",
+        "zh": "按目的区分。稳定支承或恢复连接可涉及锚固、注浆。表面养护可包括清洗、去除生物、局补、勾缝和防护。",
+        "en": "Structural measures stabilise supports or restore connections. Surface treatments include cleaning, biological removal, local patching and repointing."
+      }
+    },
+    {
+      "num": "Q58",
+      "code": "10.4",
+      "t": "建筑饰面材料保护",
+      "kind": "自拟",
+      "refs": [
+        "10-057"
+      ],
+      "q": "What is Shanghai plaster?",
+      "z": "水刷石的定义与成形",
+      "h": "无机胶凝料包裹骨料，初凝前洗去表层浆体，形成骨料外露的装饰饰面。",
+      "a": "Shanghai plaster is an exposed-aggregate finish made by washing away the surface paste before the binder sets.",
+      "u": "What becomes visible?",
+      "v": "The aggregate.",
+      "focus": {
+        "level": "C",
+        "rank": 59,
+        "name": "水刷石的定义与成形",
+        "zh": "无机胶凝料包裹骨料，初凝前洗去表层浆体，形成骨料外露的装饰饰面。",
+        "en": "Shanghai plaster is an exposed-aggregate finish made by washing away the surface paste before the binder sets."
+      }
+    },
+    {
+      "num": "Q59",
+      "code": "10.5",
+      "t": "建筑饰面材料保护",
+      "kind": "自拟",
+      "refs": [
+        "10-082"
+      ],
+      "q": "What was the priority in the consulate case?",
+      "z": "美国领事馆水刷石修复",
+      "h": "优先保留原物、局部修补。避免整体重做、不透明覆盖和高压水洗。",
+      "a": "The proposal favoured local repairs and avoided wholesale replacement, opaque coatings and high-pressure washing.",
+      "u": "Why avoid a strong water jet?",
+      "v": "It could remove weakened binder and damage the historic surface.",
+      "focus": {
+        "level": "C",
+        "rank": 60,
+        "name": "美国领事馆水刷石修复",
+        "zh": "优先保留原物、局部修补。避免整体重做、不透明覆盖和高压水洗。",
+        "en": "The proposal favoured local repairs and avoided wholesale replacement, opaque coatings and high-pressure washing."
+      }
+    },
+    {
+      "num": "Q60",
+      "code": "10.6",
+      "t": "建筑饰面材料保护",
+      "kind": "课堂看图原题",
+      "refs": [
+        "10-086"
+      ],
+      "q": "Is the gate protected? What is the finish? What defects can you see? What would the repair method statement cover? Which permissions are needed?",
+      "z": "同济校门看图五问",
+      "h": "核实保护身份，辨认材料，记录病害，编制修复方案，确认许可。照片不能证实的部分要说出验证方法。",
+      "a": "I would verify the gate’s heritage status, identify the finish, map defects, prepare a repair method statement and check which permissions are required. A photograph cannot confirm legal status or the exact material. I would check the register, examine the aggregate and test suspected loose areas. I would specify local repairs, trial panels and monitoring, and confirm approvals before work starts.",
+      "u": "Can the photograph alone confirm Shanghai plaster?",
+      "v": "No. I would inspect the exposed aggregate, binder and layers and check previous repair records.",
+      "focus": {
+        "level": "A",
+        "rank": 2,
+        "name": "同济校门看图五问",
+        "zh": "核实保护身份，辨认材料，记录病害，编制修复方案，确认许可。照片不能证实的部分要说出验证方法。",
+        "en": "I would verify the gate’s heritage status, identify the finish, map defects, prepare a repair method statement and check which permissions are required."
       }
     }
   ],
   "P": [
     {
       "i": 1,
-      "j": 3,
-      "key": "01-003",
-      "title": "地方材料",
-      "zh": "北京、南宁用木，南京用砌体，西藏、陕西用土，福建用石。",
-      "en": [],
-      "extra": "Regional examples include timber in Beijing and Nanning, masonry in Nanjing, earth in Tibet and Shaanxi, and stone in Fujian.",
-      "img": "slides/01-003.jpg"
-    },
-    {
-      "i": 1,
-      "j": 4,
-      "key": "01-004",
-      "title": "夏商周至战国",
-      "zh": "方形土基、版筑土墙、石础木柱、曲面屋顶、方院及方城。图示河姆渡遗址及版筑。",
-      "en": [
-        "Xia, Shang, Chou Dynasties 2200-1766 – 1100-221 B.C.E  Warring states period 403 - 221 B.C.E.  Earth square foundations, boarded earthen walls, wood pillar resting on stone base, curved roof, squared courtyard, squared city planning  Hemudu site Boarded earth walls"
-      ],
-      "extra": "",
-      "img": "slides/01-004.jpg"
-    },
-    {
-      "i": 1,
-      "j": 5,
-      "key": "01-005",
-      "title": "秦（前221—前206）",
-      "zh": "大型宫殿用铜和珠宝装饰，课件以阿房宫为例。土坯建造与防御北方入侵的长城。",
-      "en": [
-        "Qin Dynasty 221 - 206 B.C.E.  Started to build large palaces, “efang palace, 500 feet wide, about 150 meters long, burned down in 3 months”, luxury buildings, with copper and jewelry decorations. Mud-brick constructions.  Example: the great wall, as defense against northern nomadic invasion"
-      ],
-      "extra": "",
-      "img": "slides/01-005.jpg"
-    },
-    {
-      "i": 1,
-      "j": 6,
-      "key": "01-006",
-      "title": "汉（前206—公元220）",
-      "zh": "城市周长可达30公里，水系围城，城门接石桥。课件列长安六宫、九市、八街及宗教高层木构。",
-      "en": [
-        "Han Dynasty 206 B.C.E – 220 C.E.  Built cities of 30 kilometers in circumference, surrounded by rivers, gates connected to stone bridges of 18 meters long. Chang’an city (Xi’an city) had 6 palaces, 9 markets, 8 streets, multi-story timber buildings of 150 meters tall for religious purposes."
-      ],
-      "extra": "",
-      "img": "slides/01-006.jpg"
-    },
-    {
-      "i": 1,
-      "j": 7,
-      "key": "01-007",
-      "title": "六朝",
-      "zh": "宫殿、太庙、楼阁、皇家猎场、佛塔与石窟并兴，山西云冈石窟为例。",
-      "en": [
-        "Six Dynasties 220 – 581  Built palaces, Imperial Ancestral Temples, towers, pavilions of more than 100 meters high, imperial hunting ground, Buddhist pagodas, rock caves  Example: Yungang rock caves, Shanxi prov."
-      ],
-      "extra": "",
-      "img": "slides/01-007.jpg"
-    },
-    {
-      "i": 1,
-      "j": 8,
-      "key": "01-008",
-      "title": "隋唐",
-      "zh": "兴建新城，住宅开间受等级约束。佛道建筑兴盛，部分建筑向砖石发展。图为长安宫城和城门。",
-      "en": [],
-      "extra": "In the Sui and Tang dynasties, rank limited the number of bays in a house. Brick and stone became more common in some religious buildings.",
-      "img": "slides/01-008.jpg"
-    },
-    {
-      "i": 1,
-      "j": 9,
-      "key": "01-009",
-      "title": "五代宋辽金",
-      "zh": "独乐寺观音阁与应县木塔都是多层木构实例。",
-      "en": [],
-      "extra": "The Guanyin Pavilion at Dule Temple and the Yingxian Wooden Pagoda are examples of multi-storey timber construction.",
-      "img": "slides/01-009.jpg"
-    },
-    {
-      "i": 1,
-      "j": 12,
-      "key": "01-012",
-      "title": "牌坊",
-      "zh": "比较石牌坊与木牌坊。",
-      "en": [
-        "Yuan, Ming, Ching dynasties 1279- 1368-1644– 1912  More examples: stone archways  Stone archway Wood archway"
-      ],
-      "extra": "",
-      "img": "slides/01-012.jpg"
-    },
-    {
-      "i": 1,
-      "j": 13,
-      "key": "01-013",
-      "title": "住宅",
-      "zh": "对照砌体住宅与砖木混合住宅。",
-      "en": [
-        "Yuan, Ming, Ching dynasties 1279- 1368-1644– 1912  More examples: residential buildings  Masonry residence Timber-masonry residence"
-      ],
-      "extra": "",
-      "img": "slides/01-013.jpg"
-    },
-    {
-      "i": 1,
-      "j": 14,
-      "key": "01-014",
-      "title": "福建木拱桥",
-      "zh": "万安木拱廊桥。",
-      "en": [
-        "Yuan, Ming, Ch’ing dynasties 1279- 1368-1644– 1912  More examples: Chinese timber arch bridges (Fujian province)  Fujian Wanan Timber Arch Lounge Bridge"
-      ],
-      "extra": "",
-      "img": "slides/01-014.jpg"
-    },
-    {
-      "i": 1,
-      "j": 15,
-      "key": "01-015",
-      "title": "民国时期",
-      "zh": "上海里弄和石库门体现砖木混合建造。",
-      "en": [
-        "Republic of China 1912 – 1949  Wood-masonry mixed styles, concrete frames, steel frames, etc.  Lane buildings, Shanghai Shikumen buildings, Shanghai"
-      ],
-      "extra": "",
-      "img": "slides/01-015.jpg"
-    },
-    {
-      "i": 1,
-      "j": 16,
-      "key": "01-016",
-      "title": "近代上海",
-      "zh": "混凝土框架与外滩8号钢混合框架等新体系。",
-      "en": [
-        "Republic of China 1912 – 1949  Wood-masonry mixed styles, concrete frames, steel frames, etc.  Concrete framed buildign, Shanghai Shanghai bound 8, steel mixed frame"
-      ],
-      "extra": "",
-      "img": "slides/01-016.jpg"
-    },
-    {
-      "i": 1,
-      "j": 17,
-      "key": "01-017",
-      "title": "两项影响因素",
-      "zh": "一是材料及相应建造技术，二是人与环境关系的思想观念。图中欧洲教堂与住宅供对照。",
-      "en": [
-        "Two factors influencing the traditional Chinese structures • Structural technologies and development based on  construction materials • Inclination based on environmental philosophy  Cathedral of Santa Maria Assunta Cathedral of Saint Peter Medieval residential buildings"
-      ],
-      "extra": "",
-      "img": "slides/01-017.jpg"
-    },
-    {
-      "i": 1,
-      "j": 18,
-      "key": "01-018",
-      "title": "观念与传承",
-      "zh": "讲者认为顺应自然生灭使人接受木材和重建，节俭观念、规制与师徒口传也影响创新和技术记录。",
-      "en": [
-        "Inclination based on environmental philosophy • Not seeking for eternity, following the law of metabolism and  natural birth-death • Happy with timber structures and not looking for alternatives • More rebuilding than retrofitting (changes of dynasties) • Hindered by morals of frugality, consider innovative and  sumptuous constructions as manner of irreverent • Emphasizing rules and regulations • Overlooking education and documentation  Carpenter apprentice"
-      ],
-      "extra": "",
-      "img": "slides/01-018.jpg"
-    },
-    {
-      "i": 1,
-      "j": 19,
-      "key": "01-019",
-      "title": "木材主导",
-      "zh": "发挥木材力学性能并赋予美感，例如月梁和梭柱。",
-      "en": [
-        "Structural technologies and development based on  construction materials • Timber as predominant construction material (stone  counterpart)  “Explore the strength of wood for practical application and add  aesthetic values”  Crescent beam  Shuttle shaped column"
-      ],
-      "extra": "",
-      "img": "slides/01-019.jpg"
-    },
-    {
-      "i": 1,
-      "j": 20,
-      "key": "01-020",
-      "title": "石作局限",
-      "zh": "课件归纳为沿用木作思路和灰浆找平缓冲不足。接触面不平会使石材局部开裂。",
-      "en": [
-        "Structural technologies and development based on  construction materials • Distinct external contour: few stone structures, for 2 reasons • Lack of understanding of stone, treat it like wood, most  vanished • Low quality mortar, made from limestone, used as adhesive  rather than cushion  Unleveled contact can cause fracture of stone"
-      ],
-      "extra": "",
-      "img": "slides/01-020.jpg"
-    },
-    {
-      "i": 1,
-      "j": 23,
-      "key": "01-023",
-      "title": "三种木构形式",
-      "zh": "井干式、梁柱框架式、干栏式。",
-      "en": [
-        "Typical timber structure styles  Log cabin style  Beam&Column frame style  Ganlan style"
-      ],
-      "extra": "",
-      "img": "slides/01-023.jpg"
-    },
-    {
-      "i": 1,
-      "j": 24,
-      "key": "01-024",
-      "title": "梁柱体系",
-      "zh": "分抬梁式和穿斗式。",
-      "en": [
-        "Beam and column frame styles • Tai-liang style • Chuan-dou style"
-      ],
-      "extra": "",
-      "img": "slides/01-024.jpg"
-    },
-    {
-      "i": 1,
       "j": 25,
       "key": "01-025",
       "title": "抬梁式",
-      "zh": "柱粗、柱距大，宫殿常用。图识月梁、阑额。",
-      "en": [
-        "Crescent beams  Lan’e (architrave)  Beam and column frame styles • Tai-liang style: big columns, far spaced, more used in  palaces"
-      ],
-      "extra": "",
+      "zh": "抬梁式柱粗、间距大，适合宫殿等大空间。",
+      "en": [],
+      "extra": "Tai-liang frames have large columns and wide bays, which suit spacious halls.",
       "img": "slides/01-025.jpg"
-    },
-    {
-      "i": 1,
-      "j": 26,
-      "key": "01-026",
-      "title": "抬梁式构架",
-      "zh": "看图辨认较大的无柱空间及粗大柱子。",
-      "en": [
-        "Beam and column frame styles • Tai-liang style: big columns, far spaced"
-      ],
-      "extra": "",
-      "img": "slides/01-026.jpg"
-    },
-    {
-      "i": 1,
-      "j": 27,
-      "key": "01-027",
-      "title": "穿斗式",
-      "zh": "多见于民居。",
-      "en": [
-        "Beam and column frame styles • Chuan-dou style: more used in residential buildings"
-      ],
-      "extra": "",
-      "img": "slides/01-027.jpg"
     },
     {
       "i": 1,
       "j": 28,
       "key": "01-028",
       "title": "穿斗式构架",
-      "zh": "柱子较细且密，穿枋串联各柱。",
-      "en": [
-        "Beam and column frame styles • Chuan-dou style: smaller columns, closely spaced, more  used in residential buildings"
-      ],
-      "extra": "",
+      "zh": "穿斗式柱细而密，穿枋贯穿柱列，常见于民居。",
+      "en": [],
+      "extra": "Closely spaced columns and horizontal ties are typical of Chuan-dou houses.",
       "img": "slides/01-028.jpg"
-    },
-    {
-      "i": 1,
-      "j": 29,
-      "key": "01-029",
-      "title": "穿斗式填充",
-      "zh": "木框架可混用砌体和木板填充。",
-      "en": [
-        "Beam and column frame styles • Chuan-dou style: frame infill, mixed  Mixed: masonry and wood panels"
-      ],
-      "extra": "",
-      "img": "slides/01-029.jpg"
-    },
-    {
-      "i": 1,
-      "j": 30,
-      "key": "01-030",
-      "title": "常用树种",
-      "zh": "杉木速生、刚度低，松木刚度较高且用途广，楠木优质昂贵。榉、柏类及桂木等多为小规格。",
-      "en": [
-        "Commonly used wood species • Chinese fir: low stiffness, fast-grow • Chinese pine: stiff and versatile • Nanmu: high quality and expensive • Others: beech, cedar wood, cinnamon stem, available in small  sizes  Fir Pine Nanmu  Commonly used wood in Chinese timber structures"
-      ],
-      "extra": "",
-      "img": "slides/01-030.jpg"
-    },
-    {
-      "i": 1,
-      "j": 31,
-      "key": "01-031",
-      "title": "方向与受力",
-      "zh": "课件所列综合排序为楠木、杉木、松木。试验区分顺纹与横纹拉压以及剪切，排序不能替代分项测试。",
-      "en": [
-        "Material properties: nanmu>fir>pine  Tension//grain Comp//grain Shear Tension⊥grain Comp.⊥grain  ⊥  Commonly used wood in Chinese timber structures"
-      ],
-      "extra": "",
-      "img": "slides/01-031.jpg"
-    },
-    {
-      "i": 1,
-      "j": 32,
-      "key": "01-032",
-      "title": "非洲花梨木项目试验",
-      "zh": "表列试件数、均值、标准差、变异系数和含水率。纵、径、弦向弹性模量均值分别为15207、1977、1450 MPa，抗拉强度为101.99、3.53、2.83 MPa。",
-      "en": [
-        "Material properties: nanmu>fir>pine  Property description Replicates Mean/Mpa Std/Mpa COV M.C.  E  // 9 15207 1679 11.0% 25.2% Radial 8 1977 240.6 12.2% 26.0% Tangential 7 1450 120.7 8.3% 26.8%  Comp  // 9 50.44 4.1 8.0% 25.2% Radial 8 9.35 0.9 9.9% 25.7% Tangential 8 8.96 0.9 10.2% 26.4%  Tension  // 12 101.99 19.8 19.4% 26.1% Radial 9 3.53 0.62 17.5% 25.8% Tangential 9 2.83 0.38 13.5% 26.2%  Shear Radial 9 10.32 0.57 5.6% 25.9% Tangential 9 11.71 0.59 5.0% 27.2%  Tested mechanical properties of African rosewood used in a Chinese project  Commonly used wood in Chinese timber structures"
-      ],
-      "extra": "",
-      "img": "slides/01-032.jpg"
-    },
-    {
-      "i": 1,
-      "j": 33,
-      "key": "01-033",
-      "title": "损伤弹塑性模型",
-      "zh": "区分纵向、径向、弦向，描述拉压差异、塑性变形、硬化及软化。",
-      "en": [
-        "Elastoplastic stress-strain with damages  Plastic deformation  Hardening  Softening  Dmage model  Tensile  Compressi  Longitudinal (1) Radial (2)  Tangential (3)  Modeling of wood properties"
-      ],
-      "extra": "Wood is orthotropic. Its longitudinal, radial and tangential responses differ.",
-      "img": "slides/01-033.jpg"
-    },
-    {
-      "i": 1,
-      "j": 34,
-      "key": "01-034",
-      "title": "损伤起始与演化",
-      "zh": "节疤使有效承载截面改变。区分有效应力与柯西应力，用三个方向的损伤变量修正刚度矩阵。",
-      "en": [
-        "Elastoplastic stress-strain with damages • Damage initiation and evolution  0A E A Cross-section  Knots  Effective  stress  Cauchy’s  Modeling of wood properties"
-      ],
-      "extra": "Damage reduces the effective load-bearing area and changes stiffness.",
-      "img": "slides/01-034.jpg"
-    },
-    {
-      "i": 1,
-      "j": 35,
-      "key": "01-035",
-      "title": "损伤判据",
-      "zh": "分方向判断拉伸损伤，部分判据计入剪应力。超过阈值后损伤发展，卸载刚度由 E₀ 降为 (1−d)E₀。",
-      "en": [
-        "Elastoplastic stress-strain with  damages • Damage initiation and evolution  E A Cross-section  Effective stress Cauchy’s stress  1 exp ( =1, 2, 3) i  1 exp 1 d A B F  Stress  Strain O  Damage initiation  unloading  Modeling of wood properties"
-      ],
-      "extra": "The unloading slope falls as damage develops.",
-      "img": "slides/01-035.jpg"
-    },
-    {
-      "i": 1,
-      "j": 36,
-      "key": "01-036",
-      "title": "梁柱榫卯",
-      "zh": "直榫和燕尾榫。",
-      "en": [
-        "Commonly used timber connections • Mortise-tenon connections: beam-to-column  Straight mortise-tenon joints Dove-tail mortise-tenon joints"
-      ],
-      "extra": "",
-      "img": "slides/01-036.jpg"
-    },
-    {
-      "i": 1,
-      "j": 37,
-      "key": "01-037",
-      "title": "直榫试验",
-      "zh": "区分平面内和面外受弯装置。",
-      "en": [
-        "Behavior of mortise-tenon joints: straight tenon joints • Experimental studies: test set up  In-plane bending tests Out-of-plane bending tests"
-      ],
-      "extra": "",
-      "img": "slides/01-037.jpg"
-    },
-    {
-      "i": 1,
-      "j": 38,
-      "key": "01-038",
-      "title": "破坏模式",
-      "zh": "榫头断裂、榫头劈裂、木销受弯破坏。",
-      "en": [
-        "Behavior of mortise-tenon joints: straight tenon joints • Experimental studies: failure modes  Tenon fracture Tenon splitting Flexural failure of wood pegs"
-      ],
-      "extra": "",
-      "img": "slides/01-038.jpg"
-    },
-    {
-      "i": 1,
-      "j": 39,
-      "key": "01-039",
-      "title": "弯矩–转角曲线",
-      "zh": "对比两个方向的初始斜率、峰值及峰后下降。",
-      "en": [
-        "Behavior of mortise-tenon joints: straight tenon joints • Experimental studies: moment-θ curves  In-plane Out-of-plane"
-      ],
-      "extra": "",
-      "img": "slides/01-039.jpg"
-    },
-    {
-      "i": 1,
-      "j": 40,
-      "key": "01-040",
-      "title": "斗拱",
-      "zh": "外檐柱顶的昂按杠杆原理承托挑出的檐檩。",
-      "en": [
-        "Behavior of dou-gong joints • Dou-gong on top of peripheral columns • Supporting (lever principle) overhanging eave purlines by “ang” (昂)  Ang"
-      ],
-      "extra": "",
-      "img": "slides/01-040.jpg"
-    },
-    {
-      "i": 1,
-      "j": 41,
-      "key": "01-041",
-      "title": "斗拱构造",
-      "zh": "识别外檐柱顶各层构件的搭接。",
-      "en": [
-        "Behavior of dou-gong joints • Dou-gong on top of peripheral columns: configuration"
-      ],
-      "extra": "",
-      "img": "slides/01-041.jpg"
-    },
-    {
-      "i": 1,
-      "j": 42,
-      "key": "01-042",
-      "title": "斗拱试验",
-      "zh": "图示无昂试件的加载装置。",
-      "en": [
-        "Behavior of dou-gong joints: experimental study • Test setup  Without angs"
-      ],
-      "extra": "",
-      "img": "slides/01-042.jpg"
-    },
-    {
-      "i": 1,
-      "j": 43,
-      "key": "01-043",
-      "title": "竖向加载",
-      "zh": "观察斗拱各层的变形和局部破坏。",
-      "en": [
-        "Behavior of dou-gong joints: experimental study • Failure modes  Vertical loading"
-      ],
-      "extra": "",
-      "img": "slides/01-043.jpg"
-    },
-    {
-      "i": 1,
-      "j": 44,
-      "key": "01-044",
-      "title": "试验结果",
-      "zh": "对照荷载–位移曲线和三维计算模型。",
-      "en": [
-        "Behavior of dou-gong joints: experimental study • Results"
-      ],
-      "extra": "",
-      "img": "slides/01-044.jpg"
-    },
-    {
-      "i": 1,
-      "j": 45,
-      "key": "01-045",
-      "title": "单体与组合",
-      "zh": "比较单攒斗拱与多攒组合的连接方式。",
-      "en": [
-        "Behavior of dou-gong joint assembly: experimental study • Configurations  Individual dou-gong Dou-gong assembly"
-      ],
-      "extra": "",
-      "img": "slides/01-045.jpg"
-    },
-    {
-      "i": 1,
-      "j": 46,
-      "key": "01-046",
-      "title": "组合体 D1",
-      "zh": "较高竖向荷载下施加往复水平力，观察开裂及剪切变形。",
-      "en": [
-        "Behavior of dou-gong joint assembly: experimental study • Failure modes: lateral loading with higher vertical loading D1"
-      ],
-      "extra": "",
-      "img": "slides/01-046.jpg"
-    },
-    {
-      "i": 1,
-      "j": 47,
-      "key": "01-047",
-      "title": "梁柱框架",
-      "zh": "对比有窗洞和无窗洞的双层木板填充框架，注意洞口如何改变板墙的连续性。",
-      "en": [],
-      "extra": "Compare the timber frames with and without a window opening. Both use double-layer timber infill.",
-      "img": "slides/01-047.jpg"
-    },
-    {
-      "i": 1,
-      "j": 49,
-      "key": "01-049",
-      "title": "三组对比",
-      "zh": "空框架、开洞填充和无洞填充。损伤包括柱脚破坏、断榫、卯口劈裂、盖梁压溃、填板倾斜或脱落。",
-      "en": [
-        "Configuration of timber beam-column frames • One bare frame, one infilled with opening and a third with no opening  (a) Column base failure (b) Tenon fracture (c) Mortise splitting  (d) Cover beam crushing (e) Infill panel tilting  (f) Panels falling off  Typical damages"
-      ],
-      "extra": "",
-      "img": "slides/01-049.jpg"
-    },
-    {
-      "i": 1,
-      "j": 50,
-      "key": "01-050",
-      "title": "通用滞回模型",
-      "zh": "用正负向弹性极限、切线刚度、控制点及极限位移和力定义骨架与卸载路径。注意表中 k₀ 比值疑似写反，按 kN/mm 应读 ΔF/Δd。",
-      "en": [],
-      "extra": "Define the curve using the elastic limit, tangent stiffness, control points and ultimate force and displacement. Initial stiffness is the change in force divided by the change in displacement. The loop area gives the energy dissipated per cycle.",
-      "img": "slides/01-050.jpg"
-    },
-    {
-      "i": 1,
-      "j": 51,
-      "key": "01-051",
-      "title": "斗拱拟合",
-      "zh": "D1、D2 数值与试验滞回环对比，注意梁层间滑移。",
-      "en": [
-        "General hysteretic model for timber joints and frames  Load (kN)  Displacement (mm)  Numerical Experimental  Numerical Experimental Slippage between  beam layers  A general load-displacement hysteretic model"
-      ],
-      "extra": "",
-      "img": "slides/01-051.jpg"
-    },
-    {
-      "i": 1,
-      "j": 52,
-      "key": "01-052",
-      "title": "框架拟合",
-      "zh": "三榀框架的荷载–位移曲线及Ⅱ型卸载路径。",
-      "en": [
-        "General hysteretic model for timber joints and frames  Load (kN)  Displacement (mm)  Frame 1  Numerical Experimental  Pattern Ⅱ unloading  Frame 2  Frame 3  A general load-displacement hysteretic model"
-      ],
-      "extra": "",
-      "img": "slides/01-052.jpg"
-    },
-    {
-      "i": 1,
-      "j": 53,
-      "key": "01-053",
-      "title": "塔的平面",
-      "zh": "比较木塔、砌体塔的方形、八角形、六角形平面。",
-      "en": [
-        "Plane layout  Square Octagonal Hexagonal  Timber Masonry  Typical structural configurations"
-      ],
-      "extra": "",
-      "img": "slides/01-053.jpg"
-    },
-    {
-      "i": 1,
-      "j": 54,
-      "key": "01-054",
-      "title": "生起与侧脚",
-      "zh": "柱列逐步升高、柱身向内倾斜有利于侧向稳定。",
-      "en": [
-        "Column raise-up and leaning inward  Without Improved lateral stability"
-      ],
-      "extra": "",
-      "img": "slides/01-054.jpg"
-    },
-    {
-      "i": 1,
-      "j": 55,
-      "key": "01-055",
-      "title": "斗拱层隔振",
-      "zh": "定位上部质量与下部柱架之间的斗拱层。",
-      "en": [
-        "Vibration isolation by dou-gong layer  Dou-gong layer"
-      ],
-      "extra": "",
-      "img": "slides/01-055.jpg"
     },
     {
       "i": 1,
       "j": 56,
       "key": "01-056",
       "title": "斗拱层机制",
-      "zh": "夹紧力影响摩擦，构件间相对滑移可以耗能。",
-      "en": [
-        "Vibration isolation by dou-gong layer  Friction and clamping forces  mass"
-      ],
-      "extra": "",
+      "zh": "斗拱构件相对滑移时，接触面的摩擦可以耗能。",
+      "en": [],
+      "extra": "Friction dissipates energy as parts of the bracket set slide against one another.",
       "img": "slides/01-056.jpg"
     },
     {
@@ -1781,11 +1489,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 57,
       "key": "01-057",
       "title": "浮放柱脚",
-      "zh": "木柱置于石础上，可能摩擦滑移或绕接触边缘摇摆，重心位置影响复位。",
-      "en": [
-        "Vibration isolation by stone column base (floating base)  Rocking effect  mass  Friction  Point of rotation  Gravity  center"
-      ],
-      "extra": "",
+      "zh": "木柱浮放于石础上，可产生摇摆和滑移。",
+      "en": [],
+      "extra": "An unanchored timber column may rock or slide on its stone base.",
       "img": "slides/01-057.jpg"
     },
     {
@@ -1793,11 +1499,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 58,
       "key": "01-058",
       "title": "填充墙作用",
-      "zh": "应县木塔砌体墙与宝山塔木墙提供抗侧和抗扭作用。",
-      "en": [
-        "Lateral and torsional resistance by infilled walls  Masonry wall of Yingxian pagoda  Timber wall of Baoshan pagoda"
-      ],
-      "extra": "",
+      "zh": "填充墙能提供额外抗侧和抗扭能力。",
+      "en": [],
+      "extra": "Infill walls can add resistance to lateral movement and twisting.",
       "img": "slides/01-058.jpg"
     },
     {
@@ -1805,589 +1509,59 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 59,
       "key": "01-059",
       "title": "应县木塔风险",
-      "zh": "整体倾斜与扭转是两大风险，局部还可见横纹受压损伤。",
-      "en": [
-        "Typical damages  “Inclination and torsion deemed as the two major risks of Yingxian  pagoda”  Torsional deformation of Yingxian Pagoda Perpendicular to grain compression"
-      ],
-      "extra": "",
-      "img": "slides/01-059.jpg"
-    },
-    {
-      "i": 1,
-      "j": 60,
-      "key": "01-060",
-      "title": "动力试验",
-      "zh": "环境振动来自风、交通和使用活动，快速经济无损但信噪比低。强迫振动有助识别高阶模态，代价是费用、时间和许可。另有振动台试验。",
-      "en": [
-        "Frequently used test types • Ambient vibration tests • Vibration induced by wind, traffic, operational use. • Economical, non-destructive, fast and easy to conduct. • Low signal to noise ratio. • Forced vibration • Vibration induced by external force • Effective in obtaining accurate estimation of higher modes • Expensive, time consuming to conduct and often require special permissions • Shake table tests"
-      ],
-      "extra": "",
-      "img": "slides/01-060.jpg"
-    },
-    {
-      "i": 1,
-      "j": 61,
-      "key": "01-061",
-      "title": "测试流程",
-      "zh": "加速度计采集信号，经频谱分析识别频率、阻尼等。",
-      "en": [
-        "Common procedures  Accelerometers  Spectrum analyzer  Frequency, damping…"
-      ],
-      "extra": "",
-      "img": "slides/01-061.jpg"
-    },
-    {
-      "i": 1,
-      "j": 62,
-      "key": "01-062",
-      "title": "应县木塔实测",
-      "zh": "多组环境振动试验一阶频率约0.60–0.64 Hz。表中一组扭转频率为0.68 Hz，注意方向和来源。",
-      "en": [
-        "Test results of traditional timber structures • Ambient vibration tests (Yingxian pagoda)  Source Direction  Natural frequency (Hz)  Damping 1st 2rd 3rd torsion  Li Tieying  (2004)  Noth east 0.64 1.76 3.08 0.68 0.05 North west 0.64 1.76 3.08  Wen Ruizhi  (2006)  South north 0.62 1.75  East west 0.64 1.75  Che Ailan  South north 0.6 1.66 2.93  East west 0.6 1.66 2.93  Instit. Cult.  South north 0.64 1.71 2.78 0.07 East west 0.64 1.71 2.83"
-      ],
-      "extra": "",
-      "img": "slides/01-062.jpg"
-    },
-    {
-      "i": 1,
-      "j": 63,
-      "key": "01-063",
-      "title": "缩尺模型",
-      "zh": "长度比1/5，应力与弹性模量比1，加速度比2，重力比1。附加质量按楼层、平座和屋檐分配。",
-      "en": [
-        "Model information  Variables S. law S. factor remarks  σ/MOE Sσ=SE 1 material  l Sl 1/5 dimension  a Sa 2 table capacity  g Sg 1 gravity  X  Y  Z  7350 6700 5250  40300  Story Floor Balcony Eave Roof Sum  2nd 2118 293 2071 4482  3rd 1422 280 829 2531  4th 1361 267 794 2423  5th 1219 254 760 2233  6th 1134 241 725 2101  7th 1052 228 690 1971  Roof 1607  finial 200  Added mass Total 17458"
-      ],
-      "extra": "",
-      "img": "slides/01-063.jpg"
-    },
-    {
-      "i": 1,
-      "j": 64,
-      "key": "01-064",
-      "title": "模型细部",
-      "zh": "首层、二层、斗拱连接和外檐柱。",
-      "en": [
-        "Model information  1st story 2nd story  Dou-gong connections peripheral columns  Model details"
-      ],
-      "extra": "",
-      "img": "slides/01-064.jpg"
-    },
-    {
-      "i": 1,
-      "j": 65,
-      "key": "01-065",
-      "title": "可见损伤",
-      "zh": "斗块受压损伤及榫卯拔出。",
-      "en": [
-        "Visible damages  Compression damage of cap blocks Pull-out of mortise-tenon joints"
-      ],
-      "extra": "",
-      "img": "slides/01-065.jpg"
-    },
-    {
-      "i": 1,
-      "j": 66,
-      "key": "01-066",
-      "title": "层间响应",
-      "zh": "比较层剪力–层间位移滞回与输入强度。图中识别频率随输入增强总体降低。",
-      "en": [
-        "Visible damages  Inter-story shear and drift hysteric curves Influence of input intensity on  detected frequencies"
-      ],
-      "extra": "The identified frequencies fall as the input intensity increases in these tests.",
-      "img": "slides/01-066.jpg"
-    },
-    {
-      "i": 1,
-      "j": 67,
-      "key": "01-067",
-      "title": "Chen 等建模",
-      "zh": "对照塔体模型及南北、东西向沿高度的响应分布。",
-      "en": [
-        "Modeling of traditional timber structures  Chen et al."
-      ],
-      "extra": "",
-      "img": "slides/01-067.jpg"
-    },
-    {
-      "i": 1,
-      "j": 68,
-      "key": "01-068",
-      "title": "Wu 等建模",
-      "zh": "用集中质量和层间剪切弹簧简化塔体，以实测时程校核计算结果。",
-      "en": [
-        "Modeling of traditional timber structures  Wu et al."
-      ],
-      "extra": "",
-      "img": "slides/01-068.jpg"
-    },
-    {
-      "i": 1,
-      "j": 69,
-      "key": "01-069",
-      "title": "民居模型",
-      "zh": "1∶2 砖木住宅，包含客厅、卧室、厨餐厅、砌体山墙和木板墙。",
-      "en": [
-        "Residential buildings  Living room  Kitchen and dinning room  Bedroom2 Bedroom1 Masonry gable wall  Timber board wall  1:2 scaled timber-masonry traditional residential building model"
-      ],
-      "extra": "",
-      "img": "slides/01-069.jpg"
-    },
-    {
-      "i": 1,
-      "j": 70,
-      "key": "01-070",
-      "title": "振动台工况",
-      "zh": "观察8度罕遇地震下的结构响应。这里的度指设防烈度语境，不能说成震级8级。",
-      "en": [
-        "Residential buildings  Structural responses under 8-degree rarely met earthquake"
-      ],
-      "extra": "",
-      "img": "slides/01-070.jpg"
-    },
-    {
-      "i": 1,
-      "j": 71,
-      "key": "01-071",
-      "title": "民居损伤",
-      "zh": "砌体墙倾斜和压碎、木销挤压、节点及柱开裂、楼板弯曲、窗铰链断裂。",
-      "en": [
-        "Residential buildings  Masonry wall tilting  Wood pin squeezing Joint cracking Masonry wall crushing Column cracking  Floor panel bending Window hinge breaking"
-      ],
-      "extra": "",
-      "img": "slides/01-071.jpg"
-    },
-    {
-      "i": 1,
-      "j": 72,
-      "key": "01-072",
-      "title": "层间位移",
-      "zh": "对照上海人工波、El Centro 波、汶川波在两方向上柱脚、楼层、檐口和屋脊的响应。",
-      "en": [
-        "Roof ridge  Roof eave  First floor  Column foot  Residential buildings  X  Y  Inter-story drift  Shanghai artificial  wave 2  El Centro  wave  Wenchuan"
-      ],
-      "extra": "",
-      "img": "slides/01-072.jpg"
-    },
-    {
-      "i": 1,
-      "j": 74,
-      "key": "01-074",
-      "title": "施工构件",
-      "zh": "带窗洞木墙、栏杆、厚重屋瓦与楼面板。",
-      "en": [
-        "Timber wall with an  opening (window)  Handrail  Heavy tile  Floor panel  Construction monitoring of a tang-style timber pagoda"
-      ],
-      "extra": "",
-      "img": "slides/01-074.jpg"
-    },
-    {
-      "i": 1,
-      "j": 75,
-      "key": "01-075",
-      "title": "频率与阻尼时程",
-      "zh": "仿唐木塔施工监测中，按核心框架、楼板、塔顶、木墙和铺瓦进程，对照东西与南北向的频率和阻尼变化。要同时考虑质量和刚度。",
+      "zh": "应县木塔的主要风险是整体倾斜和扭转变形。",
       "en": [],
-      "extra": "Compare frequency and damping in both directions as floors, walls and roof tiles are installed. Each stage can change both mass and stiffness.",
-      "img": "slides/01-075.jpg"
-    },
-    {
-      "i": 2,
-      "j": 2,
-      "key": "02-002",
-      "title": "失养的后果",
-      "zh": "外观劣化，变形或开裂引发担忧，后期大修或提前更换成本上升，承载力和价值降低，甚至危及使用者与周围人员。",
-      "en": [
-        "The consequence of failure to maintenance • The appearance of the structure may deteriorate. • There may be deformation or cracking, causing concern to users or  people in the vicinity. • Costly or extensive work may be required at a later date, or premature replacement may be needed. • The load-carrying capacity reduction and consequent risk of failure. • The structure may become unsafe for both the user and people in the vicinity. • The structure may be reduced in value."
-      ],
-      "extra": "",
-      "img": "slides/02-002.jpg"
-    },
-    {
-      "i": 2,
-      "j": 3,
-      "key": "02-003",
-      "title": "维护检测的目的",
-      "zh": "核实安全与使用功能，识别隐患和误用，避免严重劣化、延长寿命，监测环境影响，反馈给设计、施工与业主，为预防措施提供依据。",
-      "en": [
-        "The main reasons for maintenance and inspection • to control the functional requirements and provide assurance that the  structure is safe and fit for its designated use • to identify actual and potential sources of trouble and misuse and to  prevent serious deterioration and failure, consequently increasing the  service life • to monitor the influence of the environment that can considerably  diminish the life expectancy of existing structures • to provide feedback of information for designers, constructors and  owners on the factors governing maintenance problems • to provide information on which decisions concerning preventive  measures and work can be made"
-      ],
-      "extra": "",
-      "img": "slides/02-003.jpg"
-    },
-    {
-      "i": 2,
-      "j": 4,
-      "key": "02-004",
-      "title": "FEMA 视角",
-      "zh": "判断现用途或拟定用途是否合适。常见时点为改造或购买前、构架劣化或损坏后、灾后，找出需提升的薄弱点。",
-      "en": [
-        "According to FEMA • Establish fitness for intended or existing use • Typically because of planned renovations or pre-purchase • Sometimes because of deterioration of framing, structural damage or  failure • Post-disaster evaluation • Typical need: Determine deficiencies that require upgrade"
-      ],
-      "extra": "",
-      "img": "slides/02-004.jpg"
+      "extra": "The two main concerns are inclination and torsional deformation.",
+      "img": "slides/01-059.jpg"
     },
     {
       "i": 2,
       "j": 5,
       "key": "02-005",
       "title": "课件所引地方标准",
-      "zh": "明显老化、倾斜、开裂、变形、腐蚀、邻近施工、改扩建、迁移、用途或环境变化、历史建筑保护、安全争议或报告、灾后及超设计年限续用时均可能需要鉴定。",
-      "en": [
-        "General introduction • According to Chinese Code (e.g. DG/TJ08-79-2008) • Noticeable damage, inclination or other due to improper use or aging • Load bearing members develop noticeable structural cracking,  deformation, corrosion • Neighboring construction may develop detrimental effect • Renovation, expansion, relocation , or change of functions or service  environment • Needs from protection of historical constructions • Disagreement on safety of existing buildings • Report of safety issues from service • Post-disaster evaluation • Reaching the end of the design service life and intended for further use"
-      ],
-      "extra": "",
+      "zh": "出现明显损伤、邻近施工、改变用途或灾后等情况时，应考虑重新鉴定。",
+      "en": [],
+      "extra": "Visible distress, nearby works, a change of use or a disaster can trigger reassessment.",
       "img": "slides/02-005.jpg"
-    },
-    {
-      "i": 2,
-      "j": 7,
-      "key": "02-007",
-      "title": "八步流程",
-      "zh": "搜集资料及初勘→制订计划→现场详检→数据及必要的结构分析→补勘→编报告→必要时评审→正式出具。",
-      "en": [
-        "General introduction-procedures • Step 1: collect information, field survey (first walk-through) • Step 2: set up inspection plan • Step 3: field inspection (second walk-through) • Step 4: data analysis, structural analysis (when necessary) • Step 5: third walk-through for missing data (if any) • Step 6: prepare assessment report • Step 7: reviewing by authorities or agencies (where applies) • Step 8: issue the assessment report  ------DG/TJ08-79-2008, Code for inspection and appraisal of existing buildings"
-      ],
-      "extra": "",
-      "img": "slides/02-007.jpg"
-    },
-    {
-      "i": 2,
-      "j": 8,
-      "key": "02-008",
-      "title": "变形检测",
-      "zh": "沉降、倾斜和扭曲是重要指标。通过建筑底部测点的水准观测确定沉降，可用电子水平仪等测墙体垂直度。",
-      "en": [
-        "For building deformation • Specifications for building deformation measurement JGJ/T 8-97 • Settlement, tile and distortion are important indices for safety assessment of existing buildings. • The deflections of buildings in field should be determined by means of geodesic  levelling techniques by measuring the depression of the benchmarks situated on  the building base level • Wall verticality measurement can be obtained directly and rapidly using an electronic spirit level  Digital Theodolite"
-      ],
-      "extra": "",
-      "img": "slides/02-008.jpg"
-    },
-    {
-      "i": 2,
-      "j": 9,
-      "key": "02-009",
-      "title": "混凝土目检",
-      "zh": "下挠、裂缝、剥落、徐变表现及泛碱。",
-      "en": [
-        "For concrete structures • Visual survey to detect • Sagging • Cracking • Spalling • Creep • Efflorescence"
-      ],
-      "extra": "",
-      "img": "slides/02-009.jpg"
-    },
-    {
-      "i": 2,
-      "j": 10,
-      "key": "02-010",
-      "title": "回弹法",
-      "zh": "方便快速的无损方法，通过表面回弹间接推定抗压强度。",
-      "en": [
-        "For concrete structures • Technical specification for inspecting of concrete compressive  strength by rebound method JGJ/T 23-2011 • Rebound Hammer test is a Non-destructive testing method of concrete which provide a  convenient and rapid indication of the compressive strength of the concrete"
-      ],
-      "extra": "",
-      "img": "slides/02-010.jpg"
     },
     {
       "i": 2,
       "j": 11,
       "key": "02-011",
       "title": "超声脉冲速度",
-      "zh": "评估均匀性和完整性，绘制相对强度分布，检查裂缝、保护层脱层及表面裂缝深度。可与回弹联合。",
-      "en": [
-        "For concrete structures • Technical specification detecting strength of concrete by ultrasonic-  rebound combined method CECS 02 2005 • Ultrasonic testing of concrete or ultrasonic pulse velocity test on concrete is a non-  destructive test to assess the homogeneity and integrity of concrete. With this ultrasonic  test on concrete, following can be assessed: • Qualitative assessment of strength of  concrete, its gradation in different locations  of structural members and plotting the same. • Any discontinuity in cross section like cracks,  cover concrete delamination etc. • Depth of surface cracks."
-      ],
-      "extra": "",
+      "zh": "超声脉冲速度可用于比较混凝土均匀性，筛查内部异常。",
+      "en": [],
+      "extra": "Ultrasonic pulse velocity helps compare uniformity and locate possible discontinuities.",
       "img": "slides/02-011.jpg"
-    },
-    {
-      "i": 2,
-      "j": 12,
-      "key": "02-012",
-      "title": "钻芯法",
-      "zh": "取样测原位混凝土抗压、劈裂抗拉或抗弯性能。用于低强度、异常损伤或老结构。课件所列方法不适用于喷射混凝土芯样。",
-      "en": [
-        "For concrete structures • Technical specification testing concrete strength with drilled core  CECS 03 88 • This test method provides standardized procedures for obtaining and testing  specimens to determine the compressive, splitting tensile, and flexural strength of  in-place concrete. • Generally, test specimens are obtained when doubt  exists about the in-place concrete quality due  either to low strength test results during  construction or signs of distress in the structure.  Another use of this method is to provide strength  information on older structures. • This test method is not applicable to cores from sh  otcrete"
-      ],
-      "extra": "",
-      "img": "slides/02-012.jpg"
-    },
-    {
-      "i": 2,
-      "j": 13,
-      "key": "02-013",
-      "title": "钢筋定位",
-      "zh": "电磁仪利用钢筋对磁场的影响，直径与保护层厚度需约束其中之一。X 或 γ 射线可定位，后者还可查空洞及直径。课件提示厚度超过12英寸时受限且有辐射风险。",
-      "en": [
-        "For concrete structures • Finding rebars: Technical standard for test of reinforcing steel bar in  concrete JGJ/T 152-2019 • Pachometers, cover meters, rebar locators • Generate magnetic field • Rebars affect magnetic field and are detected • Either size (if cover known) or cover, not both • X-ray and gamma-ray radiography • Emissions help locate rebars • Gamma-rays can find concrete voids, determine  bar size • Not effective for concrete > 12” thick, plus  health hazard"
-      ],
-      "extra": "",
-      "img": "slides/02-013.jpg"
-    },
-    {
-      "i": 2,
-      "j": 14,
-      "key": "02-014",
-      "title": "钢焊缝",
-      "zh": "射线检测常需两侧可达，能发现气孔、夹杂、裂纹与空洞。超声适合单侧可达厚件，对细小线状或面状缺陷有优势。",
-      "en": [
-        "For steel structures • Method for manual ultrasonic testing and classification of testing  method for ferritic steel welds GB/T 11345-1989 • Radiographic testing (RT) makes use of X- rays or gamma rays and usually is suitable for testing welded joints that can be accessed from both sides to detect porosity, inclusions, cracks, and voids in weld interiors • Ultrasonic testing (UT) makes use of mechanical vibrations similar to sound waves but of higher frequency and can be used on ferrous and nonferrous materials and often is suited for testing thicker sections accessible from one side only. In general, it can detect finer linear or planar defects than can RT."
-      ],
-      "extra": "",
-      "img": "slides/02-014.jpg"
-    },
-    {
-      "i": 2,
-      "j": 15,
-      "key": "02-015",
-      "title": "砌体",
-      "zh": "砂浆可用贯入法。扁顶法评估模量、抗压性能，水平灰缝原位抗剪试验为墙体强度评估提供依据。",
-      "en": [
-        "For masonry structures • Technical standard for site testing of engineering GB/T 50315-2000 • Technical specification for testing compressive strength of masonry  mortar by penetration resistance method JGJ/T 136-2001 • Flatjack Method for modulus of elasticity and compressive strength • Masonry bed joint shear strength measured in situ is used to obtain the overall  strength of a masonry shear wall"
-      ],
-      "extra": "",
-      "img": "slides/02-015.jpg"
-    },
-    {
-      "i": 2,
-      "j": 16,
-      "key": "02-016",
-      "title": "电阻率",
-      "zh": "四点法可查树木腐朽与空洞，层析成像给出空间分布。离子和含水率影响显著，温度也有影响。",
-      "en": [
-        "For timber structures • Methods based on resistivity • Four-point electrical resistivity method for the early detection of the presence,  location and extent of wood decay and hollows in living acacia trees： • Electrical resistivity tomography: a method to determine the spatial distribution of  electric resistivity non-destructively in trees, results mainly correlate with ion and  moisture content of the wood and to a lesser degree, wood temperature."
-      ],
-      "extra": "",
-      "img": "slides/02-016.jpg"
-    },
-    {
-      "i": 2,
-      "j": 17,
-      "key": "02-017",
-      "title": "波动与成像",
-      "zh": "沿树周敲击测声脉冲传播速度。CT 综合多角度 X 线得到断面，MRI 可无创获取三维内部图像。",
-      "en": [
-        "For timber structures • Methods based on sound/stress/radiation wave • ArborSonic Tomography measures the speed at which a sonic pulse travels through a  tree from various points. The sonic pulse is generated by contact with pins with a  digital hammer, around the tree’s circumference. • A computerized tomography (CT) scan combines a series of X-ray images taken from  different angles around wood and create cross-sectional images • MRI, a non-invasive imaging technology that produces three dimensional detailed  anatomical images"
-      ],
-      "extra": "",
-      "img": "slides/02-017.jpg"
     },
     {
       "i": 2,
       "j": 18,
       "key": "02-018",
       "title": "阻力微钻",
-      "zh": "沿钻进路径记录阻力变化，辅助识别腐朽、空洞、裂缝及年轮，属于局部微损检测。",
-      "en": [
-        "For timber structures • Methods based on mechanical properties • The resistograph is an instrument that detects decay and cavities in trees and timber.  Through resistograph technology, an arborist is able to detect wood decay, stages of  rot, hollow areas, cracks and ring structure. The resistograph is an ideal device for  estimating tree stability and longevity. The resistograph is based on a drilling  resistance measuring method developed by Frank Rinn in Heidelberg, Germany."
-      ],
-      "extra": "",
+      "zh": "沿钻进路径的阻力变化可提示局部腐朽或空洞。",
+      "en": [],
+      "extra": "A drop in drilling resistance may indicate decay or a void.",
       "img": "slides/02-018.jpg"
-    },
-    {
-      "i": 2,
-      "j": 19,
-      "key": "02-019",
-      "title": "基桩",
-      "zh": "水平加载可用一根桩与其他桩相互顶推，桩身回波测试便于快速普查大量深基础。",
-      "en": [
-        "For foundation piles • Technical code for testing of building foundation piles JGJ 106-2003 • There are several forms of the lateral load test, but the most common and  convenient is that which involves the jacking of one pile against one or more other  piles. • The Pile Echo Tester permits assessment of a large number of deep foundations quic  kly and accurately, and the majority of sites can be tested in a single day."
-      ],
-      "extra": "",
-      "img": "slides/02-019.jpg"
-    },
-    {
-      "i": 2,
-      "j": 20,
-      "key": "02-020",
-      "title": "目标可靠指标 β",
-      "zh": "取决于目标使用期、失效后果和社会经济因素。课件举例 β 为3.7、3.2时年失效概率分别为2.0×10⁻⁶、1.37×10⁻⁵，需注明基准期。",
-      "en": [],
-      "extra": "The target reliability index depends on the service period, the consequences of failure and socioeconomic factors. State the reference period when quoting a failure probability.",
-      "img": "slides/02-020.jpg"
-    },
-    {
-      "i": 2,
-      "j": 21,
-      "key": "02-021",
-      "title": "指标选取",
-      "zh": "课件列国内2.7、3.2、3.7、4.2。ISO 表按正常使用可逆性、疲劳可检性及极限后果区分，后者10年基准期对应2.3至4.3。",
-      "en": [],
-      "extra": "The lecture gives target indices of 2.7, 3.2, 3.7 and 4.2. The ISO table distinguishes reversible serviceability problems, fatigue detectability and failure consequences. Compare values over the same reference period.",
-      "img": "slides/02-021.jpg"
-    },
-    {
-      "i": 2,
-      "j": 22,
-      "key": "02-022",
-      "title": "作用调整",
-      "zh": "最大活荷载分布随使用期改变。泊松假定下地震烈度超越概率 P=1−exp(−λT)，固定概率时联立年发生率、使用期和重现期求烈度。",
-      "en": [],
-      "extra": "The maximum live load depends on the service period. Under the Poisson model, the probability of exceeding a given seismic intensity is 1 − exp(−λT). It increases with the exposure time at a fixed annual rate.",
-      "img": "slides/02-022.jpg"
-    },
-    {
-      "i": 2,
-      "j": 23,
-      "key": "02-023",
-      "title": "使用期对照表",
-      "zh": "表2为设防烈度，表3为水平地震影响系数最大值。例如8度基准行从20年7.36变为50年8.00，频遇系数从0.109变为0.160。",
-      "en": [],
-      "extra": "For the intensity-eight example, increasing the target period from 20 to 50 years raises the adjusted intensity from 7.36 to 8.00 and the frequent-earthquake coefficient from 0.109 to 0.160.",
-      "img": "slides/02-023.jpg"
-    },
-    {
-      "i": 2,
-      "j": 24,
-      "key": "02-024",
-      "title": "既有构件抗力",
-      "zh": "该模型假定实测材料与几何的不确定性可忽略，重点考虑计算模式误差 Ω。木材顺纹剪切的均值系数0.97、变异系数0.08。",
-      "en": [],
-      "extra": "This model treats measured material and geometric properties as known. The remaining uncertainty comes mainly from the resistance model. For shear parallel to the grain, the mean model factor is 0.97 and its coefficient of variation is 0.08.",
-      "img": "slides/02-024.jpg"
-    },
-    {
-      "i": 2,
-      "j": 25,
-      "key": "02-025",
-      "title": "验证荷载",
-      "zh": "已承受试验荷载可截去抗力分布低端。已知服役史也可用于更新抗力分布，需留意后续劣化。",
-      "en": [
-        "Resistance of members of existing structures • Assume that the member resistance of existing structures follows the  truncated distribution, then after the proof load QPL，the probability  distribution function of the resistance can be expressed as • The service history can be used as a proof that the member resistance is  larger than the maximum load effect ever applied onto the member, thus  the probability distribution function of the resistance at appraisal can be  expressed as"
-      ],
-      "extra": "",
-      "img": "slides/02-025.jpg"
-    },
-    {
-      "i": 2,
-      "j": 26,
-      "key": "02-026",
-      "title": "时变抗力",
-      "zh": "环境作用使 R(t) 成为随机过程。课件指出尚难用一个合适的统一模型描述。",
-      "en": [
-        "Resistance of members of existing structures • Due to the complexity of the environmental actions, the member  resistance R(t) of existing structures is time-dependent and random in  nature, i.e., R(t) is a random process • So far there has not been a appropriate model to describe the random  process R(t)"
-      ],
-      "extra": "",
-      "img": "slides/02-026.jpg"
-    },
-    {
-      "i": 2,
-      "j": 27,
-      "key": "02-027",
-      "title": "分项系数校准",
-      "zh": "给定使用期、目标 β、荷载效应统计量与抗力变异系数，在极限状态 R*−S*=0 上用设计点法确定目标抗力，最小化误差。",
-      "en": [
-        "Adjustment of load and resistance coefficients • For the dead and live load combination, the problem is how to minimize the error between the reliability index corresponding to the limit state function and the prescribed reliability index • Knowing the target service period, the target reliability index, the mean and standard deviation of the load effect and the coefficient of variation of the resistance, the mean of the resistance can be determined by the design point method with the limit state function  cos"
-      ],
-      "extra": "",
-      "img": "slides/02-027.jpg"
-    },
-    {
-      "i": 2,
-      "j": 28,
-      "key": "02-028",
-      "title": "最小二乘法",
-      "zh": "先由统计参数得目标值，再在给定恒、活载系数下求抗力系数。表列木构轴压和弯曲随年限的取值及取均值1.139后的 β。",
-      "en": [],
-      "extra": "For given load factors, fit the resistance factor to the target values by least squares. Check how the average factor of 1.139 changes the reliability index in compression and bending.",
-      "img": "slides/02-028.jpg"
-    },
-    {
-      "i": 2,
-      "j": 29,
-      "key": "02-029",
-      "title": "同向作用",
-      "zh": "比较恒载与活载系数组合的相对误差，本算例最小误差组合为1.0和1.3。",
-      "en": [
-        "Adjustment of load and resistance coefficients • Obtain the error corresponding to different combinations of γG and γQ  and choose the set that leads to the minimum error (γG =1.0，γQ =1.3 ）  T=10 year T=20 year T=30 year  T=40 year T=50 year T=60 year"
-      ],
-      "extra": "",
-      "img": "slides/02-029.jpg"
-    },
-    {
-      "i": 2,
-      "j": 30,
-      "key": "02-030",
-      "title": "反向作用",
-      "zh": "恒载抵消部分活载，照搬同向系数可能高估可靠性。本分析建议0.6和1.3。",
-      "en": [
-        "Adjustment of load and resistance coefficients • When the effects of the permanent load and the live load are of  opposite signs, those of the permanent load will counteract those of  the live load, and the structural reliability will be insufficient if the  same load coefficients (for when the effects are of the same sign) are  used • Based on analysis results, it is recommended that γG =0.6，γQ =1.3"
-      ],
-      "extra": "",
-      "img": "slides/02-030.jpg"
-    },
-    {
-      "i": 2,
-      "j": 31,
-      "key": "02-031",
-      "title": "构件安全分级",
-      "zh": "aᵤ 达标，bᵤ 略低但可不处置，cᵤ 应处置，dᵤ 危险需立即处置。原页 bᵤ、cᵤ 不等式重复，分界对照下页表6。",
-      "en": [],
-      "extra": "Grade aᵤ meets the requirement. Grade bᵤ falls slightly short but may need no action. Grade cᵤ requires intervention and grade dᵤ calls for immediate action. Check Table 6 on the next page for the boundaries.",
-      "img": "slides/02-031.jpg"
-    },
-    {
-      "i": 2,
-      "j": 32,
-      "key": "02-032",
-      "title": "分界系数",
-      "zh": "可靠度分析给出 a、b。表6未调整分界由高到低为1.00、0.96、0.92，括号内协调值为1.00、0.95、0.90。答题说明所用版本。",
-      "en": [],
-      "extra": "The original thresholds are 1.00, 0.96 and 0.92. The adjusted thresholds in parentheses are 1.00, 0.95 and 0.90. State which set you use.",
-      "img": "slides/02-032.jpg"
     },
     {
       "i": 2,
       "j": 33,
       "key": "02-033",
       "title": "层次分析法 AHP",
-      "zh": "将多准则判断分层，两两比较因素对目标的相对影响形成判断矩阵，再把局部权重换算成系统权重。",
+      "zh": "层次分析法将目标分层，通过两两比较确定各因素的权重。",
       "en": [],
-      "extra": "The analytic hierarchy process breaks the decision into levels. Compare factors in pairs, derive local weights and combine them to obtain system weights.",
+      "extra": "The analytic hierarchy process ranks factors by comparing them in pairs at each level.",
       "img": "slides/02-033.jpg"
-    },
-    {
-      "i": 2,
-      "j": 34,
-      "key": "02-034",
-      "title": "确定权重",
-      "zh": "按构件位置及荷载分布、楼层位置建矩阵，用1、3、5、7、9表示影响从相同到极强。最大特征值对应向量归一化后给出权重。",
-      "en": [],
-      "extra": "Compare the influence of members and storeys using the scale from 1 to 9. The normalised principal eigenvector gives the weights.",
-      "img": "slides/02-034.jpg"
-    },
-    {
-      "i": 2,
-      "j": 35,
-      "key": "02-035",
-      "title": "一致性",
-      "zh": "按本页统计量和临界值检验。若不通过，调整偏差最大的判断及其倒数项，迭代复核。",
-      "en": [
-        "AHP for reliability assessment of structures • Since the judging matrix is objective, it is often not consistent  Need to satisfy  Order of judging  matrix n 2 3 4 5 6 7 • If not consistent，need to adjust the most deviated item aij and the  corresponding cij and cji 。 if aij>1，and if cij >1 then cij  *= cij-1；otherwise cij *= cij/(cij+1)；  if aij\u003c1，and if cij >1 then cij  *= cij+1；otherwise cij *= cij/(1- cij)；  Let cji  * =1/cij *；repeat until C* becomes consistent"
-      ],
-      "extra": "",
-      "img": "slides/02-035.jpg"
-    },
-    {
-      "i": 2,
-      "j": 36,
-      "key": "02-036",
-      "title": "系统评级",
-      "zh": "各层局部权重与楼层权重相乘，再按构件等级求和得到 Γ。表中最差安全等级构件权重和超过0.05时为 DU，使用性另评。",
-      "en": [
-        "Appraisal methods • Once the weighting factor of all members are determined, define Γₖ  as the sum of the weighting factors belong to each Hierarchy level  where ω_bk is the weighting factor of level k with respect to the system,  and ω_ck is the member weighting factors with respect to level k, and n_k is  the number of members with the reliability level of k  AHP for reliability assessment of structures  Safety grade Serviceability grade  Grade Criteria Grade Criteria"
-      ],
-      "extra": "The system rating depends on the total weight assigned to each member grade. The order of the checks in the table matters.",
-      "img": "slides/02-036.jpg"
     },
     {
       "i": 2,
       "j": 37,
       "key": "02-037",
       "title": "腐朽",
-      "zh": "真菌分解潮湿木材。课件强调纤维饱和点以上的高湿条件和约5–6的 pH，图示柱根和桁架下弦。",
-      "en": [
-        "Damages and causes • Decay (rotten wood):fungus digest moist wood, causing it to rot, Excessive  moisture above the Fiber Saturation Point in wood is required for fungal  colonization and proliferation, and pH-value (5-6) (acidity or basicity)  Foundation columns Wood decay Truss bottom chord"
-      ],
-      "extra": "",
+      "zh": "真菌可使长期潮湿的木材腐朽。检查时先查水源。",
+      "en": [],
+      "extra": "Persistent moisture encourages fungal decay. Trace the source of water.",
       "img": "slides/02-037.jpg"
     },
     {
@@ -2395,11 +1569,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 38,
       "key": "02-038",
       "title": "虫害",
-      "zh": "适宜环境下白蚁、甲虫等蛀食木材，检查门窗、柱和楼面梁。",
-      "en": [
-        "Damages and causes • Insect attack: pest feed on timber as in a circle of decomposing dead  wood and recycling nutrition back into living trees, needs correct  environment  Windows and columns Termite &  beetle Wood attacked by insect Floor beams"
-      ],
-      "extra": "",
+      "zh": "白蚁、甲虫等会蛀蚀木构件，注意内部损伤。",
+      "en": [],
+      "extra": "Termites and beetles can damage timber below the visible surface.",
       "img": "slides/02-038.jpg"
     },
     {
@@ -2407,11 +1579,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 39,
       "key": "02-039",
       "title": "劈裂与干缩裂缝",
-      "zh": "环境变化或应力使木纹分离，常见梁柱纵向裂缝。",
-      "en": [
-        "Damages and causes • Splits and checks: ruptures or separations in wood grain, caused by  environment changes and/or stresses  Longitudinal cracks in beams cracks in columns"
-      ],
-      "extra": "",
+      "zh": "辨认沿木纹出现的劈裂和干缩裂缝。",
+      "en": [],
+      "extra": "Look for splits and drying checks running along the grain.",
       "img": "slides/02-039.jpg"
     },
     {
@@ -2419,35 +1589,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 40,
       "key": "02-040",
       "title": "鉴定内容",
-      "zh": "整体性、连接功能、损伤、挠度与倾斜，以及抗力能否满足荷载效应。",
-      "en": [
-        "Inspection and appraisal • Structural integrity • Connection functionality • Damage • Deflection and inclination • Resistance vs load effects • ……"
-      ],
-      "extra": "",
+      "zh": "从整体倾斜、构件挠度和连接功能三个角度检查。",
+      "en": [],
+      "extra": "Check overall inclination, member deflection and the condition of joints.",
       "img": "slides/02-040.jpg"
-    },
-    {
-      "i": 2,
-      "j": 41,
-      "key": "02-041",
-      "title": "保护原则",
-      "zh": "保持文物原状，便于将来拆除或改进，新旧可识别，尽量少干预并保持原传力路径和应力分布。",
-      "en": [
-        "Principles of rehabilitation and strengthening • Undisturbed cultural relics: not changing the original state of the buildings • Reversibility: should be easy to dismantle for use of more advanced technology  and more innovative materials • Recognition: preserve the difference as to maintain the historical authenticity of  the ancient buildings • Least intervention: does not change the force transferring path and stress  distribution status • More…"
-      ],
-      "extra": "",
-      "img": "slides/02-041.jpg"
     },
     {
       "i": 2,
       "j": 42,
       "key": "02-042",
       "title": "腐木置换",
-      "zh": "剔换腐朽部分，用胶或金属件连接新旧木料。虫蛀需先治理虫害。",
-      "en": [
-        "Replacement of rotten wood • Decay (rotten wood): replace rotten wood, using adhesive or metal  connectors (new to old wood connections) • Insect pest attack: kill pests, replace wood  Methods of rehabilitation and strengthening"
-      ],
-      "extra": "",
+      "zh": "先处理水源和虫害，再局部置换腐朽木材。",
+      "en": [],
+      "extra": "Control moisture and pests before replacing decayed wood.",
       "img": "slides/02-042.jpg"
     },
     {
@@ -2455,11 +1609,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 43,
       "key": "02-043",
       "title": "小裂缝填补",
-      "zh": "课件示例为宽度小于30 mm的裂缝，可用树脂砂浆或注胶。该填补不计力学性能提高。",
-      "en": [
-        "Filling small splits and checks: • Cracks less than 30 mm wide • No improvement of the mechanical properties  Resin added mortar Resin injection  Resin injection  Methods of rehabilitation and strengthening"
-      ],
-      "extra": "",
+      "zh": "图示填缝改善外观，课件不计其承载力贡献。",
+      "en": [],
+      "extra": "The filling shown here closes the gap without a credited increase in capacity.",
       "img": "slides/02-043.jpg"
     },
     {
@@ -2467,11 +1619,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 44,
       "key": "02-044",
       "title": "纤维增强复合材料 FRP",
-      "zh": "强度高、黏结好。筋和板较适合新构件，纤维布包裹以约束提高强度。",
-      "en": [
-        "Fiber reinforced polymer products: high strength and good  bonding • FRP rods and plates: more suitable for new members • FRP cloth wrapping wood: improve strength by confinement  Self-tapping screws"
-      ],
-      "extra": "",
+      "zh": "FRP 布包裹木柱提供约束，注意黏结界面。",
+      "en": [],
+      "extra": "FRP wrapping confines a timber column. Check the bond at the interface.",
       "img": "slides/02-044.jpg"
     },
     {
@@ -2489,11 +1639,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 47,
       "key": "02-047",
       "title": "两种作用",
-      "zh": "被动加固限制裂缝扩展，主动加固让螺钉分担木材荷载。",
-      "en": [
-        "Self-tapping long threaded screws: biting action with  wood • Restraining crack propagation: passive reinforcement • Sharing loads from wood: active reinforcement"
-      ],
-      "extra": "",
+      "zh": "跨缝螺钉能抑制裂缝发展，也可分担荷载。",
+      "en": [],
+      "extra": "Screws can restrain crack growth and share load across a split.",
       "img": "slides/02-047.jpg"
     },
     {
@@ -2501,11 +1649,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 48,
       "key": "02-048",
       "title": "植入胶合杆",
-      "zh": "多用于新构件，可形成新的传力路径，但需注意与木材的相容性不足。",
-      "en": [
-        "Glued-in rods: mostly used for new members • Innovative load path, weak compatibility with wood"
-      ],
-      "extra": "",
+      "zh": "植入胶合杆可建立新的传力路径，较适用于新木构件。",
+      "en": [],
+      "extra": "Glued-in rods provide a load path and are often more suitable for new timber members.",
       "img": "slides/02-048.jpg"
     },
     {
@@ -2513,11 +1659,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 49,
       "key": "02-049",
       "title": "后张法",
-      "zh": "用于梁、框架和节点，增强整体性与自复位能力。",
-      "en": [
-        "Post-tensioning • Used for beam, frames, and joints • Increase structural integrity, self-centering capacity"
-      ],
-      "extra": "",
+      "zh": "后张预应力改善框架整体性和自复位能力。",
+      "en": [],
+      "extra": "Post-tensioning can improve frame integrity and self-centring.",
       "img": "slides/02-049.jpg"
     },
     {
@@ -2525,238 +1669,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 50,
       "key": "02-050",
       "title": "纳米涂层",
-      "zh": "防水、抗紫外线、抗生物侵蚀及提升耐火性能。",
-      "en": [
-        "Nano structured material: coating • Water proofing, UV protection, biotic decay, fire resistance"
-      ],
-      "extra": "",
+      "zh": "纳米涂层用于表面防护，浸渍则使材料进入木材内部。",
+      "en": [],
+      "extra": "Coatings protect the surface, while impregnation carries protective material into timber.",
       "img": "slides/02-050.jpg"
-    },
-    {
-      "i": 2,
-      "j": 51,
-      "key": "02-051",
-      "title": "纳米浸渍",
-      "zh": "颗粒进入木材内部，图示需关注颗粒团聚。",
-      "en": [
-        "Nano structured material: impregnation • Nano-particle in wood  agglomeration"
-      ],
-      "extra": "",
-      "img": "slides/02-051.jpg"
-    },
-    {
-      "i": 2,
-      "j": 52,
-      "key": "02-052",
-      "title": "开裂木柱包裹",
-      "zh": "屈曲案例报告 FRP 恢复了20%的承载力，不宜推广为固定比例。",
-      "en": [
-        "FRP retrofitting cracked wood columns : buckling • Splits and checks: cracked columns, 20% capacity recovered  FRP wrapping"
-      ],
-      "extra": "",
-      "img": "slides/02-052.jpg"
-    },
-    {
-      "i": 2,
-      "j": 53,
-      "key": "02-053",
-      "title": "足尺柱试验",
-      "zh": "花旗松柱200×200×1800 mm，螺钉长200 mm。比较完好、开裂、螺钉加固与 FRP 包裹组。",
-      "en": [
-        "STS retrofitting cracked wood columns : buckling • Full scale specimens • Douglas fir: 200×200×1800 mm3 • ASSY plus vg screw: 200 mm • FRP sheets: 100 ×0.11 mm2  FRP wrapping  1800  150  200  250 100  100  66  6  a. Intact b. Cracked c. Screwed d. FRPed  a. Intact  b. Cracked  c. Screwed  d. FRPed"
-      ],
-      "extra": "",
-      "img": "slides/02-053.jpg"
-    },
-    {
-      "i": 2,
-      "j": 54,
-      "key": "02-054",
-      "title": "柱破坏对比",
-      "zh": "另见填缝组。该试验中 STS 可恢复全部承载力。",
-      "en": [
-        "STS retrofitting cracked wood columns : buckling • Failure modes (STS can recover all the capacity)  FRP wrapping  Intact Cracked STS retrofitted only Crack filled FRPed"
-      ],
-      "extra": "",
-      "img": "slides/02-054.jpg"
-    },
-    {
-      "i": 2,
-      "j": 55,
-      "key": "02-055",
-      "title": "开裂梁抗剪",
-      "zh": "液压作动器经分配梁加载，课件报告该组螺钉可恢复原承载力。",
-      "en": [
-        "STS retrofitting cracked beams: shear • Failure modes (STS can recover all the capacity)  FRP wrapping Hydraulic actuator Load distributor  Beam specimen"
-      ],
-      "extra": "",
-      "img": "slides/02-055.jpg"
-    },
-    {
-      "i": 2,
-      "j": 56,
-      "key": "02-056",
-      "title": "布钉方式",
-      "zh": "比较三种间距、方向及组合，查看锯缝与45°斜钉的关系。",
-      "en": [
-        "STS retrofitting cracked beams: shear • Screw patterns  FRP wrapping  100 600 c=2400 600 100  200 d  P Saw kerf  200 100 300 150 185 185 Screw pattern ①  Screw pattern ③  Screw pattern ②  Self-tapping screws  45 °"
-      ],
-      "extra": "",
-      "img": "slides/02-056.jpg"
-    },
-    {
-      "i": 2,
-      "j": 57,
-      "key": "02-057",
-      "title": "梁加固效果",
-      "zh": "用破坏照片和以 L1 组平均值归一化的柱状图，对比未加固、不同布钉及组合方案。",
-      "en": [
-        "STS retrofitting cracked beams: shear • Failure modes • Retrofitting effect  FRP wrapping (a)  Fraction of βavg,L1  Specimen Group No.  Unretrofitted  Retrofit  Retrofit ③  Retrofit ①  Retrofit ② Retrofit ①+③ (a)  Retrofit ② Retrofit ①+③"
-      ],
-      "extra": "",
-      "img": "slides/02-057.jpg"
-    },
-    {
-      "i": 2,
-      "j": 58,
-      "key": "02-058",
-      "title": "受损框架",
-      "zh": "加固前先辨认梁柱框架的已有损伤。",
-      "en": [
-        "STS retrofitting damaged beam-column frames: shear • Existing damages  FRP wrapping"
-      ],
-      "extra": "",
-      "img": "slides/02-058.jpg"
-    },
-    {
-      "i": 2,
-      "j": 59,
-      "key": "02-059",
-      "title": "框架恢复率",
-      "zh": "螺钉加固后，空框架、带窗填充、全填充分别恢复至各自损伤前的50%、86%、125%。",
-      "en": [
-        "STS retrofitting damaged beam-column frames: shear • Retrofitting plane • Recovered to 50%, 86% and 125% of the bare, infilled-with-window and fully infilled frames, respectively, before damaged  FRP wrapping"
-      ],
-      "extra": "",
-      "img": "slides/02-059.jpg"
-    },
-    {
-      "i": 2,
-      "j": 60,
-      "key": "02-060",
-      "title": "木支撑加固",
-      "zh": "砌体填充木框架试件细部。",
-      "en": [
-        "Wood bracing strengthening masonry infilled timber  frames • Specimen details  FRP wrapping"
-      ],
-      "extra": "",
-      "img": "slides/02-060.jpg"
-    },
-    {
-      "i": 2,
-      "j": 61,
-      "key": "02-061",
-      "title": "试件对比",
-      "zh": "F1 空框、F2/F1R 填墙，F3–F5 对比整跨交叉撑、折线撑和分层交叉撑。",
-      "en": [
-        "Wood bracing strengthening masonry infilled timber  frames • Specimen details  FRP wrapping  F2/F1R F3 F1 F4 F5"
-      ],
-      "extra": "",
-      "img": "slides/02-061.jpg"
-    },
-    {
-      "i": 2,
-      "j": 62,
-      "key": "02-062",
-      "title": "典型损伤",
-      "zh": "对照节点与墙体照片和裂缝图，比较无撑墙与不同支撑布置。",
-      "en": [
-        "Wood bracing strengthening masonry infilled timber  frames • Typical damages  FRP wrapping  (a) (b)  (a) (c)  (b)  (a)  (b) (c)"
-      ],
-      "extra": "",
-      "img": "slides/02-062.jpg"
-    },
-    {
-      "i": 2,
-      "j": 63,
-      "key": "02-063",
-      "title": "F5 与 F6",
-      "zh": "观察分层交叉撑附近损伤以及另一墙体下部破损分布。",
-      "en": [
-        "Wood bracing strengthening masonry infilled timber  frames • Typical damages  FRP wrapping  (a) (b)  (c)  (a)  (b)  F5 F6"
-      ],
-      "extra": "",
-      "img": "slides/02-063.jpg"
-    },
-    {
-      "i": 2,
-      "j": 64,
-      "key": "02-064",
-      "title": "滞回比较",
-      "zh": "各框架主循环和后续循环的水平荷载–位移曲线，先核对纵轴量程再比较承载力与耗能。",
-      "en": [
-        "Wood bracing strengthening masonry infilled timber  frames  Applied load (kN)  Lateral displacement (mm)  Primary cycles Trailing cycles  Frame F1  Laterial displacement (mm)  primary cycles Trailing cycles  Frame F2  Primary cycles Trialing cycles  Frame F3  Frame F4  Primary cycles Trailing cycles Frame F5  Primary… Trailing…  Frame F1R"
-      ],
-      "extra": "",
-      "img": "slides/02-064.jpg"
-    },
-    {
-      "i": 2,
-      "j": 65,
-      "key": "02-065",
-      "title": "支撑受力",
-      "zh": "在40和100 mm 位移幅值下比较支撑轴力与侧移的关系，注意受拉和受压差异。",
-      "en": [
-        "Wood bracing strengthening masonry infilled timber  frames"
-      ],
-      "extra": "",
-      "img": "slides/02-065.jpg"
-    },
-    {
-      "i": 3,
-      "j": 1,
-      "key": "03-001",
-      "title": "砌体建造与修缮流程",
-      "zh": "吉萨金字塔展示干砌，帕特农神庙展示围柱式。历史砌体保留建造技术与文化信息。修缮依次经过调查、评估、设计和实施。",
-      "en": [],
-      "extra": "Historic masonry records how people built. The Great Pyramid illustrates dry masonry and the Parthenon illustrates a peristyle. For intervention, investigate the structure, assess it, design the work and then carry it out.",
-      "img": "slides/03-001.jpg"
-    },
-    {
-      "i": 3,
-      "j": 2,
-      "key": "03-002",
-      "title": "世界与中国实例",
-      "zh": "罗马斗兽场用连续拱，万神殿穹顶直径与高度均约43.3 m，巴黎圣母院用飞扶壁。长城用土墙或砖墙防御，西安大雁塔藏经，北京卢沟桥为多跨连拱桥。",
-      "en": [],
-      "extra": "Compare the repeated arches of the Colosseum and Lugou Bridge, the dome of the Pantheon and the flying buttresses of Notre-Dame. Other examples include the earth and brick walls of the Great Wall and the brick tower of the Giant Wild Goose Pagoda.",
-      "img": "slides/03-002.jpg"
-    },
-    {
-      "i": 3,
-      "j": 3,
-      "key": "03-003",
-      "title": "历史价值与风险",
-      "zh": "广东开平碉楼具防御功能，南京无梁殿采用筒拱。对照各地传统民宅、上海协和礼拜堂及英国领事馆修缮前后、校园建筑，继而观察震损。",
-      "en": [
-        "Trace of Chinese history • Watchtower  KaiPing,Guangdong  Castles Construction  Built：AD 1923  Length: 10 m  9 Storey • Battlefield in Second War",
-        "Trace of Chinese history • Beamless hall  NanJing,JiangSu  Barrel arch  Built：AD 1381  Span: 11.5 m  Height: 14 m  Background • Memorial hall of Second Sino-Japanese War",
-        "Traditional House in China  Different architectural style",
-        "Before retrofitting  After retrofitting  Union Church  British Consulate  Historical Buildings in Shanghai",
-        "Typical Structures in Campus  We should protect them",
-        "Damaged in Earthquakes"
-      ],
-      "extra": "",
-      "img": "slides/03-003.jpg"
     },
     {
       "i": 3,
       "j": 4,
       "key": "03-004",
       "title": "灾害与劣化",
-      "zh": "洪水和风害之外，潮气可伴随室内渗斑、霉菌、表面剥落、涂层起泡、砂浆粉化与盐析泛白。例为原英国领事馆和北京东路91–93号。efflorescence 宜具体译为泛盐。",
+      "zh": "潮气可伴随渗斑、霉菌、剥落、起泡、砂浆粉化和泛盐。",
       "en": [],
-      "extra": "Moisture can cause staining, mould, flaking, blistering and powdery mortar. White salt deposits on the surface are called efflorescence.",
+      "extra": "Moisture can cause staining, mould, flaking, blistering, powdery mortar and surface salt deposits.",
       "img": "slides/03-004.jpg"
     },
     {
@@ -2764,20 +1689,10 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 5,
       "key": "03-005",
       "title": "为什么修与加固",
-      "zh": "大雁塔可见潮湿与渗斑。开裂可能来自收缩、温度变形、基础沉降或受力。可靠性涉及正常使用与抗力，目标包括安全、耐久延寿和性能提升。业主提出需求，检测方调查评估，设计院拟方案，施工方实施。",
+      "zh": "收缩、温度变形、沉降或荷载都可能引起开裂。",
       "en": [],
-      "extra": "Cracking can result from shrinkage, temperature changes, settlement or load. Check both serviceability and resistance. The investigation guides the choice between repair and strengthening.",
+      "extra": "Cracking can result from shrinkage, temperature changes, settlement or loading.",
       "img": "slides/03-005.jpg"
-    },
-    {
-      "i": 4,
-      "j": 1,
-      "key": "04-001",
-      "title": "无筋砌体 URM",
-      "zh": "无筋砌体由砖等块材与砂浆组成。先辨认组砌方式，再通过检测确定性能，分析受力并选择修复方法。",
-      "en": [],
-      "extra": "Unreinforced masonry (URM) combines units and mortar. Identify the bond pattern, inspect the structure, determine its properties and analyse its performance before choosing a repair.",
-      "img": "slides/04-001.jpg"
     },
     {
       "i": 4,
@@ -2794,9 +1709,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 3,
       "key": "04-003",
       "title": "边界改变破坏",
-      "zh": "顶部约束、墙间接头、楼板支承方向影响破坏。墙板界面开裂和楼板滑移可能导致倒塌。三种模型图示1.5g、1.6g、超过1.8g。区分面内抗剪与面外抗弯，以及垂直或平行灰缝的弯拉强度。",
+      "zh": "墙顶约束、墙间连接和楼板支承影响面内剪切与面外弯曲破坏。",
       "en": [],
-      "extra": "Top restraint, wall junctions and floor support affect the failure mode. Cracking at the floor–wall interface and slab sliding may lead to collapse. Distinguish in-plane shear from out-of-plane bending, and specify the direction of tension relative to the bed joints.",
+      "extra": "Top restraint, wall junctions and floor support influence in-plane shear and out-of-plane bending failures.",
       "img": "slides/04-003.jpg"
     },
     {
@@ -2814,46 +1729,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 5,
       "key": "04-005",
       "title": "现场分项测试",
-      "zh": "原位单剪、双剪测抗剪。回弹法靠冲击回弹测砖或砂浆，贯入法由钢针贯入深度推断砂浆强度。历史材料包括烧结青砖、红砖和石材。",
-      "en": [
-        "Single Shear Test in-site  Field Test • Shear Strength  Jack Sensor  Concrete Block  Brick  Bed joint",
-        "Double Shear Test in-site  Field Test • Shear Strength • Hand pump",
-        "Rebound test for brick strength  Field Test • Push Impact  Spring Back",
-        "Field Test • Mortar Strength  Rebound test for Mortar strength",
-        "Penetration Test  Field Test • Mortar Strength  Steel pin  Displacement meter  Nail Gun",
-        "Brick used in URM structures  (2) Stone  (1) Fired Clay Brick Gray brick  Red brick"
-      ],
-      "extra": "",
+      "zh": "回弹值需校准。贯入法根据针的贯入深度推定砂浆强度。",
+      "en": [],
+      "extra": "Calibrate rebound readings. Penetration depth gives an indirect estimate of mortar strength.",
       "img": "slides/04-005.jpg"
-    },
-    {
-      "i": 4,
-      "j": 6,
-      "key": "04-006",
-      "title": "传统材料与适用性",
-      "zh": "水泥、混合、干混砂浆及传统灰浆配方不同，后者可含黏土、石灰、草、糖、糯米或贝壳。空斗墙和灰泥不能直接套现代标定。Andrews & George 楼内青砖、外红砖，回弹均值8.35和12.72 MPa。页上写高40%，与所列均值直接相除不吻合。",
-      "en": [],
-      "extra": "Traditional mortars may contain clay, lime, straw or sticky rice. Modern calibration curves may not apply. The mean rebound strengths were 8.35 and 12.72 MPa for grey and red bricks. Check the stated percentage against these values.",
-      "img": "slides/04-006.jpg"
-    },
-    {
-      "i": 4,
-      "j": 7,
-      "key": "04-007",
-      "title": "交叉验证",
-      "zh": "青、红砖实验室抗压6.1、9.1 MPa，回弹高约37%–40%，需校准。青砖墙原位0.95 MPa，青、红砖短柱0.986、1.081 MPa，开裂荷载约极限的30%–40%。红砖柱模量较高、变形能力低。原位与室内轴压曲线接近。砂浆贯入推值1.1、4.3 MPa，关注灰缝宽度与含水率。",
-      "en": [],
-      "extra": "Rebound estimates exceeded laboratory brick strengths by about 37–40%. Calibrate the estimates against compression tests. Masonry prisms cracked at about 30–40% of peak load. Joint width and moisture affect mortar penetration tests.",
-      "img": "slides/04-007.jpg"
     },
     {
       "i": 4,
       "j": 8,
       "key": "04-008",
       "title": "砌体抗剪与灰缝弯拉",
-      "zh": "青、红砖墙直接抗剪均值0.009、0.025 MPa。青砖方墙对角受压平均承载16.5 kN，呈阶梯裂缝。本页换算 fᵥ≈0.704P/A，结果较接近由砌体抗压与砖强度推算的值。空斗墙贯入选水平缝、回弹选平砖。原题问楼板与砌体墙间垂直灰缝方向的弯拉强度如何原位测定。",
+      "zh": "区分对角受压下的阶梯形剪切裂缝与报告题要求的灰缝弯拉试验。",
       "en": [],
-      "extra": "Mean direct shear strengths were 0.009 MPa for grey brick walls and 0.025 MPa for red brick walls. Diagonal compression produced a stepped crack along the joints. How would you measure flexural tensile strength normal to the bed joints at a floor–wall junction in situ?",
+      "extra": "Distinguish the stepped shear crack in diagonal compression from the flexural bond test in the assignment.",
       "img": "slides/04-008.jpg"
     },
     {
@@ -2881,59 +1769,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 2,
       "key": "05-002",
       "title": "脱盐、防潮与裂缝",
-      "zh": "湿磨、干磨、砂磨、机械刷洗均可能损伤表面。纤维素和黏土敷贴可吸走水及可溶盐。防潮图示角钢和有机硅溶液。对已停止发展的裂缝，课件列宽度大于5 mm的情形及填补、灌浆、外贴网、置换。填补例为开 U 槽、填环氧砂浆、涂面。",
+      "zh": "敷贴可吸出可溶盐。修复裂缝前先判断其是否稳定。",
       "en": [],
-      "extra": "Abrasive cleaning may damage the surface. Cellulose or clay poultices draw out moisture and soluble salts. Check whether a crack has stabilised before considering filling, grouting, surface reinforcement or local replacement.",
+      "extra": "A poultice draws out soluble salts. Check crack activity before selecting a repair.",
       "img": "slides/05-002.jpg"
-    },
-    {
-      "i": 5,
-      "j": 3,
-      "key": "05-003",
-      "title": "四种处理",
-      "zh": "灌浆例为清理、布嘴（间距200–450 mm）、封缝、灌浆（0.2–0.3 MPa）。分散裂缝可清理后贴钢网或玻纤网再抹面。置换需拆除、清理、补砌并按图设筋。不安全构件可用现浇或喷射钢筋混凝土增大截面。",
-      "en": [
-        "Crack Repairing 【Grout 】  1. Clean 2. Embed valve  Distance:  200~450mm  3. Seal 4. Grout (0.2-0.3MPa)",
-        "Crack Repairing 【Grout 】",
-        "1. Clean • Crack Repairing 【Externally Mesh 】  2. Paste  3. Coat • Steel Mesh • Fiberglass Mesh Dispersed distribution",
-        "1. Remove • Crack Repairing 【Replacement 】  2. Clean  3. Replace  Steel Bar Embed Steel Bar",
-        "Strengthen Object：Unsafe components • Strengthen Method: Enlarging section • Cast in situs • Shotcrete  Strengthen with Reinforced Concrete Layer"
-      ],
-      "extra": "",
-      "img": "slides/05-003.jpg"
-    },
-    {
-      "i": 5,
-      "j": 4,
-      "key": "05-004",
-      "title": "增大截面",
-      "zh": "抗压计算考虑折减和后加层受力滞后，偏压时看组合截面。所示钢筋混凝土层要求厚度大于60 mm、强度等级高于 C20，并重视连接。新开门窗洞可用型钢框补强，验算轴弯与抗剪。",
-      "en": [
-        "Compressive bearing capacity  Reduction factor Lag effection • Strengthen with Reinforced Concrete Layer",
-        "Clay Brick  Column  Concrete Brick material  50～70％Pu • Strengthen with RC Layer  Strengthening effect",
-        "Section under eccentric compression • Strengthen with Reinforced Concrete Layer",
-        "Detail requirement  1. Thickness > 60 mm  2. Concrete Grade > C20  3. Connection • Strengthen with Reinforced Concrete Layer",
-        "Strengthen with Sectional Steel Frame  Em Am  Mm Nm  Ea,As  Ma,Na • Reason：Open a door/windows • Method: Enlarging section  Shear Strengthen",
-        "Strengthen with Sectional Steel Frame"
-      ],
-      "extra": "",
-      "img": "slides/05-004.jpg"
     },
     {
       "i": 5,
       "j": 5,
       "key": "05-005",
       "title": "型钢与抗震",
-      "zh": "图列角钢大于60×60×6 mm、缀板间距小于500 mm以及锚固连接要求。另有外预应力撑杆、扶壁柱。无筋砌体的面内剪切、面外弯曲、连接不良分别对应抗剪、抗弯、构造整体性加固。",
-      "en": [
-        "Detail requirement  1. Angle Steel > 60×60×6 mm  2. Space between tie plate  \u003c 500mm  3. Anchorage and Connection  Strengthen with Steel Frame",
-        "Strengthen with Externally Prestressed Strut",
-        "Adding Counterfort Column",
-        "Failure mechanism of URM structure in earthquake  Shear failure in-plane  Bending failure out-of-plane  Poor connection  Seismic strengthening",
-        "Shear strengthening  Seismic strengthening • Flexural strengthening • Construction strengthening",
-        "Strengthen with Reinforced Concrete Layer  Shear strengthening"
-      ],
-      "extra": "",
+      "zh": "顺墙、垂直墙面和墙体交接处分别检查剪切、弯曲和连接失效。",
+      "en": [],
+      "extra": "Distinguish in-plane shear, out-of-plane bending and connection failure.",
       "img": "slides/05-005.jpg"
     },
     {
@@ -2941,43 +1789,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 6,
       "key": "05-006",
       "title": "抗剪面层",
-      "zh": "钢筋混凝土层由水平筋、竖筋和连接筋协同。也可用钢筋网水泥砂浆、钢丝网聚合物砂浆、纤维网或掺纤维砂浆。课件给出砂浆等级条件、手抹与喷抹及抗压抗剪公式，另示钢丝绳网与聚合物改性水泥砂浆组合。",
+      "zh": "混凝土或钢筋网砂浆面层提高墙体抗剪能力，注意面层与原墙之间的传力。",
       "en": [],
-      "extra": "A reinforced concrete overlay uses horizontal and vertical bars with connectors. Alternatives include steel mesh in cement mortar and fibre-reinforced mortar. Check how the overlay transfers shear to the wall.",
+      "extra": "Concrete or mesh-reinforced mortar overlays can improve shear resistance. Check load transfer to the original wall.",
       "img": "slides/05-006.jpg"
-    },
-    {
-      "i": 5,
-      "j": 7,
-      "key": "05-007",
-      "title": "预应力与 FRP",
-      "zh": "钢丝绳网和砂浆面层分别贡献抗力，要检查锚固。另有预应力及芳纶、玻璃、碳纤维复材。注意材料耐碱耐湿差异。用斜压杆理解面内受力，考虑 CFRP 对抗剪的贡献。",
-      "en": [
-        "Contribution of wire rope and mortar layer  Stainless steel wire ropes  Galvanized steel wire ropes • Strengthen with Wire Rope Mesh-polymer Modified Cement Mortar Layer 【钢丝绳网-水泥砂浆面层】",
-        "Anchorage requirements  Shear Strengthening",
-        "Strengthen with Prestressed Force  Shear Strengthening",
-        "Aramid Fiber Reinforced Polymer • Strengthen with FRP materials  Glass Fiber Reinforced Polymer  Carbon Fiber Reinforced Polymer • Low strength • Not resistant to alkali • Not resistant to Moisture  Ultimate strain 0.015-0.02  Shear Strengthening",
-        "Test of wall strengthened with CFRP  Diagonal struts",
-        "Shear capacity of wall under in-plane loading  Contribution of FRP • Strengthening with FRP  Shear Strengthening"
-      ],
-      "extra": "",
-      "img": "slides/05-007.jpg"
     },
     {
       "i": 5,
       "j": 8,
       "key": "05-008",
       "title": "黏结控制",
-      "zh": "观察 FRP 剥离，比较现场与室内黏结试验及端部锚固。NSM 指近表面嵌贴，将条带嵌入浅槽，研究其在往复面内剪切下的表现。下接纤维网抗弯。",
-      "en": [
-        "Strengthening with FRP  Deboning  Shear Strengthening",
-        "Bond Test • Test in-site • Test in Lab  Shear Strengthening",
-        "Anchorage requirements  Shear Strengthening",
-        "Cyclic in-plane shear behavior of unreinforced masonry wall panels strengthened with NSM FRP strips • NSM • NSM method  Near Surfaced Mounted  Shear Strengthening",
-        "Fiber mesh used in Strengthening",
-        "Flexural Strengthening"
-      ],
-      "extra": "",
+      "zh": "FRP 可能提前剥离，应检查基底与端部锚固。",
+      "en": [],
+      "extra": "Premature debonding can limit FRP performance. Check the substrate and end anchorage.",
       "img": "slides/05-008.jpg"
     },
     {
@@ -2985,15 +1809,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 9,
       "key": "05-009",
       "title": "面外抗弯",
-      "zh": "碳纤维板、碳纤维网、玻纤网和玄武岩纤维网均有示例。辨认砌体破坏、纤维拉拔与界面脱黏。还可见 ECC、BFRP 网格砂浆、钢框和钢筋混凝土层。",
-      "en": [
-        "Flexural strengthening Method  Flexural capacity of wall under out-of-plane loading  Flexural Strengthening",
-        "Strengthening with FRP  Carbon fiber plate Carbon fiber mesh Fiberglass mesh Basalt fiber web  URM specimen break Fiber pull Fiber debond  Flexural Strengthening",
-        "ECC加固  BFRP网格布砂浆面层 • Strengthen with Reinforced Mesh Mortar  Flexural Strengthening",
-        "Strengthen with Steel Frame  Flexural Strengthening",
-        "Flexural Strengthen • Strengthen with Reinforced Concrete Layer"
-      ],
-      "extra": "",
+      "zh": "面外弯曲加固要看受拉面和纤维方向。",
+      "en": [],
+      "extra": "Identify the tension face and fibre direction when discussing out-of-plane bending.",
       "img": "slides/05-009.jpg"
     },
     {
@@ -3001,101 +1819,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 10,
       "key": "05-010",
       "title": "构造加固",
-      "zh": "增设构造柱、圈梁、拉杆。对照无筋砌体倒塌试验、加固墙振动台及面内侧向加载试验。构造柱和圈梁可改善抗震表现。",
-      "en": [
-        "1. Adding Structural Concrete Column • Construction Strengthen  Construction Strengthening  2. Adding Ring Beam  3. Adding Tie Rod  Collapse test of URM structures",
-        "Shake table tests on masonry walls strengthened with mortar-based composites",
-        "Test of URM wall under lateral loadings in-plane  Construction Strengthening",
-        "Failure of Specimens  Construction Strengthening",
-        "Test Results • Seismic performance can be improved by  Structural Concrete Columns and Ring Beam  Construction Strengthening"
-      ],
-      "extra": "",
+      "zh": "构造柱、圈梁与拉杆能增强墙间连接和整体性。",
+      "en": [],
+      "extra": "Tie columns, ring beams and ties help masonry walls act together.",
       "img": "slides/05-010.jpg"
-    },
-    {
-      "i": 5,
-      "j": 11,
-      "key": "05-011",
-      "title": "试验与构造",
-      "zh": "比较加固前后试件、开裂时输入水平和扶壁柱位置细部。圈梁配合扶壁柱可提高整体性和抗震性能，图中倍数只针对相应试件。",
-      "en": [
-        "Seismic test of constructional strengthening  Construction Strengthening",
-        "Test Results • Seismic performance can be improved by  Structural Concrete Columns and Ring Beam  STR  1.6 times 4.7 times  Construction Strengthening",
-        "Shaking table Test  0.4g Crack  0.6g Crack  Construction Strengthening",
-        "Position of Counterfort Columns  Construction Strengthening",
-        "Details of Counterfort Column  Construction Strengthening",
-        "Work with Counterfort Column  improve • Integrality performance • Seismic performance • Adding Ring Beam • Counterfort Column URM wall  Construction Strengthening"
-      ],
-      "extra": "",
-      "img": "slides/05-011.jpg"
-    },
-    {
-      "i": 5,
-      "j": 12,
-      "key": "05-012",
-      "title": "圈梁与拉杆",
-      "zh": "比较圈梁配筋及内外侧布置，辨认花篮螺栓调节的拉杆。空斗墙震害与强度低、整体性差有关，后续研究包括快速加固、填充墙、绑扎带与碳纤维。",
-      "en": [
-        "Reinforcement of Ring Beam  Construction Strengthening",
-        "Position of Ring Beams • Out side • Inner side ？  Construction Strengthening",
-        "Adding Tie Rod  turnbuckle  Construction Strengthening",
-        "Adding Tie Rod  Construction Strengthening",
-        "Structural Strengthen",
-        "Earthquake damage • Low strength • Poor structural integrity • Structural Strengthening of Cavity Wall  快速加固  砖填充墙加固  绑扎带加固  碳纤维加固  Shear test"
-      ],
-      "extra": "",
-      "img": "slides/05-012.jpg"
-    },
-    {
-      "i": 5,
-      "j": 13,
-      "key": "05-013",
-      "title": "空斗墙低周试验",
-      "zh": "1/2 两层模型及25片墙研究显示早期灰缝开裂、脆性阶梯裂缝。高宽比增大，承载力降、极限位移升，剪切转向弯曲。洞口增高，抗剪和耗能降低，整墙剪切可转为墙肢受弯。X 形 CFRP 有效，双侧竖贴尚待研究，含平砖者优于全斗砌。",
-      "en": [],
-      "extra": "The cavity walls showed early cracking along mortar joints. A higher aspect ratio shifted failure from shear towards bending. Taller openings reduced shear resistance and energy dissipation. X-shaped CFRP strips were effective in these tests.",
-      "img": "slides/05-013.jpg"
-    },
-    {
-      "i": 5,
-      "j": 14,
-      "key": "05-014",
-      "title": "低强空斗墙 CFRP 试验",
-      "zh": "对照交叉粘贴、试件制作、加载装置、墙面测点布置和曲线，观察局部破坏与测量位置的对应关系。",
-      "en": [
-        "Experimental Study of Low Strength Cavity Walls Strengthened with CFRP"
-      ],
-      "extra": "The images relate the layout of the carbon fibre strips to the measured response.",
-      "img": "slides/05-014.jpg"
-    },
-    {
-      "i": 5,
-      "j": 15,
-      "key": "05-015",
-      "title": "不同面层的试验结果",
-      "zh": "HPFL 单面、双面加固承载力分别提高41.7%、50%，开裂荷载也提高。竖向加载下加固侧应变较大。另一钢板网案例提高77.6%。",
-      "en": [],
-      "extra": "In the HPFL tests, capacity rose by 41.7% with one-sided strengthening and 50% with two-sided strengthening. A separate expanded metal mesh test showed a 77.6% increase.",
-      "img": "slides/05-015.jpg"
-    },
-    {
-      "i": 5,
-      "j": 16,
-      "key": "05-016",
-      "title": "快速加固试验",
-      "zh": "对照施工、裂缝分布与层间响应。所提方法改善承载、变形能力、整体性、开裂模式与耗能。",
-      "en": [],
-      "extra": "Compare the crack patterns and interstorey response. In these tests, the rapid strengthening method improved capacity, deformation, integrity and energy dissipation.",
-      "img": "slides/05-016.jpg"
     },
     {
       "i": 5,
       "j": 17,
       "key": "05-017",
       "title": "填充墙与楼墙连接",
-      "zh": "模型考虑填墙、CFRP 与外围构件的组合效应，砌体柱和填充墙配合适当 CFRP 能改善铰接钢框架抗震性能。原题问怎样改善纵横墙连接、怎样改善楼板与支承墙连接。",
+      "zh": "两道报告题分别讨论纵横墙连接、楼板与支承墙连接。",
       "en": [],
-      "extra": "Masonry infill and suitable CFRP reinforcement improved the seismic response of the hinged steel frames in this study. How would you connect longitudinal and transverse walls? How would you tie a floor slab to its supporting wall?",
+      "extra": "How would you connect longitudinal and transverse walls? How would you tie a floor slab to its supporting wall?",
       "img": "slides/05-017.jpg"
     },
     {
@@ -3117,16 +1853,6 @@ const { Q, P, N, notes, vocab, more } = {
       "en": [],
       "extra": "Steel angles reinforce a new door or window opening. Trace the load path around the opening.",
       "img": "slides/06-003.jpg"
-    },
-    {
-      "i": 6,
-      "j": 4,
-      "key": "06-004",
-      "title": "纵筋应变测点",
-      "zh": "构造柱纵筋应变监测，记录频率、温度和应力基线。",
-      "en": [],
-      "extra": "The longitudinal bars in a tie column are monitored. Establish baseline readings for frequency, temperature and stress.",
-      "img": "slides/06-004.jpg"
     },
     {
       "i": 6,
@@ -3180,275 +1906,12 @@ const { Q, P, N, notes, vocab, more } = {
     },
     {
       "i": 7,
-      "j": 2,
-      "key": "07-002",
-      "title": "应用与历史",
-      "zh": "住宅、厂房、高塔和大跨空间。理解建造历史是修复的起点。",
-      "en": [
-        "01 Introduction  Where reinforced concrete is used  Why construction history matters to rehabilitation",
-        "Buildings  Housing • industrial buildings • towers • long-span spaces"
-      ],
-      "extra": "",
-      "img": "slides/07-002.jpg"
-    },
-    {
-      "i": 7,
-      "j": 3,
-      "key": "07-003",
-      "title": "交通与水工",
-      "zh": "桥面、梁、拱、墩、基础、挡墙、路面、轨枕，以及大坝、水电站、码头、海上平台、水池和管道。",
-      "en": [
-        "Bridges & transport  Decks, girders, arches, piers and foundations  Retaining walls, pavements and railway sleepers",
-        "Water & marine infrastructure  Dams • hydropower • docks • offshore platforms  Tanks and pipelines"
-      ],
-      "extra": "",
-      "img": "slides/07-003.jpg"
-    },
-    {
-      "i": 7,
-      "j": 4,
-      "key": "07-004",
-      "title": "地下与特种工程",
-      "zh": "隧道、地铁、沉井、桩基、防护结构、塔、筒仓、烟囱、机场道面及特殊围护设施。",
-      "en": [
-        "Underground works  Tunnels • metro systems • caissons • piles  Foundations and protective structures",
-        "Special structures  Towers • silos • chimneys • airport pavements  Specialised containment structures"
-      ],
-      "extra": "",
-      "img": "slides/07-004.jpg"
-    },
-    {
-      "i": 7,
-      "j": 5,
-      "key": "07-005",
-      "title": "复合材料",
-      "zh": "骨料、胶凝材料和水组成混凝土，配合比与施工质量共同影响强度和耐久性。二者需分别判断。",
-      "en": [
-        "02 Material behaviour  Composite action, cracking and reinforcement  Strength and durability are different performance questions",
-        "WATER  Concrete as a composite  Concrete is an engineered composite  Aggregate + binder + water  Mix design and workmanship govern strength and durability."
-      ],
-      "extra": "",
-      "img": "slides/07-005.jpg"
-    },
-    {
-      "i": 7,
-      "j": 6,
-      "key": "07-006",
-      "title": "受压、受拉和开裂",
-      "zh": "混凝土抗压强、抗拉弱。素混凝土适合受压为主的形体，受弯拉区易脆裂。钢筋承担拉力，延性取决于构造和破坏模式。浇筑便于塑形，造价随条件变化。",
-      "en": [
-        "Compression, tension and cracking  Strong in compression; weak in tension  Unreinforced concrete suits compression-dominated forms.  Bending creates tension and can cause brittle cracking.  Tensile and compressive response of concrete (original lecture figure)",
-        "Why reinforce concrete?  Reinforcement carries tensile forces  Ductility depends on detailing and failure mode.  Casting enables flexible forms; cost depends on context."
-      ],
-      "extra": "",
-      "img": "slides/07-006.jpg"
-    },
-    {
-      "i": 7,
-      "j": 7,
-      "key": "07-007",
-      "title": "钢筋与黏结",
-      "zh": "由光圆钢筋发展到变形、带肋钢筋。评估时查黏结、锚固与钢材性能，提出修复要求前先识别原材料。",
-      "en": [
-        "Historic reinforcement and bond  Reinforcement evolved with the material  Plain bars → deformed and ribbed bars  Bond, anchorage and steel properties matter in assessment.",
-        "03 Early concrete  From early binders to reinforced concrete systems  Identify original materials before specifying repairs"
-      ],
-      "extra": "",
-      "img": "slides/07-007.jpg"
-    },
-    {
-      "i": 7,
-      "j": 8,
-      "key": "07-008",
-      "title": "早期材料",
-      "zh": "古罗马大规模使用火山灰材料，万神殿半球穹顶跨度约43 m。大地湾新石器遗址主室约130 m²的地面材料类似混凝土。",
-      "en": [
-        "The Romans probably pioneered the use of concrete on any large scale volcanic ash+water  AD (Anno Domini)120 Pantheon in Rome  hemispherical dome spanning 43 metres  Earliest use of concrete",
-        "The Dadiwan Neolithic Site reflects how our ancestors made a living about 4,900 to 8,120 years ago.  The 130-square meter floor of the main room in the palace was made from congealed stone and sand, similar to today's concrete.  Earliest use of concrete"
-      ],
-      "extra": "",
-      "img": "slides/07-008.jpg"
-    },
-    {
-      "i": 7,
-      "j": 9,
-      "key": "07-009",
-      "title": "水硬石灰到硅酸盐水泥",
-      "zh": "1796年 Parker 取得罗马水泥专利，1824年 Aspdin 取得波特兰水泥专利，高温熟料促进现代水泥发展。早期石灰混凝土用于基础，上部可用预制块和砂浆。",
-      "en": [
-        "From hydraulic lime to Portland cement  Milestones in cement development  1796 James Parker patents Roman cement  1824 Joseph Aspdin patents Portland cement  Later high-temperature clinker production enables modern cement.",
-        "in the late 1810s and 1820s The concrete (lime-based) was employed in the unreinforced concrete foundations.  the Houses of Parliament in London  For superstructure use, the concrete block – precast in a form, and then bedded in place with mortar – was an early component.  Early use of unreinforced concrete"
-      ],
-      "extra": "",
-      "img": "slides/07-009.jpg"
-    },
-    {
-      "i": 7,
-      "j": 10,
-      "key": "07-010",
-      "title": "防火楼面",
-      "zh": "芦苇基层上的石灰灰料、铸铁搁栅的 Fox & Barrett 楼面及 Fawcett 楼面图。",
-      "en": [
-        "Concrete floor ----fire protection  Lime ash on reed flooring Fox & Barrett flooring with cast iron joists, before 1851 or 1852  Early use of unreinforced concrete",
-        "Fawcett’s floor as sketched by the late B.L. Hurst in the late 1890s  Early use of unreinforced concrete"
-      ],
-      "extra": "",
-      "img": "slides/07-010.jpg"
-    },
-    {
-      "i": 7,
-      "j": 11,
-      "key": "07-011",
-      "title": "受压形体",
-      "zh": "大体积素混凝土依赖几何与受压，留存至今无法单独证明当前性能。拱、筒拱、穹顶和壳发挥形体优势，逐例核查配筋和构造。",
-      "en": [
-        "Mass concrete buildings  Unreinforced concrete relies on geometry and compression.  Survival alone does not demonstrate present-day adequacy.",
-        "Shells and compression-led forms  Compression-led roof forms  Arches, vaults, domes and shells exploit concrete geometry.  Verify reinforcement and construction details for each case."
-      ],
-      "extra": "",
-      "img": "slides/07-011.jpg"
-    },
-    {
-      "i": 7,
-      "j": 12,
-      "key": "07-012",
-      "title": "钢筋混凝土兴起",
-      "zh": "1854年 Wilkinson 申请配筋楼屋盖专利，Lambot、Monier 开发早期制品，1890年代 Hennebique 体系推动普及。",
-      "en": [
-        "unreinforced concrete",
-        "The emergence of reinforced concrete  1854 Wilkinson patents reinforced floors and roofs  Lambot and Monier develop early reinforced products  1890s Hennebique systems accelerate adoption."
-      ],
-      "extra": "",
-      "img": "slides/07-012.jpg"
-    },
-    {
-      "i": 7,
-      "j": 13,
-      "key": "07-013",
-      "title": "体系与图纸",
-      "zh": "20世纪前后出现多种专利体系。约1900年的形象图、约1910年的规范化详图与1990年代 CAD 简图表达方式不同。",
-      "en": [
-        "Other ‘systems’ of reinforced concrete were patented around the beginning of the twentieth century。  The beginnings of reinforced concrete",
-        "The development of methods of defining reinforcement on drawings. (a) Pictorial detailing of c. 1900 (Hennebique). (b) Formalized pictorial detailing of c. 1910. (c) Stylized CAD detailing of the 1990s. (omitted)  The beginnings of reinforced concrete"
-      ],
-      "extra": "",
-      "img": "slides/07-013.jpg"
-    },
-    {
-      "i": 7,
-      "j": 14,
-      "key": "07-014",
-      "title": "体系概览",
-      "zh": "框架、无梁楼盖、墙、预制件、基础与预应力混凝土。下图展示英国早期钢筋混凝土遗存。",
-      "en": [
-        "04 Structural systems  Frames • flat slabs • walls • precast elements  Foundations and prestressed concrete",
-        "possibly now the oldest surviving reinforced concrete structure in Britain  Early reinforced concrete landmarks"
-      ],
-      "extra": "",
-      "img": "slides/07-014.jpg"
-    },
-    {
-      "i": 7,
-      "j": 15,
-      "key": "07-015",
-      "title": "传力与冲切",
-      "zh": "板传梁，再到柱或墙及基础。老钢筋外形及锚固须核实。无梁楼盖可降低层高，板柱节点要检查冲切，图示蘑菇形柱帽。",
-      "en": [
-        "From proprietary systems to standard frames  Frames become standardised  Slabs → beams → columns / walls → foundations  Historic bar profiles and anchorage require verification.",
-        "first in the USA, flat slabs in the 1900s  reduced the floor-to-floor height  Shear problem  1933  Bryant & May’s factory of 1919 with possibly the earliest flat-slab concrete construction in Britain  ‘mushroom’ heads  Flat slabs and punching shear"
-      ],
-      "extra": "",
-      "img": "slides/07-015.jpg"
-    },
-    {
-      "i": 7,
-      "j": 16,
-      "key": "07-016",
-      "title": "墙承重体系",
-      "zh": "横墙和箱形框架中，承重墙还承担防火和隔声分隔功能。",
-      "en": [
-        "Reinforced concrete: built examples",
-        "Crosswall and box-frame construction  Walls as a structural system  Load-bearing walls also provide fire and acoustic separation."
-      ],
-      "extra": "",
-      "img": "slides/07-016.jpg"
-    },
-    {
-      "i": 7,
-      "j": 17,
-      "key": "07-017",
-      "title": "框架与预制",
-      "zh": "利物浦皇家利物大厦、伦敦邮政分拣楼为早期框架。1905年利物浦 Eldon 街公寓示大型预制墙板运输、吊装、楼板安装与竣工。",
-      "en": [
-        "Royal Liver Building, Liverpool  Built 1908–1911  Early reinforced concrete framing  GPO Sorting Office, London  1907–1910  Frame exposed during demolition in 1998  Early reinforced concrete frames",
-        "Concrete flats in Eldon Street, Liverpool. Pioneer large panel precast concrete construction of 1905. (a) Transporting units from the precasting yard.  (In situ concrete)  (b) Erecting wall units, with floor units to follow.  (c) The completed building.  Precast construction: early examples"
-      ],
-      "extra": "",
-      "img": "slides/07-017.jpg"
-    },
-    {
-      "i": 7,
-      "j": 18,
-      "key": "07-018",
-      "title": "基础与挡墙",
-      "zh": "约1907年的柱基及 Hennebique、Mouchel 空心桩、Considère 桩。挡墙实例位于巴黎及伦敦邮政扩建项目。",
-      "en": [
-        "Typical Mouchel- Hennebique column foundation, c. 1907.  (a) Hennebique pile, 1897; (b) Mouchel hollow pile, 1907; (c) Considère pile, c. 1908.  Reinforced concrete foundations and piles",
-        "Hennebique retaining wall at Quai Debilly, Paris, 1900.  Retaining wall at GPO extension, King Edward Street (Hennebique), 1907–10.  Early reinforced concrete retaining walls"
-      ],
-      "extra": "",
-      "img": "slides/07-018.jpg"
-    },
-    {
-      "i": 7,
-      "j": 19,
-      "key": "07-019",
-      "title": "蓄水结构与预应力",
-      "zh": "Whitby 水塔和胡佛坝。预应力筋引入预压以抵消使用荷载产生的拉应力，先张、后张的施工顺序不同。",
-      "en": [
-        "Whitby water tower  Hoover Dam completed 1936.  Water-retaining concrete structures",
-        "How prestressing works  Prestressing introduces compression  Tendon forces counteract service-load tension.  Pre-tensioning and post-tensioning use different construction sequences."
-      ],
-      "extra": "",
-      "img": "slides/07-019.jpg"
-    },
-    {
-      "i": 7,
-      "j": 20,
-      "key": "07-020",
-      "title": "预应力应用",
-      "zh": "Stahlton 楼板单元、Colodense 工厂预应力板及 Laingspan 预应力桁架。",
-      "en": [
-        "Stahlton floor units.  Detail of prestressed planks used as reinforcement in the Colodense factory  Prestressing",
-        "Prestressed concrete trusses  Laingspan system of construction.  Prestressing"
-      ],
-      "extra": "",
-      "img": "slides/07-020.jpg"
-    },
-    {
-      "i": 7,
-      "j": 21,
-      "key": "07-021",
-      "title": "预应力梁与耐久性",
-      "zh": "由梁实例转入保护层、碳化、氯离子和锈蚀。练习从外观倒推机理。",
-      "en": [
-        "Prestressed girders  Prestressing",
-        "05 Durability  Cover, carbonation, chlorides and corrosion  Connect visible damage to its underlying mechanism"
-      ],
-      "extra": "",
-      "img": "slides/07-021.jpg"
-    },
-    {
-      "i": 7,
       "j": 22,
       "key": "07-022",
       "title": "保护层与钝化",
-      "zh": "保护层有助耐久、黏结和耐火。高碱性通常使钢筋钝化，碳化或氯盐能破坏保护，水与氧维持腐蚀。酚酞指示与碳化相关的 pH 变化。",
-      "en": [
-        "Why reinforcement cover matters",
-        "Cover and corrosion mechanisms  Cover supports durability, bond and fire resistance.  High alkalinity normally passivates embedded steel.  Carbonation or chlorides can disrupt protection; moisture and oxygen sustain corrosion.  Phenolphthalein: an indicator of carbonation-related pH change"
-      ],
-      "extra": "",
+      "zh": "高碱环境使钢筋钝化。碳化降低 pH，氯盐可造成局部失钝。",
+      "en": [],
+      "extra": "Alkalinity protects reinforcement. Carbonation lowers the pH and chlorides can disrupt the passive film locally.",
       "img": "slides/07-022.jpg"
     },
     {
@@ -3456,38 +1919,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 23,
       "key": "07-023",
       "title": "耐久性因素",
-      "zh": "材料看配比、渗透性和养护，构造看保护层、裂缝与钢筋拥挤，环境看碳化、氯盐、水和温度。调查、诊断、干预、监测全程留档并保存有价值的原物。",
-      "en": [
-        "What controls durability?  Durability depends on interacting factors  Material: mix, permeability and curing  Detailing: cover, cracking and reinforcement congestion  Exposure: carbonation, chlorides, water and temperature",
-        "06 Assessment and repair  Investigate → diagnose → intervene → monitor  Retain significant fabric and document decisions"
-      ],
-      "extra": "",
+      "zh": "耐久性受材料、构造细节和暴露环境共同控制。",
+      "en": [],
+      "extra": "Materials, detailing and exposure jointly control durability.",
       "img": "slides/07-023.jpg"
-    },
-    {
-      "i": 7,
-      "j": 24,
-      "key": "07-024",
-      "title": "干预前四问",
-      "zh": "何处有价值、如何建成？荷载、用途或环境有何变化？哪里损坏、为何且是否发展？多大干预才合适？先查图纸和维修记录，绘病害图，针对性无损检测，再局部揭露取样校准。",
-      "en": [
-        "Questions before intervention  Start with four questions  What is significant, and how was it built?  What has changed in loading, use or exposure?  What is damaged, why, and is it progressing?  What intervention is necessary and proportionate?  Historic concrete: peeling render and reinforcement corrosion",
-        "Investigation and assessment  Build an evidence-based assessment  Review drawings, alterations and previous repairs.  Map defects and use targeted non-destructive testing.  Calibrate with selective opening-up and sampling.  Concrete core revealing internal deterioration"
-      ],
-      "extra": "",
-      "img": "slides/07-024.jpg"
     },
     {
       "i": 7,
       "j": 25,
       "key": "07-025",
       "title": "荷载和室内试验",
-      "zh": "荷载试验先明确工程问题、分级、仪器和停止标准，结合分析与现状解释。实验室可测强度、刚度、密度、碳化、氯盐、胶凝成分、岩相和气孔。样本要有代表性并记录不确定性。",
-      "en": [
-        "When can load testing help?  Load testing is a specialist assessment tool  Use only with a defined engineering question.  Specify load stages, instrumentation and stop criteria.  Interpret together with analysis and condition evidence.  Prestressed concrete bridge field load test Alahmari et al. (2019), Figs. 7A and 9A",
-        "Targeted laboratory testing  Select tests to answer the diagnosis  Mechanical: strength, stiffness and density  Chemical: carbonation, chlorides and binder composition  Microstructure: petrography and air-void characteristics  Use representative sampling and record uncertainty.  Core cross-section showing ASR evidence"
-      ],
-      "extra": "",
+      "zh": "用取样验证材料性质，用荷载试验回答明确的结构性能问题。",
+      "en": [],
+      "extra": "Samples verify material properties. A load test addresses a defined performance question.",
       "img": "slides/07-025.jpg"
     },
     {
@@ -3495,38 +1939,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 26,
       "key": "07-026",
       "title": "位移与裂缝",
-      "zh": "建立基线，区分季节变化和持续损伤，设与行动挂钩的阈值。固定测点，记录时间、温湿度和荷载，复核趋势、拍照、备份。",
-      "en": [
-        "Interpreting structural movement  Monitor the behaviour, not just the crack  Establish a baseline and track change over time.  Separate seasonal movement from progressive damage.  Define thresholds linked to an action plan.",
-        "Crack monitoring and records  Make monitoring records comparable  Fixed gauge locations and repeatable readings  Time, temperature, humidity and loading recorded  Trend review, photographs and secure digital backups  Dial gauge used to monitor crack movement"
-      ],
-      "extra": "",
+      "zh": "以固定测点和基线区分季节性开合与持续发展。",
+      "en": [],
+      "extra": "Repeated readings at fixed points help distinguish seasonal movement from progressive cracking.",
       "img": "slides/07-026.jpg"
-    },
-    {
-      "i": 7,
-      "j": 27,
-      "key": "07-027",
-      "title": "倾斜沉降及远程监测",
-      "zh": "用垂准仪、吊锤、经纬仪和水准点判断变化。传感、传输、质检后结合环境和荷载解读，告警需现场核实与专业判断。",
-      "en": [
-        "Is it leaning more than it used to?  techniques for monitoring level and plumb  Autoplumb plumb bob  theodolite Is there any settlement?  Parallel plate micrometer  levelling points  Monitoring tilt and settlement",
-        "Remote structural health monitoring  Sensors → data transmission → quality checks  Interpret trends against environmental and load effects.  Validate alerts with inspection and engineering judgement."
-      ],
-      "extra": "",
-      "img": "slides/07-027.jpg"
     },
     {
       "i": 7,
       "j": 28,
       "key": "07-028",
       "title": "按病因修复",
-      "zh": "诊断损伤和结构影响→选相容方案并试做→处理基面和控制施工→检查、记录与维护。流程图区分结构性、可能发展为结构性和表观裂缝。",
-      "en": [
-        "A cause-led repair process  Repair begins with the cause  1 Diagnose damage and assess structural implications  2 Select a compatible intervention and trial it  3 Prepare the substrate and control execution  4 Inspect, document and maintain  Removal of damaged concrete before repair",
-        "Flow diagram for minor and major repairs  Choosing a repair intervention"
-      ],
-      "extra": "",
+      "zh": "先诊断病因与结构影响，再选择相容方案，最后检查效果。",
+      "en": [],
+      "extra": "Identify the cause and structural effects before selecting a compatible repair and verifying the result.",
       "img": "slides/07-028.jpg"
     },
     {
@@ -3534,12 +1959,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 29,
       "key": "07-029",
       "title": "修复方法",
-      "zh": "局部修补置换、封缝、磨削、缝合、环氧注射、压力灌浆、增设钢筋和后张法。图示垂直裂缝面钻孔补筋或用体外预应力压紧裂缝。",
-      "en": [
-        "Reinforced concrete material repair methods.  Concrete repair methods",
-        "Crack repair using conventional reinforcement with drill holes 90 degrees to the crack plane. Courtesy of United States Army Corps of Engineers  Crack repair with use of external prestressing strands or bars to apply a compressive force. Courtesy of United States Army Corps of Engineers  Structural approaches to crack repair"
-      ],
-      "extra": "",
+      "zh": "封缝、注射与结构补强目的不同，先判断裂缝是否活动及是否影响传力。",
+      "en": [],
+      "extra": "Crack movement and structural significance guide the choice between sealing, injection and strengthening.",
       "img": "slides/07-029.jpg"
     },
     {
@@ -3547,12 +1969,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 30,
       "key": "07-030",
       "title": "置换和止裂",
-      "zh": "清除不坚实混凝土后支模置换，船闸墙示预制永久模板。另示半圆管止裂及钻孔填塞。",
-      "en": [
-        "Detail of form for concrete replacement in walls after removal of all unsound concrete.  Precast concrete stay-in-place forming system for lock wall rehabilitation  Concrete replacement and formwork",
-        "The use of a semicircular pipe in the crack arrest method of concrete repair. Courtesy of United States Army Corps of Engineers Repair of crack by drilling and plugging. Courtesy of United States Army Corps of Engineers  Crack arrest and plugging"
-      ],
-      "extra": "",
+      "zh": "局部置换前先识别并清除不坚实混凝土。",
+      "en": [],
+      "extra": "Identify and remove unsound concrete before local replacement.",
       "img": "slides/07-030.jpg"
     },
     {
@@ -3560,1186 +1979,99 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 31,
       "key": "07-031",
       "title": "封缝与控锈",
-      "zh": "开槽密封。按诊断选择局部修补与钢筋处理或更换、适合水分迁移的表面保护、再碱化、除氯或阴极保护。图示牺牲阳极保护邻近钢筋。",
-      "en": [
-        "Repair of crack by routing and sealing.  Routing and sealing cracks",
-        "Managing reinforcement corrosion  Corrosion control: match treatment to diagnosis  Patch repair and reinforcement treatment / replacement  Surface protection suited to moisture transport  Realkalisation or chloride extraction where appropriate  Cathodic protection for suitable corrosion scenarios  Galvanic anodes reduce corrosion of adjacent reinforcement"
-      ],
-      "extra": "",
-      "img": "slides/07-031.jpg"
-    },
-    {
-      "i": 7,
-      "j": 32,
-      "key": "07-032",
-      "title": "FRP 与外贴法",
-      "zh": "比强度高、耐腐蚀、薄且布置灵活。受黏结、锚固、火和环境制约。传统方案有粘钢或混凝土叠加层，EBR 将 CFRP 板或布粘于表面。",
-      "en": [
-        "FRP: benefits and design constraints  FRP strengthening: advantages and constraints  High strength-to-weight ratio and corrosion resistance  Flexible installation with limited added thickness  Bond, anchorage, fire and exposure govern performance  Prestressed concrete girder rehabilitated using an FRP wrap",
-        "Externally bonded reinforcement (EBR)  Traditional: bonded steel plates or RC overlays.  EBR: CFRP laminates or sheets bonded to the surface."
-      ],
-      "extra": "",
-      "img": "slides/07-032.jpg"
-    },
-    {
-      "i": 7,
-      "j": 33,
-      "key": "07-033",
-      "title": "外贴与嵌贴",
-      "zh": "图示 EBR 抗剪、NSM 抗弯。NSM 抗剪可采用竖向或倾斜薄板。",
-      "en": [
-        "EBR and near-surface mounted FRP  EBR shear strengthening and NSM flexural strengthening",
-        "NSM shear strengthening  NSM shear reinforcement: vertical or inclined laminates"
-      ],
-      "extra": "",
-      "img": "slides/07-033.jpg"
-    },
-    {
-      "i": 7,
-      "j": 34,
-      "key": "07-034",
-      "title": "锚固与机械固定",
-      "zh": "改善力的传递。柱抗弯加固可在保护层开槽嵌入薄板。",
-      "en": [
-        "Anchorage and mechanically fastened FRP  Anchorage and mechanical fastening improve force transfer.",
-        "NSM flexural strengthening of columns  NSM laminates installed in grooves in the concrete cover"
-      ],
-      "extra": "",
-      "img": "slides/07-034.jpg"
-    },
-    {
-      "i": 7,
-      "j": 35,
-      "key": "07-035",
-      "title": "桩柱套筒",
-      "zh": "桩修复采用外壳与内部填料共同工作。柱套需看内、外接缝细部。",
-      "en": [
-        "FRP jackets for pile repair  Jacket systems combine an external shell with repair fill.",
-        "FRP strengthening: application details  Column jackets: internal and external joint details"
-      ],
-      "extra": "",
-      "img": "slides/07-035.jpg"
-    },
-    {
-      "i": 7,
-      "j": 36,
-      "key": "07-036",
-      "title": "梁柱节点",
-      "zh": "受力传递和锚固是重点。研究部分比较低强混凝土 FRP 加固的短期承载和长期表现。",
-      "en": [
-        "FRP strengthening: application details  Beam–column joint strengthening: force transfer and anchorage",
-        "07 Research evidence  FRP strengthening of low-strength concrete  Short-term capacity and long-term performance"
-      ],
-      "extra": "",
-      "img": "slides/07-036.jpg"
-    },
-    {
-      "i": 7,
-      "j": 37,
-      "key": "07-037",
-      "title": "低强梁研究",
-      "zh": "历史梁混凝土立方体强度低于15 MPa。除承载增量，还要查破坏模式、基底完整性和锚固。图示单剪黏结试件与仪器。",
-      "en": [
-        "Research: low-strength RC beams  Low-strength concrete: flexural strengthening  Historic RC beams with cube strength below 15 MPa  Study the failure mode, not only the capacity increase.  Check substrate integrity and anchorage.",
-        "Research: experimental programme"
-      ],
-      "extra": "",
-      "img": "slides/07-037.jpg"
-    },
-    {
-      "i": 7,
-      "j": 38,
-      "key": "07-038",
-      "title": "试件与加载",
-      "zh": "黏结试验对比剥离位置和应力分布。梁用10.1 MPa 混凝土，两点加载，比较有无 U 形条带、不同 CFRP 面积与配筋。",
-      "en": [
-        "Research: specimen and loading details",
-        "Concrete: 10.1 MPa  Research: low-strength concrete specimens"
-      ],
-      "extra": "",
-      "img": "slides/07-038.jpg"
-    },
-    {
-      "i": 7,
-      "j": 39,
-      "key": "07-039",
-      "title": "破坏模式",
-      "zh": "B11 混凝土剥落，B12 碳纤维部分断裂，B21 保护层分离，B22 混凝土压碎。下图比较无附加锚固与 U 形条带的传力。",
-      "en": [
-        "Research: observed response",
-        "Research: results and failure modes"
-      ],
-      "extra": "The observed failures included peeling, partial CFRP rupture, separation of the concrete cover and crushing.",
-      "img": "slides/07-039.jpg"
-    },
-    {
-      "i": 7,
-      "j": 40,
-      "key": "07-040",
-      "title": "长期效应与决策",
-      "zh": "持续荷载下挠度和钢筋应力可能控制设计。明确价值与构造→诊断并确定性能需求→比较、试验和实施→记录、监测、维护。",
-      "en": [
-        "Research: long-term behaviour  Sustained-load response: deflection and steel stress can govern.",
-        "A conservation-led decision pathway  1 Understand significance and construction  2 Diagnose causes and establish performance needs  3 Compare options, trial materials and implement  4 Document, monitor and maintain"
-      ],
-      "extra": "",
-      "img": "slides/07-040.jpg"
-    },
-    {
-      "i": 7,
-      "j": 41,
-      "key": "07-041",
-      "title": "FRP 核对单",
-      "zh": "核实基底和现有承载力，检查黏结、剥离和锚固，评估正常使用及加固后破坏模式，考虑火、温湿度和检测。历史决定不确定性，修复要治因，加固要能传力，保护要持续维护。",
+      "zh": "区分裂缝表面封闭和控制钢筋锈蚀，修补前评估钢筋状态。",
       "en": [],
-      "extra": "Check substrate strength, existing capacity, bond, debonding and anchorage. Assess serviceability, failure modes, fire, temperature and moisture. Verify the load path and plan future inspections.",
-      "img": "slides/07-041.jpg"
-    },
-    {
-      "i": 8,
-      "j": 2,
-      "key": "08-002",
-      "title": "修复中的钢",
-      "zh": "比强度高、适合大跨，可预制分阶段施工。性能取决于细部和防护。高层建筑关注框架作用、稳定和侧移。先查哪个细部，为什么？",
-      "en": [
-        "Steel in rehabilitation  High strength relative to self-weight  Efficient members for long spans  Prefabrication and staged construction  Performance depends on detailing and protection • Which detail would you inspect first, and why?",
-        "Steel in tall buildings  Frame action • Stability and drift"
-      ],
-      "extra": "",
-      "img": "slides/08-002.jpg"
-    },
-    {
-      "i": 8,
-      "j": 3,
-      "key": "08-003",
-      "title": "桥与厂房",
-      "zh": "桥梁承受反复交通荷载，厂房需大净跨并承受吊车及设备荷载。",
-      "en": [
-        "Steel bridges  Long spans • Repeated traffic loading",
-        "Industrial buildings  Long clear spans • Crane and equipment loads"
-      ],
-      "extra": "",
-      "img": "slides/08-003.jpg"
-    },
-    {
-      "i": 8,
-      "j": 4,
-      "key": "08-004",
-      "title": "交通与体育建筑",
-      "zh": "停车和交通建筑重视通行与重复开间，体育建筑需大面积无柱空间和稳定屋盖。",
-      "en": [
-        "Car parks and transport buildings  Open circulation • Repeated structural bays",
-        "Sports buildings  Large unobstructed spaces • Roof stability"
-      ],
-      "extra": "",
-      "img": "slides/08-004.jpg"
-    },
-    {
-      "i": 8,
-      "j": 5,
-      "key": "08-005",
-      "title": "公共与商业建筑",
-      "zh": "医院学校需要灵活布局和增设设备洞口，商业休闲建筑要考虑大跨和使用人数变化。",
-      "en": [
-        "Hospitals and schools  Adaptable layouts • New service openings",
-        "Leisure and commercial buildings  Long spans and public space • Changing occupancy"
-      ],
-      "extra": "",
-      "img": "slides/08-005.jpg"
-    },
-    {
-      "i": 8,
-      "j": 6,
-      "key": "08-006",
-      "title": "保护中的钢构",
-      "zh": "在老建筑内增设支承以保留历史原物。保留立面需临时约束或独立支撑架。",
-      "en": [
-        "Steel in building conservation  Retention of historic fabric • New support within old buildings",
-        "Retained façades  Temporary restraint • Independent support frames"
-      ],
-      "extra": "",
-      "img": "slides/08-006.jpg"
-    },
-    {
-      "i": 8,
-      "j": 7,
-      "key": "08-007",
-      "title": "施工阶段",
-      "zh": "荷载分步转移，保持支撑连续。室内局部修复还受原有构件和施工空间限制。",
-      "en": [
-        "Temporary support systems  Load transfer in stages • Bracing continuity",
-        "Repair inside existing buildings  Local intervention • Access around retained fabric"
-      ],
-      "extra": "",
-      "img": "slides/08-007.jpg"
-    },
-    {
-      "i": 8,
-      "j": 8,
-      "key": "08-008",
-      "title": "原料与制造",
-      "zh": "比较铸铁、熟铁和早期结构钢的制造痕迹。铁多以化合物存在，冶炼前需处理矿石。",
-      "en": [
-        "Materials and manufacture  Cast iron  Wrought iron  Early structural steel  Evidence of manufacture",
-        "Iron and its ores  Iron occurs mainly in compounds • Ore treatment precedes metal production"
-      ],
-      "extra": "",
-      "img": "slides/08-008.jpg"
-    },
-    {
-      "i": 8,
-      "j": 9,
-      "key": "08-009",
-      "title": "高炉与工艺",
-      "zh": "一氧化碳参与还原铁氧化物。钢是铁基合金，铸造指在模内凝固，锻造靠塑性加工成形。材料名称与成形工艺应分开判断。",
-      "en": [
-        "Reduction in the blast furnace  Iron oxides form the feed • Carbon monoxide contributes to reduction",
-        "Material and manufacturing process  Steel is an iron-based alloy  Casting solidifies metal in a mould  Forging shapes metal by working it  Process and material are separate descriptions • What evidence would confirm the material identification?"
-      ],
-      "extra": "",
-      "img": "slides/08-009.jpg"
-    },
-    {
-      "i": 8,
-      "j": 10,
-      "key": "08-010",
-      "title": "含碳量示意",
-      "zh": "原课件粗分熟铁0–0.2%、钢0.2–2.1%、铸铁或生铁2.3–4.3%。熟铁延性好，钢强且可锻，铸铁较脆、熔点较低。这是历史教学示意，不能作为精确鉴材标准。",
-      "en": [
-        "Manufacture of iron and steel • Low Carbon 0-0.2%  – Wrought Iron  – Pure, Ductile, typically about as strong as Bronze  – High melting point (>1500°C) • Medium Carbon 0.2-2.1%  – Steel  – Very strong, hard, forgable,  – 1000X harder than pure Fe  – High melting point (>1400°C) • High Carbon 2.3-4.3%  – Cast Iron or Pig Iron  – Low Melting Point, Brittle, Not Forgable  – Can only be Cast  019",
-        "Development of iron production  Early production yielded varied materials • Industrial output expanded rapidly"
-      ],
-      "extra": "",
-      "img": "slides/08-010.jpg"
-    },
-    {
-      "i": 8,
-      "j": 11,
-      "key": "08-011",
-      "title": "历史遗存",
-      "zh": "铸铁多用于受压和复杂造型，熟铁常作拉杆及组合构件，后期框架渐用钢。混用常见。1779年塞文河铁桥为铸铁拱桥。",
-      "en": [
-        "Surviving historic ironwork  Cast iron in compression and complex forms  Wrought iron in ties and built-up members  Steel increasingly used in later frames  Mixed construction remains common",
-        "The Iron Bridge, 1779  Cast iron arch over the River Severn • Early connection practice"
-      ],
-      "extra": "",
-      "img": "slides/08-011.jpg"
-    },
-    {
-      "i": 8,
-      "j": 12,
-      "key": "08-012",
-      "title": "工业楼面",
-      "zh": "铸铁柱与铁梁减少明露木材。受压柱适合铸铁，常见中空或十字截面。",
-      "en": [
-        "Iron in early industrial floors  Reduced reliance on exposed timber • Cast columns and iron beams",
-        "Cast iron columns  Compression suited the material • Hollow and cruciform sections"
-      ],
-      "extra": "",
-      "img": "slides/08-012.jpg"
-    },
-    {
-      "i": 8,
-      "j": 13,
-      "key": "08-013",
-      "title": "柱脚与识别",
-      "zh": "底板分散支承压力，楼层节点传递集中力。厚翼缘、整体铸成的端部、模制装饰均是鉴别线索。",
-      "en": [
-        "Column bases and floor joints  Base plates spread bearing • Floor joints transfer concentrated forces",
-        "Recognising cast columns  Thick flanges and integral ends are clues • Moulded details differ from rolled profiles"
-      ],
-      "extra": "",
-      "img": "slides/08-013.jpg"
-    },
-    {
-      "i": 8,
-      "j": 14,
-      "key": "08-014",
-      "title": "铸铁梁",
-      "zh": "受拉延性有限，可见非对称截面。鱼腹梁沿跨度改变梁高以适应弯矩需求。",
-      "en": [
-        "Cast iron beams  Limited tensile ductility • Asymmetric historic sections",
-        "Fish-belly beams  Depth varies along the span • Shape can follow bending demand"
-      ],
-      "extra": "",
-      "img": "slides/08-014.jpg"
-    },
-    {
-      "i": 8,
-      "j": 15,
-      "key": "08-015",
-      "title": "铸铁构架",
-      "zh": "重复开间中楼面提供约束。其他用途包括拱、受压构件、重复装饰和专用部件，需针对具体铸件评估。",
-      "en": [
-        "Cast iron building frames  Repeated structural bays • Floors contributed restraint",
-        "Other cast iron applications  Arches and compression components  Repeated architectural elements  Specialist structural components  Assessment follows the particular casting"
-      ],
-      "extra": "",
-      "img": "slides/08-015.jpg"
-    },
-    {
-      "i": 8,
-      "j": 16,
-      "key": "08-016",
-      "title": "节点与轧制熟铁",
-      "zh": "铸铁常靠承压和螺栓连接，局部拉力可触发断裂，还需留意热与约束。熟铁棒材和简单型材可拼成更大构件。",
-      "en": [
-        "Connections in cast iron  Bearing and bolted details are common  Local tension can initiate fracture  Heat and restraint require care  Each joint needs assessment",
-        "Rolled wrought iron sections  Bars and simple profiles • Built-up members extended available sizes"
-      ],
-      "extra": "",
-      "img": "slides/08-016.jpg"
-    },
-    {
-      "i": 8,
-      "j": 17,
-      "key": "08-017",
-      "title": "组合熟铁构件",
-      "zh": "铆钉在板件和型材间传力。短跨可用轧制型材，大荷载可用拼合梁。连接影响分担，层状缺陷增加维修难度。",
-      "en": [
-        "Built-up wrought iron members  Plates and sections combined mechanically • Rivets transfer force between parts",
-        "Wrought iron beams and columns  Rolled sections for shorter spans  Built-up girders for larger demands  Connections control load sharing  Laminations complicate some repairs"
-      ],
-      "extra": "",
-      "img": "slides/08-017.jpg"
-    },
-    {
-      "i": 8,
-      "j": 18,
-      "key": "08-018",
-      "title": "混合框架与桁架",
-      "zh": "铸铁柱、熟铁梁和砌体楼面可并存，跨过节点材料可能改变。整体稳定取决于完整构造。屋架区分拉压杆并检查节点。",
-      "en": [
-        "Mixed historic frames  Cast columns with wrought beams  Masonry and other floor systems  Stability relies on the whole arrangement  Material can change at a joint",
-        "Wrought iron roof trusses  Tension and compression members • Joint condition"
-      ],
-      "extra": "",
-      "img": "slides/08-018.jpg"
-    },
-    {
-      "i": 8,
-      "j": 19,
-      "key": "08-019",
-      "title": "熟铁拉杆及炼钢",
-      "zh": "拉杆发挥抗拉延性，以铆钉、螺栓组装，花篮螺栓可调，隐蔽端要查。贝塞麦法扩大了钢产量。",
-      "en": [
-        "Wrought iron ties and joints  Ties exploit tensile ductility  Rivets and bolts form assemblies  Turnbuckles permit adjustment  Hidden ends need inspection",
-        "Early mass production of steel  The Bessemer process expanded output • Other processes followed"
-      ],
-      "extra": "",
-      "img": "slides/08-019.jpg"
-    },
-    {
-      "i": 8,
-      "j": 20,
-      "key": "08-020",
-      "title": "钢材过渡",
-      "zh": "1890年福斯桥采用大型铆接钢构件。产钢量增加后熟铁逐渐减少，材料并非某年突然切换。",
-      "en": [
-        "The Forth Bridge, 1890  Major early steel bridge • Large riveted assemblies",
-        "Transition to structural steel  Steel production expanded • Wrought iron use declined gradually"
-      ],
-      "extra": "",
-      "img": "slides/08-020.jpg"
-    },
-    {
-      "i": 8,
-      "j": 21,
-      "key": "08-021",
-      "title": "性能与识别",
-      "zh": "结合强度、延性、历史设计假定、外观和针对性试验。屈服变形能力关系破坏性质，铸铁受拉延性有限。",
-      "en": [
-        "Properties and identification  Strength and ductility  Historic design assumptions  Visual clues  Targeted testing",
-        "Ductility and fracture  Yielding and deformation capacity • Limited tensile ductility in cast iron"
-      ],
-      "extra": "",
-      "img": "slides/08-021.jpg"
-    },
-    {
-      "i": 8,
-      "j": 22,
-      "key": "08-022",
-      "title": "材料比较",
-      "zh": "结合内部组织看拉压差异。历史容许应力表仅作历史资料，1长吨力/平方英寸约15.44 MPa。",
-      "en": [
-        "Material comparison  Internal structure • Tension and compression",
-        "Historic working stresses  Historical tables only • 1 long ton-force/in² ≈ 15.44 MPa"
-      ],
-      "extra": "",
-      "img": "slides/08-022.jpg"
-    },
-    {
-      "i": 8,
-      "j": 23,
-      "key": "08-023",
-      "title": "评估假定与形状",
-      "zh": "核实材料、取样代表性、缺陷、剩余截面、屈曲和连接。模制外形、整体端头、合模线提示铸造，轧材截面一致。多项线索应吻合。",
-      "en": [
-        "Properties for structural assessment  Material identity and representative tests  Defects and remaining section  Buckling and connection behaviour  Explicit treatment of uncertainty • Which assumption most affects the structural assessment?",
-        "Identification by shape  Moulded forms suggest casting  Rolled profiles have consistent sections  Integral ends and mould lines offer clues  Several observations should agree"
-      ],
-      "extra": "",
-      "img": "slides/08-023.jpg"
-    },
-    {
-      "i": 8,
-      "j": 24,
-      "key": "08-024",
-      "title": "表面与连接",
-      "zh": "粗糙面可能来自铸造，锤痕提示锻打，涂层会遮蔽证据。铸件常栓接，锻焊提示熟铁，熟铁和钢都可铆接，后修可改变连接。",
-      "en": [
-        "Identification by surface  Roughness may indicate casting  Hammer marks can suggest wrought work  Coatings conceal original evidence  Appearance alone is insufficient",
-        "Identification by connection  Bolted castings are common  Forge welds suggest wrought work  Rivets occur in wrought iron and steel  Later repairs can introduce another method"
-      ],
-      "extra": "",
-      "img": "slides/08-024.jpg"
-    },
-    {
-      "i": 8,
-      "j": 25,
-      "key": "08-025",
-      "title": "年代及验证",
-      "zh": "年代只缩小范围，地区差异与更换造成混用。用代表性样品做成分与金相分析，性能控制时追加力学试验。",
-      "en": [
-        "Dating and material evidence  Dates narrow the possibilities  Regional practice varied  Replacements create mixed assemblies  Physical evidence confirms the history",
-        "Testing for identification  Composition and metallography  Mechanical tests where properties govern  Representative sampling  Field clues have limited certainty"
-      ],
-      "extra": "",
-      "img": "slides/08-025.jpg"
-    },
-    {
-      "i": 8,
-      "j": 26,
-      "key": "08-026",
-      "title": "成形与连接",
-      "zh": "铸造复制、锻轧、铆焊需考虑修复相容性。复制铸件用模样确定铸型，设浇道和冒口。",
-      "en": [
-        "Shaping and joining  Casting and replication  Forging and rolling  Riveting and welding  Repair compatibility",
-        "Casting replacement components  A pattern defines the mould • Runners and risers support casting"
-      ],
-      "extra": "",
-      "img": "slides/08-026.jpg"
-    },
-    {
-      "i": 8,
-      "j": 27,
-      "key": "08-027",
-      "title": "熟铁锻造",
-      "zh": "热加工改变形状，传统工序包括拔长、镦粗、弯曲、冲孔。",
-      "en": [
-        "Forging wrought iron  Hot working changes the shape • Traditional details reflect the process",
-        "Traditional forging operations  Drawing down and upsetting • Bending and punching"
-      ],
-      "extra": "",
-      "img": "slides/08-027.jpg"
-    },
-    {
-      "i": 8,
-      "j": 28,
-      "key": "08-028",
-      "title": "熟铁修复与钢连接",
-      "zh": "保留完好材料，选相容截面及节点，预留安装检查空间。铆、栓、焊的刚度影响传力，早期钢焊接性需验证，施工顺序须保持稳定。",
-      "en": [
-        "Repairing wrought iron assemblies  Retention of sound material  Compatible sections and connections  Installation and inspection access  Weldability needs specific evidence • How does the repair transfer force into sound original material?",
-        "Joining structural steel  Riveted, bolted and welded details  Stiffness affects force transfer  Early steel needs weldability assessment  Sequencing maintains stability"
-      ],
-      "extra": "",
-      "img": "slides/08-028.jpg"
-    },
-    {
-      "i": 8,
-      "j": 29,
-      "key": "08-029",
-      "title": "上海外白渡桥",
-      "zh": "历史钢桁架桥，1907年建、1908年通车。2008年大修涉及运输和车间作业可达性，对照原构件与修复处。",
-      "en": [
-        "Waibaidu Bridge, Shanghai  Historic steel truss bridge • Original and repaired fabric  (built 1907, opened 1908.1.20--)",
-        "Waibaidu Bridge rehabilitation  Major work during the 2008 programme • Transport and workshop access"
-      ],
-      "extra": "",
-      "img": "slides/08-029.jpg"
-    },
-    {
-      "i": 8,
-      "j": 30,
-      "key": "08-030",
-      "title": "更换铆钉",
-      "zh": "按状态决定是否干预，先确认传力、安排替换顺序并记录。下接电化学腐蚀、潮湿、缝隙、异种金属和结构影响。",
-      "en": [
-        "Rivet replacement decisions  Condition determines intervention  Existing force transfer needs assessment  Replacement sequence matters  Records support future inspection",
-        "Corrosion mechanisms  Electrochemical action  Moisture and exposure  Crevices and dissimilar metals  Structural consequences"
-      ],
-      "extra": "",
-      "img": "slides/08-030.jpg"
+      "extra": "Sealing a crack and controlling corrosion serve different purposes. Assess the reinforcement before patching.",
+      "img": "slides/07-031.jpg"
     },
     {
       "i": 8,
       "j": 31,
       "key": "08-031",
       "title": "腐蚀电池",
-      "zh": "铁在阳极溶解，阴极反应构成回路。异种金属电接触且有电解质连通时可能发生电偶腐蚀。",
-      "en": [
-        "Electrochemical corrosion  Anodic dissolution of iron • Cathodic reactions complete the cell",
-        "Galvanic corrosion  Electrical contact between different metals • An electrolyte connects the surfaces"
-      ],
-      "extra": "",
+      "zh": "金属腐蚀涉及电化学反应。异种金属接触且有电解质时可能发生电偶腐蚀。",
+      "en": [],
+      "extra": "Galvanic corrosion can occur when dissimilar metals are electrically connected in an electrolyte.",
       "img": "slides/08-031.jpg"
-    },
-    {
-      "i": 8,
-      "j": 32,
-      "key": "08-032",
-      "title": "牺牲与屏障保护",
-      "zh": "活泼金属供电流，需电连续。屏障膜阻隔环境，锌可牺牲保护。涂层损伤会改变局部效果，还需相容与维护。",
-      "en": [
-        "Sacrificial anodes  An active metal supplies current • Electrical continuity is essential",
-        "Barrier and sacrificial protection  Barrier films restrict the environment  Zinc can provide sacrificial action  Damage changes local performance  Compatibility and maintenance remain essential • Where does water remain, and how can it leave?"
-      ],
-      "extra": "",
-      "img": "slides/08-032.jpg"
     },
     {
       "i": 8,
       "j": 33,
       "key": "08-033",
       "title": "历史铁件腐蚀",
-      "zh": "内部组织有影响，暴露条件常决定分布。石墨残留可保留外形而掩盖金属损失。拼合板缝积水，锈胀顶开板件。",
-      "en": [
-        "Corrosion of historic iron  Internal structure influences attack  Exposure often dominates the pattern  Graphitic residues can mask loss  External shape may be misleading",
-        "Crevices in built-up members  Moisture collects between plates • Rust separates components"
-      ],
-      "extra": "",
+      "zh": "缝隙容易积水。铸铁石墨化可留下外形，却已损失有效金属截面。",
+      "en": [],
+      "extra": "Crevices can trap moisture. Graphitic corrosion can hide metal loss behind an intact outline.",
       "img": "slides/08-033.jpg"
-    },
-    {
-      "i": 8,
-      "j": 34,
-      "key": "08-034",
-      "title": "盐分与水位",
-      "zh": "氯盐使表面持湿，遮蔽处易积沉积物。飞溅区和水下构件需考虑干湿交替及机械磨蚀。",
-      "en": [
-        "Salts and coastal exposure  Chlorides promote persistent wetting • Deposits accumulate at sheltered details",
-        "Splash zones and underwater steel  Repeated wetting and drying • Mechanical abrasion"
-      ],
-      "extra": "",
-      "img": "slides/08-034.jpg"
-    },
-    {
-      "i": 8,
-      "j": 35,
-      "key": "08-035",
-      "title": "砌体内的铁件",
-      "zh": "水到达隐蔽金属后锈胀可撑裂包覆砌体。调查需查档、目检、探隐蔽、测量试验并说明不确定性。",
-      "en": [
-        "Corrosion within masonry  Water reaches concealed metal • Rust expansion cracks the enclosure",
-        "Survey and investigation  Records and visual inspection  Concealed details  Measurements and tests  Decisions and uncertainties"
-      ],
-      "extra": "",
-      "img": "slides/08-035.jpg"
-    },
-    {
-      "i": 8,
-      "j": 36,
-      "key": "08-036",
-      "title": "调查计划",
-      "zh": "先明确结构问题，记录改动，保留涂层证据，再选深化调查。内窥镜视野有限，开孔位置需事先商定。",
-      "en": [
-        "Planning a metalwork survey  Define structural questions  Record alterations  Preserve coating evidence  Target further investigation • What evidence would change the repair decision?",
-        "Access to concealed defects  Endoscopes provide limited views • Openings need agreed locations"
-      ],
-      "extra": "",
-      "img": "slides/08-036.jpg"
-    },
-    {
-      "i": 8,
-      "j": 37,
-      "key": "08-037",
-      "title": "隐蔽缺陷",
-      "zh": "查板后水分和铸造厚度不均。校准超声测厚，绘剩余完好截面分布。",
-      "en": [
-        "Hidden defects in ironwork  Moisture behind plates • Uneven casting thickness",
-        "Thickness and geometry  Map remaining sound material • Calibrate ultrasonic measurements"
-      ],
-      "extra": "",
-      "img": "slides/08-037.jpg"
-    },
-    {
-      "i": 8,
-      "j": 38,
-      "key": "08-038",
-      "title": "涂层与损伤解释",
-      "zh": "漆层保存历史，取样记录位置，老化会改色，清除前识别危害。损伤还可能来自超载、约束丧失、位移、撞击、火或制造缺陷，可与腐蚀叠加。",
-      "en": [
-        "Paint investigation  Layers record earlier finishes  Samples need context  Ageing changes colour  Identify hazards before removal",
-        "Interpreting damage  Overload and lost restraint  Movement and impact  Fire and manufacturing defects  Corrosion can act with other causes"
-      ],
-      "extra": "",
-      "img": "slides/08-038.jpg"
-    },
-    {
-      "i": 8,
-      "j": 39,
-      "key": "08-039",
-      "title": "渗透与磁粉",
-      "zh": "渗透检测需清洁相容表面，发现表面开口缺陷。磁粉法利用漏磁场吸附磁粉，适用于铁磁材料。",
-      "en": [
-        "Dye penetrant testing  Surface-opening discontinuities • Clean and compatible surfaces",
-        "Magnetic particle testing  Ferromagnetic materials • Leakage fields attract particles"
-      ],
-      "extra": "",
-      "img": "slides/08-039.jpg"
-    },
-    {
-      "i": 8,
-      "j": 40,
-      "key": "08-040",
-      "title": "超声与报告",
-      "zh": "根据内部界面反射识别异常，结合标定和几何解读。报告按位置记录成因、结构影响、结果、不确定性、优先级和复检安排。",
-      "en": [
-        "Ultrasonic testing  Reflections from internal interfaces • Calibration and geometry guide interpretation",
-        "The investigation report  Location-based records  Causes and structural significance  Results and uncertainties  Priorities and future inspection"
-      ],
-      "extra": "",
-      "img": "slides/08-040.jpg"
-    },
-    {
-      "i": 8,
-      "j": 41,
-      "key": "08-041",
-      "title": "最小干预",
-      "zh": "保留完好原物，结合受力需求解释裂缝，治理损伤机制，保证可靠传力与工艺相容，记录决定并安排维护。施工期间怎样保持稳定？",
-      "en": [
-        "Conservation and repair  Retention and minimum intervention  Reliable load paths  Compatible processes  Maintenance after completion",
-        "Minimum intervention  Retain sound fabric  Relate cracks to demand  Address the damage mechanism  Record each decision • How will the structure remain stable during the work?"
-      ],
-      "extra": "",
-      "img": "slides/08-041.jpg"
-    },
-    {
-      "i": 8,
-      "j": 42,
-      "key": "08-042",
-      "title": "荷载分担与热修",
-      "zh": "新增构件可减轻原件需求，刚度改变分配，须安排参与受力的顺序。拆卸有风险，热作会改变材料行为并需考虑现场防火。",
-      "en": [
-        "Strengthening and load sharing  Added members reduce demand  Stiffness changes load distribution  Engagement needs a sequence  Dismantling creates risks",
-        "Hot repair processes  Heating changes material behaviour • Fire precautions follow site conditions"
-      ],
-      "extra": "",
-      "img": "slides/08-042.jpg"
-    },
-    {
-      "i": 8,
-      "j": 43,
-      "key": "08-043",
-      "title": "热源与钎焊",
-      "zh": "火焰和电弧不同，热输入影响邻近金属，需按工艺控制预热与冷却。软钎焊和硬钎焊中填料金属先于母材熔化，表面准备决定黏结。",
-      "en": [
-        "Heat sources and control  Flames and arcs differ  Heat input affects nearby metal  Preheat and cooling need control  Selection follows the procedure",
-        "Soldering and brazing  Filler melts below the parent metal • Preparation governs bonding"
-      ],
-      "extra": "",
-      "img": "slides/08-043.jpg"
-    },
-    {
-      "i": 8,
-      "j": 44,
-      "key": "08-044",
-      "title": "熔焊",
-      "zh": "铸铁气焊令母材局部熔化，对温度梯度敏感。手工电弧焊用药皮保护熔池，先确认钢材可焊性。",
-      "en": [
-        "Gas fusion welding of cast iron  Local parent-metal melting • Sensitivity to thermal gradients",
-        "Manual metal arc welding  Coated electrode protects the pool • Steel weldability needs confirmation"
-      ],
-      "extra": "",
-      "img": "slides/08-044.jpg"
-    },
-    {
-      "i": 8,
-      "j": 45,
-      "key": "08-045",
-      "title": "气保焊与锻焊",
-      "zh": "MIG/MAG 连续送丝并以惰性或活性气体保护熔池。锻焊靠热态加工使表面结合，传统熟铁常用。",
-      "en": [
-        "MIG and MAG welding  Continuous wire feeds the arc • Gas protects the weld pool",
-        "Forge welding  Heated surfaces join through working • Traditional wrought iron fabrication"
-      ],
-      "extra": "",
-      "img": "slides/08-045.jpg"
-    },
-    {
-      "i": 8,
-      "j": 46,
-      "key": "08-046",
-      "title": "热铆与换铆",
-      "zh": "热铆钉填充孔洞，成形钉头夹持构件。更换时保持稳定并保护板和孔。",
-      "en": [
-        "Hot riveting  A heated rivet fills the hole • Formed heads retain the assembly",
-        "Replacing rivets  Maintain stability • Protect plates and holes"
-      ],
-      "extra": "",
-      "img": "slides/08-046.jpg"
-    },
-    {
-      "i": 8,
-      "j": 47,
-      "key": "08-047",
-      "title": "铸铁冷修",
-      "zh": "避免大幅热循环，仍需可靠机械传力。盖板跨过缺陷，由紧固件把力传向两侧。",
-      "en": [
-        "Cold repair of cast iron  Avoids a large thermal cycle • Mechanical transfer remains essential",
-        "Plating across a defect  Plates bridge damaged material • Fasteners transfer force"
-      ],
-      "extra": "",
-      "img": "slides/08-047.jpg"
-    },
-    {
-      "i": 8,
-      "j": 48,
-      "key": "08-048",
-      "title": "螺柱与纤维补强",
-      "zh": "螺纹件跨越断口，受剩余截面限制。粘贴纤维靠胶层传力，需检查端部剥离和锚固。",
-      "en": [
-        "Studded repairs  Threaded elements bridge a break • Remaining section limits capacity",
-        "Bonded fibre reinforcement  Adhesive transfers force • End peeling and anchorage matter"
-      ],
-      "extra": "",
-      "img": "slides/08-048.jpg"
-    },
-    {
-      "i": 8,
-      "j": 49,
-      "key": "08-049",
-      "title": "金属缝合",
-      "zh": "锁键或销钉跨缝，借孔形成机械咬合。适合不宜加热处，受壁厚和可达性限制。",
-      "en": [
-        "Metal stitching  Locks or pins cross a crack • Holes create mechanical engagement",
-        "Stitching benefits and limits  Useful where heating is undesirable • Thickness and access constrain use"
-      ],
-      "extra": "",
-      "img": "slides/08-049.jpg"
     },
     {
       "i": 8,
       "j": 50,
       "key": "08-050",
       "title": "表面准备",
-      "zh": "评估金属和原漆，选择可控清理，触及板缝等薄弱处。去松锈和污染，保留有价值的完好原物，清洁度及粗糙度符合体系后再涂装。",
-      "en": [
-        "Surface preparation  Corrosion between plates: preparation must reach vulnerable details.  Assess the metal and surviving paint  Choose a controlled cleaning method  Accept the surface before coating",
-        "What preparation must achieve  A worker spray-coats a steel beam in the finishing shop.  Remove loose rust and contamination  Retain sound, significant historic fabric  Match cleanliness and profile to the system"
-      ],
-      "extra": "",
+      "zh": "先评估原漆与基材，清除松锈和污染，减少历史表面损失。",
+      "en": [],
+      "extra": "Assess old paint and the substrate, then remove loose rust and contaminants with minimal surface loss.",
       "img": "slides/08-050.jpg"
-    },
-    {
-      "i": 8,
-      "j": 51,
-      "key": "08-051",
-      "title": "旧漆证据与风险",
-      "zh": "先记录有意义的历史层，考虑铅和铬酸盐检测、围护与废物处理。热剥离可能损伤周边，化学残留影响黏结，应小范围试验。",
-      "en": [
-        "Old paint: evidence and hazards  Historic white-lead paint advertisement; historical evidence, not a product recommendation.  Record significant layers before removal  Lead or chromate may require testing  Plan containment, access and waste handling",
-        "Thermal and chemical removal  After chemical stripping, workers brush and scrape residue from the cast-iron moulding.  Heat can damage metal and adjacent fabric  Chemical residues can impair adhesion  Use small trials to establish compatibility"
-      ],
-      "extra": "",
-      "img": "slides/08-051.jpg"
-    },
-    {
-      "i": 8,
-      "j": 52,
-      "key": "08-052",
-      "title": "涂装顺序与干磨料",
-      "zh": "先治进水并修完构件，再去污染、验基面、按条件涂装。磨料和压力影响表面轮廓，试验控制历史金属损失，按涂装要求验收。",
-      "en": [
-        "Preparation and coating sequence  Laboratory coating panels, FHWA Fig. 3: controlled preparation supports comparison.  Fix water entry and complete repairs  Remove contamination; check the surface  Apply the specified system within its limits",
-        "Dry abrasive cleaning  Historical abrasive comparison. Values are examples, not universal acceptance limits.  Media and pressure affect the resulting profile  Use trials to control loss of historic metal  Accept the surface against the coating specification"
-      ],
-      "extra": "",
-      "img": "slides/08-052.jpg"
-    },
-    {
-      "i": 8,
-      "j": 53,
-      "key": "08-053",
-      "title": "湿磨料和水射流",
-      "zh": "水可抑尘，需收集污染废水并检查闪锈及添加剂相容性。水射流效果受压力、喷嘴、可达性影响，可能保留原粗糙度，涂前查盐和闪锈。",
-      "en": [
-        "Wet abrasive cleaning  Wet abrasive blast cleaning. Source: SteelConstruction.info.  Water reduces some airborne dust  Collect contaminated runoff and waste  Check flash rust and additive compatibility",
-        "Water jetting  Ultra-high-pressure water cleaning. Source: SteelConstruction.info.  Pressure, nozzle and access govern cleaning  An existing surface profile may remain  Check salts, flash rust and readiness to coat"
-      ],
-      "extra": "",
-      "img": "slides/08-053.jpg"
-    },
-    {
-      "i": 8,
-      "j": 54,
-      "key": "08-054",
-      "title": "历史涂饰",
-      "zh": "保护与外观并重，漆层和颜色保存早期设计证据，新处理需适配保留材料。包浆保护有限，要结合现况和环境。",
-      "en": [
-        "Historic coatings  Decorative gilded finish: appearance is part of the conservation problem.  Protection and appearance work together  Paint layers preserve evidence of earlier work  New treatment must suit retained material",
-        "Protection and decoration  Original lecture example of decorative surface treatment.  Colour can record architectural intent  Patination offers limited protection  Condition and exposure still govern treatment"
-      ],
-      "extra": "",
-      "img": "slides/08-054.jpg"
-    },
-    {
-      "i": 8,
-      "j": 55,
-      "key": "08-055",
-      "title": "镀锌与漆膜",
-      "zh": "清理、浸镀会影响原件，评估空腔、排液和变形并试做。颜料赋色及其他性能，黏结剂成连续膜，溶剂或水帮助施工。",
-      "en": [
-        "Galvanizing historic metalwork  Galvanizing sequence. Original figure credit: American Galvanizers Association.  Cleaning and immersion affect the component  Voids, drainage and distortion need review  Use specialist assessment and trials",
-        "Paint ingredients and film formation  Paint ingredients and linseed oil: formulation affects application and curing.  Pigment provides colour and other properties  Binder forms the continuous film  Solvent or water assists application"
-      ],
-      "extra": "",
-      "img": "slides/08-055.jpg"
-    },
-    {
-      "i": 8,
-      "j": 56,
-      "key": "08-056",
-      "title": "传统颜料与饰面",
-      "zh": "铅白、铅丹用途各异，氧化物及铬酸盐需鉴别，颜色不能确定成分或安全性。清漆、沥青饰面老化不同，贴金依赖底层，清除前记录试验。",
-      "en": [
-        "Historic pigments and paint evidence  White-lead pigment and a red-oxide primer example; colour is only an identification clue.  White lead and red lead had different uses  Oxide and chromate pigments need identification  Colour alone cannot establish composition or safety",
-        "Historic finishes and conservation  Varnish examples on wood; illustrations of a finish family, not a metal-coating specification.  Varnishes and bituminous finishes age differently  Gilding depends on its preparation layers  Record evidence and test removal methods"
-      ],
-      "extra": "",
-      "img": "slides/08-056.jpg"
     },
     {
       "i": 8,
       "j": 57,
       "key": "08-057",
       "title": "现代涂层",
-      "zh": "底漆接触基材，中间层构筑防护，面漆提供颜色和耐候性。按暴露和旧漆比较醇酸、水性、环氧、聚氨酯体系，核实富锌底漆要求和层间相容。",
-      "en": [
-        "Modern coating systems  Layers in a protective paint system. Source: SteelConstruction.info.  Primer: contact with the prepared metal  Intermediate coats: build the protective system  Finish: colour and resistance to exposure",
-        "Coating selection for existing metalwork  Coated steel attachments, FHWA Fig. 4: geometry and access affect the practical choice.  Match the system to exposure and retained paint  Compare alkyd, water-based, epoxy and polyurethane options  Confirm zinc-rich primer requirements and layer compatibility"
-      ],
-      "extra": "",
-      "img": "slides/08-057.jpg"
-    },
-    {
-      "i": 8,
-      "j": 58,
-      "key": "08-058",
-      "title": "转锈剂与施工",
-      "zh": "先除松锈和盐，转锈剂处理残锈但不能恢复截面。刷、滚、喷涂受几何与空间制约，边缘难点先做条带预涂。",
-      "en": [
-        "Rust converters: role and limits  Rust-converter examples from the original lecture; product images do not establish suitability.  Chemical treatment acts on remaining corrosion  Remove loose rust and salts first  Check compatibility; lost metal is not restored",
-        "Brush, roller and spray application  Airless spray application. SteelConstruction.info; image courtesy of Mabey Bridge Ltd.  Geometry and access affect coverage  Stripe coats target edges and difficult details  Match equipment and settings to the coating"
-      ],
-      "extra": "",
-      "img": "slides/08-058.jpg"
-    },
-    {
-      "i": 8,
-      "j": 59,
-      "key": "08-059",
-      "title": "检查与热喷涂",
-      "zh": "涂前查环境和处理状况，施工及完工检查湿膜和干膜，记录缺陷、修补及复检通道。热喷锌或铝依赖基面附着，按体系封闭、罩面和检验。",
-      "en": [
-        "Coating inspection and maintenance  Example of a dry-film-thickness gauge. Source: DeFelsko. Display is not an acceptance limit.  Before coating: preparation and conditions  During and after coating: wet and dry film checks  Record defects, repairs and future inspection access",
-        "Thermal sprayed metal coatings  Zinc thermal spraying, also called metallizing. Source: American Galvanizers Association.  Zinc or aluminium forms a protective metal layer  Preparation controls adhesion  Sealers, topcoats and inspection follow the system"
-      ],
-      "extra": "",
-      "img": "slides/08-059.jpg"
-    },
-    {
-      "i": 8,
-      "j": 60,
-      "key": "08-060",
-      "title": "Corona 人行桥",
-      "zh": "威尼斯1850–1852年铸铁桥。以脆断、撞击、室内和现场证据、芳纶纤维复材 AFRP 与监测为线索。",
-      "en": [
-        "CORONA FOOTBRIDGE  Corona footbridge case  Historic cast iron in Venice  Brittle fracture and impact  Laboratory and field evidence  AFRP and monitoring",
-        "CORONA FOOTBRIDGE  Corona footbridge, Venice  Cast iron bridge, 1850–1852 • Aramid fibre reinforcement"
-      ],
-      "extra": "",
-      "img": "slides/08-060.jpg"
-    },
-    {
-      "i": 8,
-      "j": 61,
-      "key": "08-061",
-      "title": "撞击环境",
-      "zh": "铸铁受拉延性低，邻桥损伤触发调查。水上交通带来撞击情景，也限制现场施工。",
-      "en": [
-        "CORONA FOOTBRIDGE  Brittle fracture and impact  Limited tensile ductility • Nearby bridge damage motivated investigation",
-        "CORONA FOOTBRIDGE  Venice as an operating environment  Water traffic surrounds bridges • Access constrains conservation"
-      ],
-      "extra": "",
-      "img": "slides/08-061.jpg"
-    },
-    {
-      "i": 8,
-      "j": 62,
-      "key": "08-062",
-      "title": "加固前调查",
-      "zh": "检查材质及铸件，测试黏结、环境影响和试件破坏模式。清洁基底并试贴。区分试件证据与桥梁证据。",
-      "en": [
-        "CORONA FOOTBRIDGE  Investigation before strengthening  Material and casting examination  Bond and environmental tests  Specimen failure mechanisms  Evidence informs repair design • Which conclusions are supported at specimen and bridge scale?",
-        "CORONA FOOTBRIDGE  Preparation and bond quality  Clean substrate for adhesive contact • Trial application"
-      ],
-      "extra": "",
-      "img": "slides/08-062.jpg"
-    },
-    {
-      "i": 8,
-      "j": 63,
-      "key": "08-063",
-      "title": "两种试验",
-      "zh": "带缺口铸铁试件四点弯曲比较补强布局，夏比冲击试验比较加固组与对照组吸收能量。",
-      "en": [
-        "CORONA FOOTBRIDGE  Four-point bending tests  Notched cast iron specimens • Reinforcement configurations compared",
-        "CORONA FOOTBRIDGE  Charpy impact tests  Reinforced and reference specimens • Absorbed energy comparison"
-      ],
-      "extra": "",
-      "img": "slides/08-063.jpg"
-    },
-    {
-      "i": 8,
-      "j": 64,
-      "key": "08-064",
-      "title": "数值与现场",
-      "zh": "模拟给定质量和速度，假定接触、支承、材料及黏结模型，结论需判断。现场处理基面和底漆、铺纤维及树脂、控制环境和固化并留档。",
-      "en": [
-        "CORONA FOOTBRIDGE  Numerical impact scenario  Defined mass and velocity  Assumed contact and supports  Material and bond models  Results require engineering judgement",
-        "CORONA FOOTBRIDGE  Field installation of AFRP  Preparation and primer  Fibre and resin application  Environmental and curing controls  Installation records"
-      ],
-      "extra": "",
-      "img": "slides/08-064.jpg"
-    },
-    {
-      "i": 8,
-      "j": 65,
-      "key": "08-065",
-      "title": "加固后的监测",
-      "zh": "加固后记录桥梁状况与响应，建立基线。之后定期复查黏结界面。",
+      "zh": "底漆附着，中间层形成防护屏障，面漆耐候并提供颜色。",
       "en": [],
-      "extra": "Establish a baseline for the bridge condition and response. Reinspect the bonded interface over time.",
-      "img": "slides/08-065.jpg"
+      "extra": "Primer provides adhesion, intermediate coats build a barrier and the topcoat resists weathering.",
+      "img": "slides/08-057.jpg"
     },
     {
       "i": 9,
       "j": 3,
       "key": "09-003",
       "title": "迁移定义",
-      "zh": "把结构从一处移至另一处。可拆解后重组，如大型木构或砌体，也可整体运输。关键是保持完整性和使用功能。",
-      "en": [
-        "A structure relocation is the process of moving  a structure from one location to another. • disassembling and then reassembling it at the  required destination (large timber or masonry  structure) • transporting it whole • How to maintain the integrity of the building? • How to maintain the function of the building?"
-      ],
-      "extra": "",
+      "zh": "可拆解后异地重组，也可保留原有连接整体平移或旋转。",
+      "en": [],
+      "extra": "The structure can be reassembled elsewhere or moved intact by translation or rotation.",
       "img": "slides/09-003.jpg"
-    },
-    {
-      "i": 9,
-      "j": 4,
-      "key": "09-004",
-      "title": "运动方式",
-      "zh": "从原址到新址可平移、旋转或两者组合。",
-      "en": [
-        "Translation • Rotation  Original place  New place"
-      ],
-      "extra": "",
-      "img": "slides/09-004.jpg"
     },
     {
       "i": 9,
       "j": 5,
       "key": "09-005",
       "title": "迁移动机",
-      "zh": "城市更新、买方或业主意愿（景观、卖地留房）、保护有历史价值或原址处境危险的建筑。",
-      "en": [
-        "A redevelopment, such as urban regeneration, could  cause a relocation. • It has been purchased and the buyer wishes to move  it, for reasons such as the scenery from the building. The owner might also sell the land that the building is on, but keep the building. • to preserve it for historic interest. Such a move could  be made because a building is in danger at its present location.  Reasons for moving a structure"
-      ],
-      "extra": "",
+      "zh": "城市更新、产权变化与遗产保护是三种常见动因。",
+      "en": [],
+      "extra": "Urban renewal, ownership changes and conservation can motivate relocation.",
       "img": "slides/09-005.jpg"
-    },
-    {
-      "i": 9,
-      "j": 6,
-      "key": "09-006",
-      "title": "上海音乐厅",
-      "zh": "建于1930年。因城市更新于2003年迁移，初升1.7 m，平移66.46 m。",
-      "en": [
-        "Shanghai Concert Hall  Shanghai Concert Hall was built in 1930. It was raised up 1.7 m, pushed 66.46 m, and relocated in a new place in 2003  Due to urban regeneration"
-      ],
-      "extra": "",
-      "img": "slides/09-006.jpg"
-    },
-    {
-      "i": 9,
-      "j": 7,
-      "key": "09-007",
-      "title": "迁移分步",
-      "zh": "先脱离原基础顶升1.7 m，向东南移动约66.4 m，再提升1.68 m，落到新基座。两页对水平距离的精度不同。",
-      "en": [
-        "Lifting the entire concert hall 1.7 meters from its original  foundations • Moving the entire building 66.4 meters southeastwards to  its present location • Lifting the building another 1.68 meters and lowering and  positioning it down on a new base  Due to urban regeneration"
-      ],
-      "extra": "",
-      "img": "slides/09-007.jpg"
-    },
-    {
-      "i": 9,
-      "j": 10,
-      "key": "09-010",
-      "title": "液压台车",
-      "zh": "美国特拉华州纽瓦克住宅搬移。",
-      "en": [
-        "Hydraulic dolly system moving a house in Newark, Delaware  Due to the owner for some reasons"
-      ],
-      "extra": "",
-      "img": "slides/09-010.jpg"
     },
     {
       "i": 9,
       "j": 12,
       "key": "09-012",
       "title": "与重建比较",
-      "zh": "课件估计节约成本30%–60%、时间25%–30%，并减少建筑垃圾、扬尘和噪声。适用性取决于具体项目。",
-      "en": [
-        "Advantages for building relocation • Save cost by 30%~60% • Save time by 25%~30% • Environmental protection: less construction  waste, dust, and noise.  As compared with rebuilding a new one"
-      ],
-      "extra": "",
+      "zh": "课件给出的时间与成本节约幅度属于估算，移位也可减少垃圾、扬尘和噪声。",
+      "en": [],
+      "extra": "The lecture estimates potential time and cost savings. Relocation may also reduce waste, dust and noise.",
       "img": "slides/09-012.jpg"
-    },
-    {
-      "i": 9,
-      "j": 14,
-      "key": "09-014",
-      "title": "20世纪初体系",
-      "zh": "顶升与支承、平移轨道、推或拉的牵引系统、旋转技术。",
-      "en": [
-        "New relocation techniques were developed in  early 20th century. The system consists of  Development of building relocation techniques • Raising/supporting technique • Translation track • Traction (pushing or pulling) technique • Rotation technique"
-      ],
-      "extra": "",
-      "img": "slides/09-014.jpg"
-    },
-    {
-      "i": 9,
-      "j": 16,
-      "key": "09-016",
-      "title": "科学馆的顶升与转向",
-      "zh": "1899 年，爱荷华大学迁移约 6,000 吨的科学馆。木托梁与 800 台千斤顶负责顶升支承，675 根滚轴配合 30 台千斤顶推进，螺旋千斤顶完成 180° 转向。",
-      "en": [],
-      "extra": "At the University of Iowa, timber beams and 800 jacks supported the 6,000-ton Science Hall. The team used 675 rollers, 30 pushing jacks and screw jacks to turn the building through 180 degrees.",
-      "img": "slides/09-016.jpg"
-    },
-    {
-      "i": 9,
-      "j": 17,
-      "key": "09-017",
-      "title": "纽约帝国剧院",
-      "zh": "1912年建，约3700吨。1997年整体脱离基础向西移动168英尺，约51 m。",
-      "en": [
-        "The Empire Theater on 42nd Street, NY  The whole Empire Theater, built in 1912, the 3,700 ton structure was lifted from its foundation and moved 168 feet (51m) westwards in 1997."
-      ],
-      "extra": "",
-      "img": "slides/09-017.jpg"
-    },
-    {
-      "i": 9,
-      "j": 18,
-      "key": "09-018",
-      "title": "托换手绘",
-      "zh": "柱两侧设置支承，通过横梁把柱荷载转至千斤顶。",
-      "en": [],
-      "extra": "The beam picks up the column load and transfers it to jacks on either side.",
-      "img": "slides/09-018.jpg"
-    },
-    {
-      "i": 9,
-      "j": 19,
-      "key": "09-019",
-      "title": "移动层剖面",
-      "zh": "读图时沿上部柱、支承构件、滑动界面到临时基础依次说明。",
-      "en": [],
-      "extra": "The temporary foundation supports the moving assembly beneath the column.",
-      "img": "slides/09-019.jpg"
-    },
-    {
-      "i": 9,
-      "j": 20,
-      "key": "09-020",
-      "title": "推进机构",
-      "zh": "图示千斤顶、反力构件和轨道的相对位置。",
-      "en": [],
-      "extra": "The jack pushes against a reaction bracket along the track.",
-      "img": "slides/09-020.jpg"
-    },
-    {
-      "i": 9,
-      "j": 21,
-      "key": "09-021",
-      "title": "水路迁移",
-      "zh": "约165吨、3200平方英尺的建筑由驳船从 Patchogue 运至火岛 Davis Park。",
-      "en": [
-        "Moved by barge from Patchogue to Davis Park, Fire Island, it weighed 165 tons and was 3,200 square feet."
-      ],
-      "extra": "",
-      "img": "slides/09-021.jpg"
-    },
-    {
-      "i": 9,
-      "j": 23,
-      "key": "09-023",
-      "title": "平板车轮组",
-      "zh": "观察运输平台下的轮组。",
-      "en": [
-        "Flatbed wheel"
-      ],
-      "extra": "The slide shows a wheel assembly beneath a flatbed used to move a building.",
-      "img": "slides/09-023.jpg"
     },
     {
       "i": 9,
       "j": 24,
       "key": "09-024",
       "title": "自行式模块运输车 SPMT",
-      "zh": "密集多轮平台，可运输大型桥段、炼油设备、电机等超出普通卡车能力的重物。",
-      "en": [
-        "Self-propelled modular transporter  A self-propelled modular transporter or sometimes self-propelled modular trailer (SPMT) is a platform vehicle with a large array of wheels. SPMTs are used for transporting massive objects such as large bridge sections, oil refining equipment, motors and other objects that are too big or heavy for trucks."
-      ],
-      "extra": "",
-      "img": "slides/09-024.jpg"
-    },
-    {
-      "i": 9,
-      "j": 25,
-      "key": "09-025",
-      "title": "多轮运输实例",
-      "zh": "房屋及大体量构件由多轴车组承托。",
+      "zh": "SPMT 是自行式模块运输车，多轴轮组可以承托重物。",
       "en": [],
-      "extra": "Several axle lines distribute the load under the transport platform.",
-      "img": "slides/09-025.jpg"
-    },
-    {
-      "i": 9,
-      "j": 26,
-      "key": "09-026",
-      "title": "哥本哈根机场",
-      "zh": "1999年9月18至19日夜间临时关闭机场，用755个计算机遥控车轮将 Lauritzen 航站楼跨跑道运送超过2 km。",
-      "en": [
-        "On the night between the 18th and 19th September 1999, the Copenhagen Airport in Denmark was shortly closed while the Lauritzen Terminal was transported more than two kilometres across the runways on 755 wheels, which were remote-controlled by computer."
-      ],
-      "extra": "",
-      "img": "slides/09-026.jpg"
+      "extra": "A self-propelled modular transporter distributes heavy loads across multiple axles.",
+      "img": "slides/09-024.jpg"
     },
     {
       "i": 9,
       "j": 27,
       "key": "09-027",
       "title": "整体平移示意",
-      "zh": "上部结构、托换平台、滚轴、轨道、下托梁构成竖向传力链，液压千斤顶借反力架推移。",
-      "en": [
-        "Design and operation  Reaction bracket  Joist  Hydraulic jack Structure  Colosseum  Track Roller  Platform"
-      ],
-      "extra": "",
+      "zh": "沿原墙柱、平台、滚轴、轨道和支承梁追踪竖向荷载到地基。",
+      "en": [],
+      "extra": "Follow the load from the walls through the platform, rollers, tracks and beams to the ground.",
       "img": "slides/09-027.jpg"
     },
     {
@@ -4747,11 +2079,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 28,
       "key": "09-028",
       "title": "各系统职责",
-      "zh": "原址、沿途及新址都需要支承与路径。平台托住建筑并向梁传力，有滚动、滑动、轮式三类，还要设计平台与新基础连接。",
-      "en": [
-        "Joist and track act as a foundation and a path  during moving: at the original place, along the  path, at the new place • Platform acts as a support for the structure and is  used to transfer the upper load onto the joist • Traction system: roller type, sliding type and  wheel type • Connection design between platform and new  foundation"
-      ],
-      "extra": "",
+      "zh": "从原址到沿途再到新址，每次支承转换都要保持传力连续。",
+      "en": [],
+      "extra": "Maintain a continuous load path as support transfers from the original foundation to the route and the new site.",
       "img": "slides/09-028.jpg"
     },
     {
@@ -4759,11 +2089,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 29,
       "key": "09-029",
       "title": "迁前调查",
-      "zh": "收集岩土、设计、施工、使用及环境资料，核查总沉降、差异沉降、倾斜、沿途地基承载力、构件强度和裂缝。",
-      "en": [
-        "Identification and inspection • To collect the geotechnical investigation report,  design drawings, construction information, service  condition, environmental condition, an so on. • To check the settlement, differential settlement  and tilt of building. • To check the bearing capacity of subsoil along the  designed moving path • To check the strength, cracks of structure  elements"
-      ],
-      "extra": "",
+      "zh": "核对地勘与使用记录，调查沉降、倾斜、裂缝及沿途地基条件。",
+      "en": [],
+      "extra": "Review records, inspect settlement, tilt and cracks, and check ground conditions along the route.",
       "img": "slides/09-029.jpg"
     },
     {
@@ -4778,150 +2106,22 @@ const { Q, P, N, notes, vocab, more } = {
     },
     {
       "i": 9,
-      "j": 31,
-      "key": "09-031",
-      "title": "差异沉降定义",
-      "zh": "两点竖向沉降量之差，图示最大最小值及点距 L。",
-      "en": [
-        "Definition of differential settlement"
-      ],
-      "extra": "Differential settlement is the difference in vertical movement between two points.",
-      "img": "slides/09-031.jpg"
-    },
-    {
-      "i": 9,
-      "j": 34,
-      "key": "09-034",
-      "title": "塔身倾斜的成因",
-      "zh": "比萨多座塔楼出现倾斜。怎样用地层与基础证据区分地基沉降和有意设计的倾斜？",
-      "en": [],
-      "extra": "Several towers in Pisa lean. What foundation and ground evidence would help distinguish settlement from an intentional inclination?",
-      "img": "slides/09-034.jpg"
-    },
-    {
-      "i": 9,
-      "j": 35,
-      "key": "09-035",
-      "title": "地层剖面",
-      "zh": "识别粉土、砂层、不同深度黏土、地下水与基础位置。",
-      "en": [],
-      "extra": "The soil profile shows layers of sand, silt and clay beneath the foundation.",
-      "img": "slides/09-035.jpg"
-    },
-    {
-      "i": 9,
-      "j": 36,
-      "key": "09-036",
-      "title": "纠倾案例",
-      "zh": "课件图示约830吨铅块配重及取土纠倾。",
-      "en": [
-        "How to rehab it back?  830 tons lead block  Dig the soil out"
-      ],
-      "extra": "",
-      "img": "slides/09-036.jpg"
-    },
-    {
-      "i": 9,
-      "j": 38,
-      "key": "09-038",
-      "title": "历史建筑裂缝",
-      "zh": "记录裂缝位置和走向，再联系变形。",
-      "en": [
-        "cracks in historic building"
-      ],
-      "extra": "Document the location and direction of cracks before relating them to building movement.",
-      "img": "slides/09-038.jpg"
-    },
-    {
-      "i": 9,
       "j": 40,
       "key": "09-040",
       "title": "分材料加固",
-      "zh": "混凝土可增大截面、预应力、粘钢或碳纤维。木构可钢丝或纤维缠绕、夹板、局部托换。砌体可夹板、灌浆、钢框架。",
-      "en": [
-        "Reinforcement and repair • Structural reinforcement • Concrete structure: increasing cross section,  prestressing method, pasting steel plate and  carbon fibre • Timber structure: Steel/fibre wire winding method,  clamping plate, local underpinning • Masonry structure: clamping plate, grouting, and  steel frame"
-      ],
-      "extra": "",
+      "zh": "对照混凝土增大截面、木构夹固与砌体灌浆。",
+      "en": [],
+      "extra": "Compare section enlargement in concrete, clamping in timber and grouting in masonry.",
       "img": "slides/09-040.jpg"
-    },
-    {
-      "i": 9,
-      "j": 41,
-      "key": "09-041",
-      "title": "混凝土",
-      "zh": "增大截面法。",
-      "en": [
-        "Concrete structure  Increase cross section"
-      ],
-      "extra": "",
-      "img": "slides/09-041.jpg"
-    },
-    {
-      "i": 9,
-      "j": 42,
-      "key": "09-042",
-      "title": "预应力",
-      "zh": "通过预先施力调整构件受力。",
-      "en": [
-        "Prestressing method"
-      ],
-      "extra": "Prestressing changes the force distribution by applying a force to the member in advance.",
-      "img": "slides/09-042.jpg"
-    },
-    {
-      "i": 9,
-      "j": 43,
-      "key": "09-043",
-      "title": "外贴加固",
-      "zh": "对比粘贴碳纤维与粘钢。",
-      "en": [],
-      "extra": "Compare externally bonded carbon fibre with bonded steel plates.",
-      "img": "slides/09-043.jpg"
-    },
-    {
-      "i": 9,
-      "j": 44,
-      "key": "09-044",
-      "title": "木结构",
-      "zh": "观察托梁、临时支撑、斜撑和夹固细部。",
-      "en": [
-        "Timber structure"
-      ],
-      "extra": "The photographs show supports, bracing and metal fittings used in timber repairs.",
-      "img": "slides/09-044.jpg"
-    },
-    {
-      "i": 9,
-      "j": 45,
-      "key": "09-045",
-      "title": "砌体结构",
-      "zh": "灰缝嵌筋、网层及钢框支撑照片。",
-      "en": [
-        "Masonry structure"
-      ],
-      "extra": "The images show how a crack can be bridged at the bed joints and how a wall may be reinforced.",
-      "img": "slides/09-045.jpg"
-    },
-    {
-      "i": 9,
-      "j": 46,
-      "key": "09-046",
-      "title": "裂缝处理",
-      "zh": "对照注填、跨缝连接等工序。",
-      "en": [],
-      "extra": "Compare filling a crack with stitching across it. Identify which detail transfers force across the crack.",
-      "img": "slides/09-046.jpg"
     },
     {
       "i": 9,
       "j": 47,
       "key": "09-047",
       "title": "荷载组合",
-      "zh": "恒、活、风、地震及移动牵引力。区分仅迁移期受力的临时构件和永久构件，后者风震作用可按新建情形考虑。",
-      "en": [
-        "Load and load combination • Dead load, live load, wind load, seismic load,  traction load during moving • Some components only work during moving,  thus their reliability can be reduced properly. • Regarding permanent component, the wind  load, seismic load can be considered as  equal to building a new building."
-      ],
-      "extra": "",
+      "zh": "区分恒载、活载、风、地震和牵引作用，再区分永久与临时构件。",
+      "en": [],
+      "extra": "Consider dead, live, wind, seismic and traction loads, distinguishing permanent members from temporary supports.",
       "img": "slides/09-047.jpg"
     },
     {
@@ -4929,119 +2129,39 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 48,
       "key": "09-048",
       "title": "临时工况假设",
-      "zh": "课件例对仅迁移期工作的构件采用十年一遇风并忽略地震，低速移动引起的加速度较小。这是课件假定，不能直接套用到其他项目。",
-      "en": [
-        "Load and load combination • Regarding the component only working  during moving, the decade wind can be used  while the seismic load can be neglected. • The acceleration induced by building moving  is small, since the moving speed is slow."
-      ],
-      "extra": "",
+      "zh": "本课临时移位工况采用十年一遇风、忽略地震。低速影响的是运动加速度，两者应分开解释。",
+      "en": [],
+      "extra": "The moving-only example uses a ten-year wind and neglects earthquakes. Low speed relates to acceleration during the move.",
       "img": "slides/09-048.jpg"
-    },
-    {
-      "i": 9,
-      "j": 49,
-      "key": "09-049",
-      "title": "牵引系统",
-      "zh": "滚轴式、滑动式和轮式。",
-      "en": [
-        "Traction system design • roller type, sliding type and wheel  type"
-      ],
-      "extra": "",
-      "img": "slides/09-049.jpg"
     },
     {
       "i": 9,
       "j": 50,
       "key": "09-050",
       "title": "滚轴式",
-      "zh": "阻力小、快、振动小、操作方便，但重压下滚轴会变形。课件列直径40–100 mm，可用实心钢或填高强混凝土、聚合物的无缝钢管。",
-      "en": [
-        "Traction system design • roller type  Advantages: small resistance, fast moving speed,  small vibration, easy operation  Disadvantage: large bearing load to cause roller  deformation  Roller diameter: 40~100mm  Category: solid steel roller, seamless steel tube with  high strength concrete or polymer"
-      ],
-      "extra": "",
+      "zh": "滚动阻力小，但重载下要留意滚轴变形。",
+      "en": [],
+      "extra": "Rolling resistance is low, but rollers can deform under heavy loads.",
       "img": "slides/09-050.jpg"
-    },
-    {
-      "i": 9,
-      "j": 51,
-      "key": "09-051",
-      "title": "滚轴布置",
-      "zh": "整体布置与局部布置，联系承重墙和承重柱位置。",
-      "en": [
-        "Distribution type: integral arrangement, local  arrangement  Traction system design  Load-bearing wall Load-bearing pillar"
-      ],
-      "extra": "",
-      "img": "slides/09-051.jpg"
     },
     {
       "i": 9,
       "j": 52,
       "key": "09-052",
       "title": "滑动和轮式",
-      "zh": "滑动平稳、抗风好、振动小、操作方便但摩擦大。课件将普通轮式用于较轻结构长距离移动，另见重型 SPMT。",
-      "en": [
-        "Traction system design • sliding type  Advantages: smooth and steady, good resistance to  wind, small vibration, easy operation  Disadvantage: large friction • wheel type  Advantages: long distance moving  Disadvantage: light structure  I-beam"
-      ],
-      "extra": "",
+      "zh": "滑动平稳但摩擦大。轮式适合长距离运输。",
+      "en": [],
+      "extra": "Sliding is smooth but involves more friction. Wheeled transport suits longer distances.",
       "img": "slides/09-052.jpg"
-    },
-    {
-      "i": 9,
-      "j": 53,
-      "key": "09-053",
-      "title": "启动牵引",
-      "zh": "所示试验中启动牵引力较移动中高约25%。看峰值与稳定段的区别。",
-      "en": [
-        "Traction system design  F/kN  s/mm 5mm  G=111kN  1.2G  1.4G  Roller D=18mm  Starting traction is 25% greater than the traction during moving.  Starting traction  Traction during moving"
-      ],
-      "extra": "",
-      "img": "slides/09-053.jpg"
-    },
-    {
-      "i": 9,
-      "j": 54,
-      "key": "09-054",
-      "title": "直径效应",
-      "zh": "本试验中滚轴直径增大，启动牵引力减小，摩擦系数约0.015–0.03。",
-      "en": [
-        "Traction system design  F/kN  G 1.2G 1.4G  D=18mm  D=40mm  D=60mm  The starting traction is reduced with increase of roller diameter. The friction coefficient is in a range 0.015~0.03"
-      ],
-      "extra": "",
-      "img": "slides/09-054.jpg"
-    },
-    {
-      "i": 9,
-      "j": 55,
-      "key": "09-055",
-      "title": "现场测试",
-      "zh": "现场摩擦系数约0.036–0.08，图示启动牵引力随建筑重量近似线性增加。勿混用实验室范围。",
-      "en": [
-        "Traction system design • Field test  y = 0.0341x + 661.03  R² = 0.9636  0  2000  4000  6000  8000  10000  12000  14000  0 100000 200000 300000 400000  Starting traction/kN  Weight of building/kN  The friction coefficient in field is in a range 0.036~0.08"
-      ],
-      "extra": "",
-      "img": "slides/09-055.jpg"
-    },
-    {
-      "i": 9,
-      "j": 56,
-      "key": "09-056",
-      "title": "估算公式",
-      "zh": "F=kfG，G 为重量，f 为摩擦系数，k 计入直径、滚轴压力及轨道平整度，通常1.5–2.0。该式未计润滑，课件估计润滑可减牵引力约25%。",
-      "en": [
-        "Traction system design  F=kfG  Based on the above analysis, the change in traction during moving is approximately linear with the structure weight.  F is the traction; k is the modified coefficient considering the diameter of roller, pressures applied on the roller and the flatness of track, typically from 1.5 to 2.0; f is the frictional coefficient; G is the structure weight. The effect of lubricant is not considered, which would reduce the traction by 25%."
-      ],
-      "extra": "",
-      "img": "slides/09-056.jpg"
     },
     {
       "i": 9,
       "j": 57,
       "key": "09-057",
       "title": "顶推",
-      "zh": "反力架在建筑后方。移动后要在千斤顶后续设反力架，不便长距离施工。",
-      "en": [
-        "Type of driving force design • Pushing type  The reaction bracket is installed on the back of building. With the building moving, additional brackets have to be behind jack. It is hard for long distance relocation."
-      ],
-      "extra": "",
+      "zh": "顶推时反力架在建筑后方。",
+      "en": [],
+      "extra": "In a pushing system the reaction frame is behind the building.",
       "img": "slides/09-057.jpg"
     },
     {
@@ -5049,11 +2169,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 58,
       "key": "09-058",
       "title": "牵拉",
-      "zh": "反力架在建筑前方，高强钢绞线一端接千斤顶，另一端接平台。",
-      "en": [
-        "Type of driving force design • Pulling type  The reaction bracket is installed in the front of building. One end of high strength steel strand is fixed to the jack, and the other end is fixed to the platform."
-      ],
-      "extra": "",
+      "zh": "牵拉时反力架在前方，钢绞线把拉力传给平台。",
+      "en": [],
+      "extra": "In a pulling system strands transfer force from the front to the platform.",
       "img": "slides/09-058.jpg"
     },
     {
@@ -5061,567 +2179,29 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 59,
       "key": "09-059",
       "title": "托换平台",
-      "zh": "与原承重构件可靠连接，接收竖向荷载并有效传递水平力，尽量少影响上部结构。强度和刚度要足以控制破坏与变形。",
-      "en": [
-        "Platform design • Design principles • Reliable connection with original load-bearing  components to ensure the load can transfer  effectively to the platform • During moving, the platform can transfer the  horizontal force effectively and had minor  influence on the above structure • Sufficient stiffness and strength to prevent from  large deformation and failure"
-      ],
-      "extra": "",
-      "img": "slides/09-059.jpg"
-    },
-    {
-      "i": 9,
-      "j": 60,
-      "key": "09-060",
-      "title": "平台构造",
-      "zh": "夹板、托梁和斜撑，观察墙或柱下荷载如何交给梁系。",
+      "zh": "平台连接原承重构件，传递竖向和水平力，靠足够强度与刚度控制损伤。",
       "en": [],
-      "extra": "Clamp plates, joists and diagonal supports transfer wall or column loads to the moving platform.",
-      "img": "slides/09-060.jpg"
-    },
-    {
-      "i": 9,
-      "j": 61,
-      "key": "09-061",
-      "title": "托梁与轨道",
-      "zh": "保证平整、足够反力、刚度和强度，控制大变形及破坏。",
-      "en": [
-        "Joist and track design • Design principles • Flatness • Supply sufficient reaction • Sufficient stiffness and strength to prevent from  large deformation and failure"
-      ],
-      "extra": "",
-      "img": "slides/09-061.jpg"
-    },
-    {
-      "i": 9,
-      "j": 62,
-      "key": "09-062",
-      "title": "三段基础",
-      "zh": "原址基础、沿途基础、新址基础需连续交接。",
-      "en": [
-        "Foundation on new site  Foundation along moving path  Foundation on original site"
-      ],
-      "extra": "",
-      "img": "slides/09-062.jpg"
+      "extra": "The platform connects to the original structure and transfers vertical and horizontal forces while limiting distortion.",
+      "img": "slides/09-059.jpg"
     },
     {
       "i": 9,
       "j": 63,
       "key": "09-063",
       "title": "操作流程",
-      "zh": "选址、许可、准备新址、顶升、移动、恢复旧址。",
-      "en": [
-        "The Relocation Process  Selecting the new site Permitting  Lifting the building Preparing the new site  Moving the building Restoring the old site  Operation"
-      ],
-      "extra": "",
+      "zh": "关注新址准备、顶升、移动和落位的先后关系。",
+      "en": [],
+      "extra": "Prepare the new site, lift the building, move it and transfer it to its new foundation.",
       "img": "slides/09-063.jpg"
-    },
-    {
-      "i": 9,
-      "j": 64,
-      "key": "09-064",
-      "title": "玉佛寺大雄宝殿",
-      "zh": "为保护玉佛寺大雄宝殿，2017 年 9 月启动整体迁移，计划约两周内北移 30.66 m、抬高 1.05 m。",
-      "en": [],
-      "extra": "To protect the main hall of the Jade Buddha Temple, the team planned to move it 30.66 metres north and raise it by 1.05 metres. The operation began in September 2017.",
-      "img": "slides/09-064.jpg"
-    },
-    {
-      "i": 9,
-      "j": 66,
-      "key": "09-066",
-      "title": "厦门汽车站",
-      "zh": "约3万吨客运站整体水平迁移，对比2019年2月21日和4月1日。",
-      "en": [
-        "30,000-Ton Bus Terminal Moved Horizontally In Xiamen, China  2.21.2019 4.1.2019"
-      ],
-      "extra": "",
-      "img": "slides/09-066.jpg"
-    },
-    {
-      "i": 9,
-      "j": 67,
-      "key": "09-067",
-      "title": "迁移动机",
-      "zh": "2015年建成，地上三层、地下两层，为高铁项目迁至邻街。",
-      "en": [
-        "Case history • Built in 2015, with three  storeys above the ground and two underneath. • Move to a nearby street  to facilitate a high-speed railway project"
-      ],
-      "extra": "",
-      "img": "slides/09-067.jpg"
-    },
-    {
-      "i": 9,
-      "j": 68,
-      "key": "09-068",
-      "title": "转向",
-      "zh": "建筑长162 m、宽33.6 m，绕一侧水平转90°，远端移动路径达288 m。各点路径不同。",
-      "en": [
-        "Case history • Require the building to make a 90-degree turn horizontally  using one side of it as the centre point. • The building measures 162 metres (531 feet) long and 33.6  metres (110 feet) wide. The far side would need to slide along the ground for as far as 288 metres (945 feet) to help the building reach the destination."
-      ],
-      "extra": "",
-      "img": "slides/09-068.jpg"
-    },
-    {
-      "i": 9,
-      "j": 69,
-      "key": "09-069",
-      "title": "步进顶推",
-      "zh": "532台液压千斤顶在顶升后可向前移动，连续24小时运行，每日推进约10–20 m。",
-      "en": [
-        "Case history • Put 532 hydraulic jacks  underneath that can move forwards automatically after pushing the structure up, bringing the building with them. • The hydraulic jacks worked 24 hours without a stop and the bus terminal  was pushed forwards for 10 to 20 metres (32.8 to 65.6 feet) a day."
-      ],
-      "extra": "",
-      "img": "slides/09-069.jpg"
-    },
-    {
-      "i": 10,
-      "j": 4,
-      "key": "10-004",
-      "title": "木材",
-      "zh": "传统木构的大木作、小木作及木结构工业遗产均大量使用木材。",
-      "en": [
-        "木材Wood  传统木结构建筑  大木作  小木作 木结构工业遗产 传统木结构建筑  Wood was and still is the most applied building material."
-      ],
-      "extra": "",
-      "img": "slides/10-004.jpg"
-    },
-    {
-      "i": 10,
-      "j": 5,
-      "key": "10-005",
-      "title": "木门窗与色彩",
-      "zh": "木材也作装饰。清漆或彩色涂层既保护构件，又承载历史和科学信息。例为上海新华路315号的表层与底层。",
-      "en": [
-        "木材-木门窗/木构件-色彩  面  底  上海新华路315号，2021  Wood was also a decorative element. Varnish or decorative coat on wood is also regarded as Architectural Finishes which protect building parts and hold historical and scientific values."
-      ],
-      "extra": "",
-      "img": "slides/10-005.jpg"
-    },
-    {
-      "i": 10,
-      "j": 6,
-      "key": "10-006",
-      "title": "真实性",
-      "zh": "木材体现建筑遗产的真实性，应优先保护修复原木构，其他途径不可行时才考虑更换或重建。",
-      "en": [
-        "Wood represents authentic values of architectural heritage. Conservation and restoration of built wooden heritage are the first priorities, replacement or rebuild can only be done in case other options are not given."
-      ],
-      "extra": "",
-      "img": "slides/10-006.jpg"
-    },
-    {
-      "i": 10,
-      "j": 7,
-      "key": "10-007",
-      "title": "木雕细部",
-      "zh": "观察雕刻、表面色层与局部缺损，先记录再决定干预。",
-      "en": [],
-      "extra": "The carved wood retains surface finishes that may provide evidence of earlier decoration.",
-      "img": "slides/10-007.jpg"
-    },
-    {
-      "i": 10,
-      "j": 8,
-      "key": "10-008",
-      "title": "平遥城墙",
-      "zh": "内侧土饰面体现历史价值，不能因砖显得更耐用就把土面换成砖。",
-      "en": [
-        "The interior earthen finishing of the Ancient Pingyao City. Can we change the interior earthen finishing of The Pingyao City Wall into brick? No. Because the earthen finishing represents the values , like historic values.  Earth 土"
-      ],
-      "extra": "",
-      "img": "slides/10-008.jpg"
-    },
-    {
-      "i": 10,
-      "j": 9,
-      "key": "10-009",
-      "title": "夯土遇水",
-      "zh": "多数历史土材料不耐水，图示16世纪夯土接触水24小时后的变化。",
-      "en": [
-        "Most or all historic earth materials are not water resistant  Rammed earth , 16th century 24 h after contacting with water"
-      ],
-      "extra": "",
-      "img": "slides/10-009.jpg"
-    },
-    {
-      "i": 10,
-      "j": 10,
-      "key": "10-010",
-      "title": "山西土灰抹面",
-      "zh": "承载壁画及彩饰，兼有装饰和防风化功能，不宜直接换成水泥抹灰。",
-      "en": [
-        "Earth-lime Plaster –山西生土/石灰  Such earth-lime plaster finishes are support of mural paintings or coloring, besides a decorative  function, they have also function of protecting building elements from weathering. The  earth and lime plaster should not be replaced by cement plasters."
-      ],
-      "extra": "",
-      "img": "slides/10-010.jpg"
-    },
-    {
-      "i": 10,
-      "j": 11,
-      "key": "10-011",
-      "title": "传统工法",
-      "zh": "卵石、河砂、石灰、桐油夯成灰土类基础，夯土墙外用土和石灰抹面，按原材料与工艺修复。",
-      "en": [
-        "Authentic restoration using traditional materials and craftmanship 严格按照传统工法进行墙体修复  Pebble stone + river sand +lime +Tong Oil= rammed lime concrete  Foundation: lime concrete  Rammed earth wall with earthen and lime plaster"
-      ],
-      "extra": "",
-      "img": "slides/10-011.jpg"
-    },
-    {
-      "i": 10,
-      "j": 12,
-      "key": "10-012",
-      "title": "天然石材",
-      "zh": "当地资源、岩性和运输决定用石差异。长城的基础、填充、门和题刻都可用石。",
-      "en": [
-        "Natural Stones  The natural stones used as architectural materials vary also from region to region, due to locally available resources, petrology and logistics. The greatest building of natural stone represents the Great Wall, in which the natural stones are used as foundation, filling, gate and inscription."
-      ],
-      "extra": "",
-      "img": "slides/10-012.jpg"
-    },
-    {
-      "i": 10,
-      "j": 13,
-      "key": "10-013",
-      "title": "传统石作",
-      "zh": "台基、墙、栏杆、铺地、柱础、碑塔、石雕和石券。",
-      "en": [
-        "天然石材在建筑中的应用 -中国历史建筑 Natural stones used in traditional Chinese architecture  基础、台基wall and basement  栏杆 地面与柱础 Pavement and foundation  碑塔、石雕 石券 Stone monuments, like tower, pagoda"
-      ],
-      "extra": "",
-      "img": "slides/10-013.jpg"
-    },
-    {
-      "i": 10,
-      "j": 14,
-      "key": "10-014",
-      "title": "成因分类",
-      "zh": "岩浆冷却成火成岩；碎屑、生物物质堆积或化学沉淀成沉积岩；原岩经高温高压改变成变质岩。",
-      "en": [
-        "Igneous stones are formed by the cooling of magma.  All natural stone are classified into three groups of rock types based on their geological origins.  Sedimentary stones are formed by the accumulation of fragments of existing rocks or material of biological origin (such as shells), or by chemical precipitation of sediments.  Metamorphic stones are formed by the alteration of igneous or sedimentary stone by extreme heat or pressure."
-      ],
-      "extra": "",
-      "img": "slides/10-014.jpg"
-    },
-    {
-      "i": 10,
-      "j": 15,
-      "key": "10-015",
-      "title": "成分分类",
-      "zh": "硅酸盐类以砂岩为例，图示砂岩纪念物和重庆城墙。",
-      "en": [
-        "天然石材的类型-化学成分分类 Classification of natural stone according to chemical composition：  Sandstone monuments Sandstone masonry (city wall of Chongqing)  硅酸盐岩石Silicate Stone：砂岩sandstone"
-      ],
-      "extra": "",
-      "img": "slides/10-015.jpg"
-    },
-    {
-      "i": 10,
-      "j": 16,
-      "key": "10-016",
-      "title": "碳酸盐石材",
-      "zh": "龙门石窟白云质灰岩、花山灰岩崖画、长城题刻、故宫白云石大理岩、汉代石塔雕刻和明定陵地宫。",
-      "en": [
-        "Representative carbonate stone monuments 重要的碳酸盐石构  (A=Longmen Gottoes, buddha statue carved in dolomitic limestone; B=Huashan pictographs on limestone cliff; C=lime stone inscription on the Great Wall; D=dolomite marble in the Forbidden City, Beijing; E=carving of a person playing football on the surface of a Han Dynasty limestone pagoda; F=Underground Palace of the Ming Dynasty Ding Mausoleum in Beijing)"
-      ],
-      "extra": "",
-      "img": "slides/10-016.jpg"
-    },
-    {
-      "i": 10,
-      "j": 17,
-      "key": "10-017",
-      "title": "太湖青石",
-      "zh": "课件例为化学或碎屑沉积灰岩，抗压可达100 MPa，孔隙率和吸水率低，硬度约3–3.5，易雕刻，需留意酸雨和碱影响。",
-      "en": [
-        "石灰石（太湖青石）化学或碎屑沉积岩石；强度比较高，抗压可以达到100Mpa；孔隙率低，；几 乎不吸水（台基）；硬度低-中等(3-3.5)，易于雕刻；不耐酸雨，不耐碱；颜色：黑、灰、黄等  石灰石（太湖石）  Natural Stones used in Shanghai as architectural finishings – Lime Stone"
-      ],
-      "extra": "The lecture describes a dense limestone with low water absorption and a surface that is easy to carve.",
-      "img": "slides/10-017.jpg"
-    },
-    {
-      "i": 10,
-      "j": 18,
-      "key": "10-018",
-      "title": "广东路102号",
-      "zh": "宁波青石做立面，花岗岩用于基础、窗框和台阶。留意绿色火山岩等自然古锈与清洗效果。",
-      "en": [
-        "Ningbo Green Stone was used as façade finishing, while granite as foundation, window frame and steps 广东路102号-天然石材及不同清洁效果  绿色火山岩形成的古锈  金山石的古锈  Natural Stones used in Shanghai as architectural finishings  – No.102，Guangdong Road"
-      ],
-      "extra": "",
-      "img": "slides/10-018.jpg"
-    },
-    {
-      "i": 10,
-      "j": 19,
-      "key": "10-019",
-      "title": "上海浦发银行",
-      "zh": "主立面为花岗岩，部分起皮劣化。",
-      "en": [
-        "上海浦发银行（国家级文物）， 主立面采用花岗石，部分有起 皮等劣化 SPD –Bank: Granite National Monument  Natural Stones used in Shanghai as architectural finishings – Granite"
-      ],
-      "extra": "",
-      "img": "slides/10-019.jpg"
-    },
-    {
-      "i": 10,
-      "j": 20,
-      "key": "10-020",
-      "title": "雷士德工学院",
-      "zh": "课件指出石灰石较少用于外饰面，奠基石可能来自欧洲。原页英文写 limestone，中文写大理石，材质须另查。",
-      "en": [
-        "Not so often lime stone was used as exterior finishing. The cornerstone of the former  Lester School and Henry Lester Institute of Technical Education is lime stone, might come from Europe. 雷士德工学院旧址的奠基石为大理石"
-      ],
-      "extra": "",
-      "img": "slides/10-020.jpg"
-    },
-    {
-      "i": 10,
-      "j": 21,
-      "key": "10-021",
-      "title": "花岗岩结壳",
-      "zh": "表面壳层是一类较难预防的风化表现。",
-      "en": [
-        "Deterioration of Granite: crusts, difficult to prevent such weathering"
-      ],
-      "extra": "",
-      "img": "slides/10-021.jpg"
-    },
-    {
-      "i": 10,
-      "j": 22,
-      "key": "10-022",
-      "title": "黏土砖",
-      "zh": "中国重要的结构和饰面材料。",
-      "en": [
-        "Clay Brick - most important construction and architectural material in China"
-      ],
-      "extra": "",
-      "img": "slides/10-022.jpg"
-    },
-    {
-      "i": 10,
-      "j": 23,
-      "key": "10-023",
-      "title": "明长城",
-      "zh": "河北金山岭的铭文砖及砖雕照壁反映烧结砖的广泛使用。",
-      "en": [
-        "河北金山岭长城：铭文砖及砖雕照壁 Clay Brick was widely used in the Ming Dynasty in China, for construction of the Great Wall"
-      ],
-      "extra": "",
-      "img": "slides/10-023.jpg"
-    },
-    {
-      "i": 10,
-      "j": 24,
-      "key": "10-024",
-      "title": "传统砖窑",
-      "zh": "2008年江苏泰州实例，旧窑改烧工艺花盆，课件提示能耗高。",
-      "en": [
-        "中国尚保留的中世纪年代的土砖窑-改烧工艺花盆-2008于江苏泰州  A medieval-era clay brick kiln in China - converted to a craft flowerpot – 2008 in Taizhou, Jiangsu- High Energy Consumption !"
-      ],
-      "extra": "An old brick kiln in Taizhou was adapted to produce decorative flowerpots.",
-      "img": "slides/10-024.jpg"
-    },
-    {
-      "i": 10,
-      "j": 25,
-      "key": "10-025",
-      "title": "清水砖墙",
-      "zh": "上海红青砖混砌和清水红砖，实例包括塘沽路390号及原总商会。",
-      "en": [
-        "清水砖墙-红砖青砖Mix of red and grey bricks in Shanghai  上海西童女校（塘沽路390号），清水砖墙  上海原总商会，清水红砖"
-      ],
-      "extra": "Exposed brickwork in Shanghai can combine red and grey bricks.",
-      "img": "slides/10-025.jpg"
-    },
-    {
-      "i": 10,
-      "j": 26,
-      "key": "10-026",
-      "title": "近现代砖",
-      "zh": "上海泰山砖为表面粗糙的陶土烧制砖，天津有疙瘩砖。另见过烧砖、缸砖与面砖。",
-      "en": [
-        "近现代砖如泰山砖：陶土烧制，面层粗糙,1920-30，上海。疙瘩砖：天津，1930s Clinker，tiles were produced in Shanghai from the end of 19th century. Over burnt bricks  近现代砖Mordern and contemporary bricks in Shanghai and Tianjin"
-      ],
-      "extra": "The examples include rough-faced clay bricks and overburnt bricks.",
-      "img": "slides/10-026.jpg"
-    },
-    {
-      "i": 10,
-      "j": 27,
-      "key": "10-027",
-      "title": "石灰与水泥",
-      "zh": "1796年罗马水泥、1824年波特兰水泥专利，1851年伦敦万国博览会后水泥逐渐现代化，水泥及石灰混合饰面普及。",
-      "en": [
-        "From English Heritage • In 1796 James Parker obtained the patent  for Roman Cement • In 1824 Joseph Aspdin patented Portland cement. • After Great Exhibition/London in 1851 the cement became modern material. • Cement （+lime)-based architectural materials became popular.  Architectural materials based on Inorganic Binders Lime-Cement"
-      ],
-      "extra": "",
-      "img": "slides/10-027.jpg"
-    },
-    {
-      "i": 10,
-      "j": 28,
-      "key": "10-028",
-      "title": "石灰抹灰",
-      "zh": "19世纪末至20世纪30年代中国仍大量用石灰。外墙石灰抹灰、土灰基层上的石灰浆刷面都属建筑饰面。",
-      "en": [
-        "Natural plasters-lime plasters or lime stucco  Lime was still widely used as architectural materials from end of 19th century to 1930th in China . Lime plaster on a façade, and a lime wash on a clay (lime) plaster façade are Architectural finishes of traditional and modern buildings."
-      ],
-      "extra": "",
-      "img": "slides/10-028.jpg"
-    },
-    {
-      "i": 10,
-      "j": 29,
-      "key": "10-029",
-      "title": "新加坡峇峇屋",
-      "zh": "1895年建，室内除木材外也用石灰灰塑、瓷砖及花岗岩。",
-      "en": [
-        "NUS Baba House, built in 1895, in Singapore • Besides wood, Lime stucco, tiles and natural stone(granite) were used to decorate the interior surface"
-      ],
-      "extra": "",
-      "img": "slides/10-029.jpg"
-    },
-    {
-      "i": 10,
-      "j": 30,
-      "key": "10-030",
-      "title": "装饰灰塑",
-      "zh": "图示峇峇屋不同图案、色彩和质感的石灰装饰。",
-      "en": [
-        "Types of lime stucco found at the NUS – Singapore Baba House"
-      ],
-      "extra": "",
-      "img": "slides/10-030.jpg"
-    },
-    {
-      "i": 10,
-      "j": 31,
-      "key": "10-031",
-      "title": "石灰种类",
-      "zh": "气硬石灰含钙质 CL、镁质 DL；具水硬性的有天然水硬石灰 NHL、调合石灰 FL、水硬石灰 HL。表按生产方式及28天强度区分，不能只凭强度等级选保护用灰。",
-      "en": [],
-      "extra": "Air limes include calcium lime (CL) and dolomitic lime (DL). Limes with hydraulic properties include NHL, FL and HL. Consider the production method as well as the 28-day strength.",
-      "img": "slides/10-031.jpg"
-    },
-    {
-      "i": 10,
-      "j": 32,
-      "key": "10-032",
-      "title": "混凝土即饰面",
-      "zh": "英国格伦芬南高架桥、考文垂大教堂及上海1933老场坊。清水混凝土的表面构造本身有价值。",
-      "en": [
-        "Concrete from structural to architectural finishes 从粗犷工程 到纤细的建筑饰面  Built between 1956 and 1962，the body of Coventry Cathedral/英国  The Glenfinnan Viaduct was built in mass concrete between 1897 and 1901 by Sir Robert McAlpine  1933 –老场坊原来是原上海工部局宰牲场 上海混凝土建筑的代表  清水混凝土 丰富的表面构造 属于混凝土的价值 一部分"
-      ],
-      "extra": "The texture of exposed concrete can be part of its heritage value.",
-      "img": "slides/10-032.jpg"
-    },
-    {
-      "i": 10,
-      "j": 35,
-      "key": "10-035",
-      "title": "法兰克福 Römerstadt",
-      "zh": "1927–1928年建的住宅区堡墙。为保存并加固钢筋锈蚀的挡墙，研究修复砂浆、抹灰及涂装体系。",
-      "en": [
-        "Case-study: Concrete Restoration  Bastion Wall of the residential estate Römerstadt in Frankfurt am Main, built from 1927-1928  Objective target: → Restoration mortar and plaster-system In order to conserve and consolidate a sustaining wall with corroded reinforcement  © Dr. Tanja Dettmering  Patterns of plaster and painting-system  Bildquelle: Tanja Dettmering  24"
-      ],
-      "extra": "",
-      "img": "slides/10-035.jpg"
-    },
-    {
-      "i": 10,
-      "j": 36,
-      "key": "10-036",
-      "title": "锈蚀与相容",
-      "zh": "钢筋外露、墙顶受损。抹灰和涂层拟减少水和 CO₂ 进入、减缓碱度下降，并在性能和外观上与原物协调。",
-      "en": [
-        "Damage images of affacted concrete, exposed reinforcement  →Restoration plaster and paint for protection against corrosion → Protection against Water und CO2 ! (Descending alkality) → Technical and optical inserting in the existing fabric  © Dr. Tanja Dettmering  Exposed reinforcement and defected mural crown  *Technische Regel „Instandhaltung von Betonbauwerken TR1 und 2, Jan. 2021 Bildquellen: Tanja Dettmering"
-      ],
-      "extra": "",
-      "img": "slides/10-036.jpg"
-    },
-    {
-      "i": 10,
-      "j": 37,
-      "key": "10-037",
-      "title": "保存原物",
-      "zh": "分析堡墙混凝土、外层砂浆及其损伤，兼顾保存旧材料和防腐。",
-      "en": [
-        "Conservation of the old substance and protection against corrosion  Mortar analysis: Frankfurt, Römerstadt Pr. 1 - Bastion, Plaster on concrete  Original concrete and plaster with damage image  Mortar analysis: Frankfurt, Römerstadt Pr. 3 - Bastion, Mural sustaining concrete  © Dr. Tanja Dettmering  Bildquellen: Tanja Dettmering (li.), Institut für Steinkonservierung e.V. (re.)  Mortar analysis: Frankfurt, Römerstadt Pr. 1 - Bastion, Plaster on concrete Mortar analysis: Frankfurt, Römerstadt Pr. 1 - Bastion, Plaster on concrete"
-      ],
-      "extra": "",
-      "img": "slides/10-037.jpg"
-    },
-    {
-      "i": 10,
-      "j": 38,
-      "key": "10-038",
-      "title": "美因茨朱庇特柱复制品",
-      "zh": "开发浆层和涂装体系以保护原夯筑混凝土。",
-      "en": [
-        "© Dr. Tanja Dettmering  Bildquellen: Tanja Dettmering  Case-study: copy of the pillar of Jupiter, Mainz  Development of a slurry with painting for protecting of the original tamped concrete"
-      ],
-      "extra": "",
-      "img": "slides/10-038.jpg"
-    },
-    {
-      "i": 10,
-      "j": 39,
-      "key": "10-039",
-      "title": "薄片观察",
-      "zh": "人造石上硅溶胶硅酸盐浆层黏结较好，可见气孔和不透明聚合物终饰层。",
-      "en": [
-        "Thin-section-photography of the pattern with slurry and final coating  © Dr. Tanja Dettmering  On the artificial stone well-bonding slurry (Solsilicate) with air pores and final coat (polymerisate) opake  29  Bildquelle: Tanja Dettmering"
-      ],
-      "extra": "",
-      "img": "slides/10-039.jpg"
-    },
-    {
-      "i": 10,
-      "j": 40,
-      "key": "10-040",
-      "title": "仿石装饰砂浆",
-      "zh": "包括拉毛、水磨石、水刷石、干粘石、斩假石等。水泥及颜料控制基色，石粒、玻璃、矿渣、陶粒等控制质感，施工和后处理决定表面。",
-      "en": [
-        "传统仿石装饰砂浆Stone imitated plasters based on cement-lime:  Dry dash & Wet dash 拉毛；水磨石；水刷石；干粘石；斩假石  天然或彩色水泥：（彩色）水泥或掺矿物颜料Natural or pigmented cements as  binder  质感：石渣、玻璃、矿渣或陶瓷碎粒Aggregates from natural stones, pebbles,  sand or artificial materials like slacke  Application and after-treatment 装饰效果：表面处理, dash, wash"
-      ],
-      "extra": "The binder, aggregate and finishing technique together determine the appearance of imitation stone.",
-      "img": "slides/10-040.jpg"
-    },
-    {
-      "i": 10,
-      "j": 41,
-      "key": "10-041",
-      "title": "保守修复",
-      "zh": "Powys 1929年观点强调保存和重新展现老建筑的生命力，避免用复制品取代残损或缺失细部。",
-      "en": [
-        "How shall we conserve such finishing: Conservation Guidelines  The Object of the repair work is to preserve and give renewed life (reveal) to fine and old buildings, …and in so doing to avoid making reproduction to take the place of damaged features or missing parts -conservative repair=restoration  - Repair of Ancient Building by A. R. Powys, 1929 (S.P.A.B.)  修缮的目的是保存并赋予精美和 古老的建筑新的生命，避免重建"
-      ],
-      "extra": "",
-      "img": "slides/10-041.jpg"
-    },
-    {
-      "i": 10,
-      "j": 42,
-      "key": "10-042",
-      "title": "少而有效的干预",
-      "zh": "保护探索应优先采用可靠方法，尽量少扰动原物。",
-      "en": [
-        "保护工作属于探险，采取安全可靠方法避免建筑面临危险！  Conservation is an adventure, not to risk the buildings, go more for  secure way!  少而有效干预原则: The heritage should be disturbed as little as possible  -B. Mouton ，2017 上海"
-      ],
-      "extra": "",
-      "img": "slides/10-042.jpg"
     },
     {
       "i": 10,
       "j": 43,
       "key": "10-043",
       "title": "历史抹灰与真实性",
-      "zh": "尽技术所能保留原物。初始材料、有历史意义的后加层、传统工艺修补均可能传达价值。为保护其他构件，有时需要重新抹灰。",
-      "en": [
-        "历史装饰抹灰的保护理念Principles for conservation of decorative plasters • Historic plasters are part of authenticity of built heritage. Preserving authenticity shall be always encouraged by retaining as much of the existing fabric as is technically possible • Historic Plasters are “Authentic materials”, they can describe: 真实性原材料 • Original historic fabric; 历史的 • Later alterations as evidence of historic events; 后期添加的代表历史事件的 • Or: a new repair carried out in traditional techniques.传统工法 • Re-plastering (restoration) may in some cases be part of the preservation (of other elements). 重修是保护措施的重要组成部分  English description based on Dr Gesa Schwantes"
-      ],
-      "extra": "",
+      "zh": "原始面层、历史后加层和传统工艺都可能携带重要证据。",
+      "en": [],
+      "extra": "Original finishes, later layers and traditional repairs can all carry historic evidence.",
       "img": "slides/10-043.jpg"
     },
     {
@@ -5629,11 +2209,9 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 44,
       "key": "10-044",
       "title": "预防性保护",
-      "zh": "识别并降低潜在危害，通过有意识地控制周边环境预防或延缓遗产劣化。",
-      "en": [
-        "Preventive conservation预防性保护  Preventive conservation involves any actions taken to prevent or delay the deterioration of cultural heritage. 预防性保护是预防或延缓文化遗产劣化的所有措施 The primary goal is to identify and reduce potential hazards to heritage with thoughtful control of their surroundings.  Collections care - Wikipedia en.wikipedia.org/wiki/Preventive_conservation"
-      ],
-      "extra": "",
+      "zh": "预防性保护通过控制风险源延缓材料劣化。",
+      "en": [],
+      "extra": "Preventive conservation controls hazards before serious deterioration occurs.",
       "img": "slides/10-044.jpg"
     },
     {
@@ -5641,59 +2219,19 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 45,
       "key": "10-045",
       "title": "保护流程图",
-      "zh": "检查诊断→评估需求→选择保护或修复措施→计划组织→实施→评价结果→提出后期维护建议。",
-      "en": [
-        "Conservation Process 保护过程  By Dr Gesa Schwantes"
-      ],
-      "extra": "Examination and diagnosis inform the assessment of needs, the choice of actions and subsequent care.",
+      "zh": "从检查诊断到评估需求、选择措施、组织施工、评价结果和后期维护。",
+      "en": [],
+      "extra": "Diagnose the condition, assess needs, select measures, plan and carry out the work, evaluate the result and arrange follow-up care.",
       "img": "slides/10-045.jpg"
-    },
-    {
-      "i": 10,
-      "j": 46,
-      "key": "10-046",
-      "title": "价值评估",
-      "zh": "结合照片讨论损坏部位、结构和石材细部各自值得保留的证据。",
-      "en": [
-        "Assessment: values"
-      ],
-      "extra": "I would first identify the features that carry heritage value and record their condition.",
-      "img": "slides/10-046.jpg"
-    },
-    {
-      "i": 10,
-      "j": 47,
-      "key": "10-047",
-      "title": "病害测绘",
-      "zh": "调查或分析病害性质及原因，将位置和状态记录在图上，照片与图例互相对照。",
-      "en": [
-        "Mapping: Identification and documentation of condition by investigation or analysis of the cause or nature of a defect/condition."
-      ],
-      "extra": "",
-      "img": "slides/10-047.jpg"
-    },
-    {
-      "i": 10,
-      "j": 48,
-      "key": "10-048",
-      "title": "干预分类",
-      "zh": "修复包括结构性与非结构性两类干预。",
-      "en": [
-        "Restoration actions involve structural intervention and non-structural intervention.  structural intervention non-structural  © English Heritage"
-      ],
-      "extra": "",
-      "img": "slides/10-048.jpg"
     },
     {
       "i": 10,
       "j": 49,
       "key": "10-049",
       "title": "结构性干预",
-      "zh": "稳定支承结构以保存饰面。历史砌体砌筑和勾缝时石灰砂浆常较相容。",
-      "en": [
-        "Structural intervention to preserve the finishing. Lime mortars are more compatible for bedding and pointing of historical masonries .  © English Heritage"
-      ],
-      "extra": "",
+      "zh": "先评估支承结构能否稳定承托饰面。",
+      "en": [],
+      "extra": "Check whether the supporting structure can safely retain the finish.",
       "img": "slides/10-049.jpg"
     },
     {
@@ -5701,24 +2239,10 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 50,
       "key": "10-050",
       "title": "非结构性措施",
-      "zh": "保留重要痕迹并清洁，砖石可复砌、保存、塑形修补或局部掏换。接缝兼顾历史和新功能，也可评估渗透加固、憎水、防水与控湿。",
-      "en": [
-        "砖石墙的主要非结构干预技术方法  1. 清理、清洁（保存保留的有价值的） 2. 砖的处理：重砌、保存、修复、替换（掏换）Plastic repair (塑形 修复，牺牲性修复） 3. 接缝处理：历史与新使用功能的平衡 4. 材料强度增强- 砖等渗透增强 5. 憎水、防水、控湿？  The main (non-structural ) technical methods of restoration (kind of Intervention) for masonry wall finishing • Clearing, cleaning (preservation of valuable preserved elements) • Treatment of stone/bricks: re-laying, conservation, restoration, replacement , Plastic repair, sacrificial protection) • Jointing: balancing historical and new functions • Material strength enhancement - brick and other penetrating consolidation • Water repellency, waterproofing, moisture control?"
-      ],
-      "extra": "",
+      "zh": "清洗或局部修补前，辨认需要保留的历史痕迹。",
+      "en": [],
+      "extra": "Identify significant traces before cleaning or patching a surface.",
       "img": "slides/10-050.jpg"
-    },
-    {
-      "i": 10,
-      "j": 51,
-      "key": "10-051",
-      "title": "上海理工大学石柱",
-      "zh": "绿色火山碎屑岩受自然作用和不当修复损坏。2008年例示敷贴清洁与石灰、岩屑修补，图示7天后状态。",
-      "en": [
-        "上海理工大学，校长办公楼石柱， 2008。岩性未研究，但是属于绿色 火山碎屑岩。2008年采用无水清洁， 石灰+岩屑修复. Pillars of volcanic stones, deteriorated by natural and incorrect repair works. Here cleaning with poulticing technique.  7天后  Natural Stones used in Shanghai as architectural finishings – Volcanic stones"
-      ],
-      "extra": "",
-      "img": "slides/10-051.jpg"
     },
     {
       "i": 10,
@@ -5732,223 +2256,13 @@ const { Q, P, N, notes, vocab, more } = {
     },
     {
       "i": 10,
-      "j": 53,
-      "key": "10-053",
-      "title": "注浆",
-      "zh": "将脱层抹灰重新与基层连接。",
-      "en": [],
-      "extra": "Grout injection can reconnect detached plaster to its substrate.",
-      "img": "slides/10-053.jpg"
-    },
-    {
-      "i": 10,
-      "j": 54,
-      "key": "10-054",
-      "title": "监测",
-      "zh": "通过不同时期的照片了解病害发展及保护措施的耐久性。",
-      "en": [
-        "Monitoring-to understand the defects, and durability of conservation measurements"
-      ],
-      "extra": "",
-      "img": "slides/10-054.jpg"
-    },
-    {
-      "i": 10,
-      "j": 56,
-      "key": "10-056",
-      "title": "抹灰词汇",
-      "zh": "mortar 为胶凝料与砂形成的砂浆，plaster 泛指抹灰，stucco 强调装饰性抹面，render 在本课指外墙抹灰。",
-      "en": [],
-      "extra": "Mortar is a mixture of binder and sand. Plaster is a general term for a finish. Stucco is decorative, while render refers here to an exterior wall finish.",
-      "img": "slides/10-056.jpg"
-    },
-    {
-      "i": 10,
       "j": 57,
       "key": "10-057",
       "title": "水刷石定义",
-      "zh": "由无机胶凝料、骨料和可选颜料组成。现场手工抹制或预制成形，在初凝前洗去表面浆体露出骨料。常以水泥为基础，可配石灰或天然水硬石灰，骨料可为砂、石屑、玻璃和矿渣。",
-      "en": [
-        "水刷石（洗石子，上海话汏石子）  Shanghai plaster is a finishing consisting of exposed aggregates, inorganic binders with/without pigments, which are mixed, plastered on site by hand (or molded). The binder on the surface was washed off before the plaster initially sets.  Common mineral binders for shanghai plaster are cement, lime and/or natural hydraulic lime. Common aggregates are natural sands, stone/glass chips, slack and pure minerals.  Shanghai plaster is a cement-based plaster, differs from other traditional lime plaster.  Most of shanghai plaster was applied on site, but there are many historic shanghai plaster found in Mainland China was precasted."
-      ],
-      "extra": "",
+      "zh": "水刷石在初凝前洗去表层浆体，露出骨料。",
+      "en": [],
+      "extra": "Shanghai plaster exposes aggregate by washing away surface paste before the binder sets.",
       "img": "slides/10-057.jpg"
-    },
-    {
-      "i": 10,
-      "j": 58,
-      "key": "10-058",
-      "title": "调色与配料",
-      "zh": "玻璃、矿渣、电气石可呈黑色，方解石、汉白玉、牡蛎壳可呈白色，花岗岩或灰岩呈灰色，砂等可呈黄色。不同水泥、钙质石灰、石粉及颜料调整颜色、强度和凝结。",
-      "en": [
-        "水刷石的用料-实际上很复杂 Components of a shanghai plaster  石子、石渣（天然或加固碎石）Local/natural and artificial • Black黑：glass玻璃、slag 矿渣、Tourmaline电气石 • white 白：calcite方解石晶体、dolomite marble汉白玉, Oyster shell等 • grey灰：granite花岗岩石子、limestone or 灰色石子 • other colors yellow 黄：river/sea sand, or yellow stone , glass Binder 水泥cement • white 白水泥 • Portland cement 土水泥（类似今天的天然水硬石灰）, similar to modern natural hydraulic lime • grey cement 灰水泥（波特兰水泥） Binder: High calcium lime 石灰-调色、调强度  Stone powder 石粉-调色、调凝结时间、调强度  Pigment 色粉-调色"
-      ],
-      "extra": "Glass, slag, stone and shell fragments can change the colour and texture of the finish.",
-      "img": "slides/10-058.jpg"
-    },
-    {
-      "i": 10,
-      "j": 59,
-      "key": "10-059",
-      "title": "传播与发展",
-      "zh": "课件推测工艺可能源于日本，随后传入台湾、大连，约1906–1911年到上海，1920–1937年进一步发展成流行高档的上海批荡，确切年代保留疑问。",
-      "en": [],
-      "extra": "The lecture suggests that the technique may have spread from Japan to Taiwan, Dalian and Shanghai. It became a high-end finish in Shanghai in the 1920s and 1930s. The exact timeline is uncertain.",
-      "img": "slides/10-059.jpg"
-    },
-    {
-      "i": 10,
-      "j": 60,
-      "key": "10-060",
-      "title": "大连石涂",
-      "zh": "1905–1945年商业和住宅均可见，天然河砂或海砂作骨料，面层较薄。",
-      "en": [
-        "大连：日式建筑（包括公共\\住宅）-水刷石 Stone coating was observed as decorative finishing both on commercial and residential building between 1905-1945 in Dalian /China  以天然河沙（海沙）为骨料，很薄（贵） Shanghai plaster around 1905 in Dalian (Japanese Military Residential Building)"
-      ],
-      "extra": "",
-      "img": "slides/10-060.jpg"
-    },
-    {
-      "i": 10,
-      "j": 61,
-      "key": "10-061",
-      "title": "地域差异",
-      "zh": "廉价仿石工艺在上海演变成时尚高档饰面。若直接用上海工法修大连历史石涂，可能破坏地方工艺证据。",
-      "en": [
-        "水刷石（洗石子，上海话汏石子）为什么叫上海批荡shanghai plaster , 而不是Nippon Plaster?  把廉价替代品变成时尚品、奢侈品 Shanghai plaster was a cheap imitation of natural stone, but it became a fashion and today a luxury finishing.  日本石涂，  大连连锁街  演变与发展：如果大连的水刷石按照上海工法进行修复，是一种破坏！  From Japanese “Stone Coating” to Shanghai plaster  水刷石，上海美国领事馆  上海人的创造！ New creation in Shanghai"
-      ],
-      "extra": "",
-      "img": "slides/10-061.jpg"
-    },
-    {
-      "i": 10,
-      "j": 63,
-      "key": "10-063",
-      "title": "就地取材",
-      "zh": "上海花岗岩加黑色矿渣，福建石狮花岗岩加白色牡蛎壳，骨料由单色向多色发展。",
-      "en": [
-        "Granite +Slack (black ), Shanghai Granite +Oyster shell (white ) Shishi Fujian  Besides cement, local raw materials were used for Shanghai plaster finishing  The aggregates changed from monochrome (granite) to color"
-      ],
-      "extra": "",
-      "img": "slides/10-063.jpg"
-    },
-    {
-      "i": 10,
-      "j": 64,
-      "key": "10-064",
-      "title": "1930年代代表配方",
-      "zh": "花岗岩、黑玻璃和白色波特兰水泥仿花岗岩。",
-      "en": [
-        "最正宗的上海批荡 Most genuine and prestige Shanghai plaster consists of granite, black glass and white Portland Cement in 1930’s . An imitation of granite."
-      ],
-      "extra": "",
-      "img": "slides/10-064.jpg"
-    },
-    {
-      "i": 10,
-      "j": 65,
-      "key": "10-065",
-      "title": "广州吉祥坊1号",
-      "zh": "用有色水泥作胶凝料，形成红色水刷石。",
-      "en": [
-        "Jixiang House(吉祥坊1号）Guangzhou, China A red-colored Shanghai plaster，pigmented cement was used as binder"
-      ],
-      "extra": "",
-      "img": "slides/10-065.jpg"
-    },
-    {
-      "i": 10,
-      "j": 66,
-      "key": "10-066",
-      "title": "优缺点",
-      "zh": "仿花岗岩、易塑形、节省资源、价格适中，完好无裂时耐久防雨。粗糙表面容易积污。",
-      "en": [
-        "上海批荡优点 Advantage of Shanghai plaster finishing • imitation of natural stone, especially granite because granite was very expensive, prestige and durable 仿石，可以乱真 • Easy to model 易于塑形 • Resource friendly , price reasonable 价格适合 • Durable, rain water tight as far as no cracks 防水、耐久  上海批荡缺点 Disadvantage of Shanghai plaster finishing : easy to be stained due to rough surface."
-      ],
-      "extra": "",
-      "img": "slides/10-066.jpg"
-    },
-    {
-      "i": 10,
-      "j": 67,
-      "key": "10-067",
-      "title": "国华大楼",
-      "zh": "2020年研究区分天然花岗岩、带水刷石饰面的预制人造石和手工水刷石，修复前做样板试验。",
-      "en": [
-        "上海国华大楼，2020 研究与定制  Granite  Precasted artificial stone with Shanghai plaster finishing  Hand-made Shanghai plaster  Trial during conservation"
-      ],
-      "extra": "",
-      "img": "slides/10-067.jpg"
-    },
-    {
-      "i": 10,
-      "j": 68,
-      "key": "10-068",
-      "title": "典型病害",
-      "zh": "开裂、污渍、生物附着、脱层、表面侵蚀，特别是水泥胶凝料和方解石等矿物的流失。",
-      "en": [
-        "美国领事馆/上海：水刷石病害及机理Deterioration & Defects • Cracking • Staining & biological growth • Delamination • Surface erosion (especially erosion of cement binder and minerals like calcite)"
-      ],
-      "extra": "",
-      "img": "slides/10-068.jpg"
-    },
-    {
-      "i": 10,
-      "j": 69,
-      "key": "10-069",
-      "title": "腾凤里教训",
-      "zh": "误判价值和缺乏修缮标准导致凿除重做或覆盖，损失历史信息且难逆转。",
-      "en": [
-        "腾凤里： 整饬前 整饬中 整饬后  价值误判及修缮标准的空白所导致的破坏性修复 早期的凿除重做或覆盖破坏历史信息 Upgrading of historic Shanghai plaster around 2010 in Shanghai, non-reversible)  SHANGHAI PLASTER STUDY  2009.6-2010.3 高懿陈俊毅冯立闫冉燕泠霖"
-      ],
-      "extra": "Removing or covering the original finish can erase historical evidence.",
-      "img": "slides/10-069.jpg"
-    },
-    {
-      "i": 10,
-      "j": 70,
-      "key": "10-070",
-      "title": "陕西南路202号",
-      "zh": "辨认分期肌理及抹、喷、盖、刷四种整饬方式。",
-      "en": [
-        "陕西南路202号不同水刷石肌理效果 Types of Shanghai plaster applied During different stages  抹 喷  盖 刷  4种不同的“整饬”方式 Common upgrading methods  SHANGHAI PLASTER STUDY  2009.6-2010.3 高懿陈俊毅冯立闫冉燕泠霖"
-      ],
-      "extra": "Different campaigns of repair have left different surface textures.",
-      "img": "slides/10-070.jpg"
-    },
-    {
-      "i": 10,
-      "j": 71,
-      "key": "10-071",
-      "title": "修复前调查",
-      "zh": "饰面可揭示重要历史时期、标语等事件、建造翻修顺序、原设计质感与色彩、材料配比及技法。由此决定清除、显露、保留、新饰面选择和修补砂浆开发。",
-      "en": [],
-      "extra": "Finishes can reveal the original colour, texture, mix and application technique. Overlapping layers help date changes to the building. Use this evidence to decide what to retain, uncover or repair.",
-      "img": "slides/10-071.jpg"
-    },
-    {
-      "i": 10,
-      "j": 73,
-      "key": "10-073",
-      "title": "典型三层",
-      "zh": "由里向外为找平层、清浆黏结层、露骨料面层。砖或混凝土基层另计。青岛例面层约8 mm，层次可辅助断代。",
-      "en": [
-        "水刷石的构造Layers 具有断代价值 Shanghai plaster composes typically three coats • 面层（石子+石灰水泥）top  coat (shanghai plaster  finishing) • 清浆（和面层粘合剂相同）  Binding agent (pure cement) • 找平抹灰（纸筋灰、石灰砂浆、  混合砂浆）base coat • 基层（砖砌、混凝土）  substrate  找平抹灰Base coat  清浆Binding layer  Shanghai plaster 面层（8mm)  青岛日式建筑(1914-1922)洗石子构造 3 coats system of a Shanghai plaster in Qingdao"
-      ],
-      "extra": "",
-      "img": "slides/10-073.jpg"
-    },
-    {
-      "i": 10,
-      "j": 74,
-      "key": "10-074",
-      "title": "地域与年代",
-      "zh": "大连单层石涂、部分两层及青岛等三层实例，广州和上海也有差异。材料与工法能提供地域和断代证据。",
-      "en": [
-        "水刷石的构造-具有地域文化及断代价值 Coat layers of Shanghai plaster: characterized by local materials and craftsmanship  找平抹灰 （水硬性，非纸筋灰）  清浆  面层（8mm)  青岛日式建筑 (1914-1922)洗石子构造 Qingdao  上海： 美领馆 Shanghai Earlier stage  广州：  八和坊 Guangzh Ening Road  上海： 国华大楼 shanghai  北京路 Guangzhou Beijing Rd Two layers of Shanghai plaster  大连日式建筑 (1914-1922) 洗石子构造 Single layer “Stone coating)” One coat system  From monolayer to multilayer (three)-tracing history"
-      ],
-      "extra": "",
-      "img": "slides/10-074.jpg"
     },
     {
       "i": 10,
@@ -5956,121 +2270,19 @@ const { Q, P, N, notes, vocab, more } = {
       "key": "10-075",
       "title": "原址保护",
       "zh": "锚固、注浆、修补、防护。理想修补匹配石子种类与粒径、胶凝料、工艺和形制，通常避免不透明涂层覆盖。",
-      "en": [
-        "装饰粉刷的原址保护Methods to conserve in situ  原址保护方法： pinning锚固、Injection 注浆、repair 修 补、protection 防护  修补（理想）authentic repair：原材料 （石子、粒径、灰和水泥）、原工艺、 原形制  一般禁止使用涂料覆盖！No opaque coating"
-      ],
+      "en": [],
       "extra": "Pinning, injection and local patching may retain the original finish. An opaque coating would conceal the texture.",
       "img": "slides/10-075.jpg"
-    },
-    {
-      "i": 10,
-      "j": 76,
-      "key": "10-076",
-      "title": "上海美国领事馆办公楼",
-      "zh": "这栋 1921 年的砖混别墅经历过多次外墙修缮。修复前要分辨原有饰面和后补层，调查原水刷石的配比与施工工艺，再制定修补方案。",
-      "en": [],
-      "extra": "The 1921 villa combines brick and concrete. Earlier repairs may have changed the façade. The 2020 study investigated the original Shanghai plaster mix and application technique before developing a repair specification.",
-      "img": "slides/10-076.jpg"
-    },
-    {
-      "i": 10,
-      "j": 77,
-      "key": "10-077",
-      "title": "领事馆病害图",
-      "zh": "观察窗边、栏杆和立柱处变色、流痕及表面损失，不能仅凭照片确认空鼓。",
-      "en": [
-        "Typical deterioration patterns of Shanghai plaster 美国领事馆/上海：构造同上海新天地/水刷石病害及机理"
-      ],
-      "extra": "Staining is visible near the balustrade. A close inspection is needed to confirm the cause.",
-      "img": "slides/10-077.jpg"
-    },
-    {
-      "i": 10,
-      "j": 78,
-      "key": "10-078",
-      "title": "饰面分型",
-      "zh": "墙和柱用 A 型，窗套用 B 型。",
-      "en": [
-        "Shanghai Plaster A  (Wall)  Shanghai  Plaster B (Window moldings)  (Column)"
-      ],
-      "extra": "",
-      "img": "slides/10-078.jpg"
-    },
-    {
-      "i": 10,
-      "j": 79,
-      "key": "10-079",
-      "title": "剖面比较",
-      "zh": "对照 A 型柱与 B 型的面层、底层和石灰膏。",
-      "en": [
-        "Shanghai Plaster  A (Column)  Shanghai  Plaster B  Finishing  Base coat Lime putty"
-      ],
-      "extra": "",
-      "img": "slides/10-079.jpg"
-    },
-    {
-      "i": 10,
-      "j": 80,
-      "key": "10-080",
-      "title": "深棕玻璃",
-      "zh": "放大观察看似黑色的颗粒，识别原有深棕色玻璃。",
-      "en": [
-        "Dark Brown glass"
-      ],
-      "extra": "A close-up reveals dark brown glass among the exposed aggregate particles.",
-      "img": "slides/10-080.jpg"
-    },
-    {
-      "i": 10,
-      "j": 81,
-      "key": "10-081",
-      "title": "A 型修补配方",
-      "zh": "课件认为历史水泥接近浅灰色 NHL5。现代试配按质量为白水泥42.5占50%、普通硅酸盐水泥42.5占40%、高钙熟石灰占10%，同类花岗岩配电气石替代深棕玻璃。可能偏强，需验证底面层相容性。",
-      "en": [],
-      "extra": "The trial binder contained 50% white cement, 40% ordinary Portland cement and 10% hydrated lime by mass. Tourmaline replaced dark brown glass. Check whether the repair is too strong for the original layers.",
-      "img": "slides/10-081.jpg"
     },
     {
       "i": 10,
       "j": 82,
       "key": "10-082",
       "title": "领事馆保护方案",
-      "zh": "领事馆案例先清理植被、疏通排水，再处理苔藻。为保护表面，方案选用蒸汽和敷贴，避免压力水洗。微裂缝可用石灰浆，空鼓区可锚固并注浆，脱落块优先原位复装，缺失处局部补配。预制件先处理钢筋锈蚀，再恢复面层。",
+      "zh": "领事馆案例优先局部修补，避免整体重做、高压水洗及不透明覆盖。",
       "en": [],
-      "extra": "In this case, clear the drains and control biological growth first. The proposal favoured steam and poultices over pressure washing. Grout detached areas, reattach loose pieces and patch losses with a compatible mix. Treat corroded reinforcement before reinstating the finish.",
+      "extra": "The consulate proposal favoured local repair and avoided wholesale replacement, high-pressure washing and opaque coatings.",
       "img": "slides/10-082.jpg"
-    },
-    {
-      "i": 10,
-      "j": 83,
-      "key": "10-083",
-      "title": "实验室试配图",
-      "zh": "看原样碎片、筛分、称量、配料和制样，理解配方怎样复核。",
-      "en": [],
-      "extra": "The photographs show sampling, sieving, weighing and preparing trial mixes.",
-      "img": "slides/10-083.jpg"
-    },
-    {
-      "i": 10,
-      "j": 84,
-      "key": "10-084",
-      "title": "现场质量控制",
-      "zh": "实验室验证配方并预拌分装，现场只加水，减少配料差异。",
-      "en": [],
-      "extra": "Verify the mix in the laboratory and pre-batch the dry ingredients so that only water needs to be added on site.",
-      "img": "slides/10-084.jpg"
-    },
-    {
-      "i": 10,
-      "j": 85,
-      "key": "10-085",
-      "title": "城市更新中的新作",
-      "zh": "新建筑也能使用水刷石，修补可识别，区分原有部分与新作。",
-      "en": [
-        "照片提供：戴仕炳  Shanghai plaster for new building-Urban Revitilization - Visible repair  Old is old, New is new!"
-      ],
-      "extra": "",
-      "img": "slides/10-085.jpg"
     },
     {
       "i": 10,
@@ -6094,16 +2306,6 @@ const { Q, P, N, notes, vocab, more } = {
     },
     {
       "i": 11,
-      "j": 4,
-      "key": "11-004",
-      "title": "修复要守住什么",
-      "zh": "识别建筑的科学、艺术和历史价值。先说哪一项价值会受干预影响，再提出措施。",
-      "en": [],
-      "extra": "I would identify the building’s scientific, artistic and historical value before proposing an intervention.",
-      "img": "slides/11-004.jpg"
-    },
-    {
-      "i": 11,
       "j": 5,
       "key": "11-005",
       "title": "最小干预与可逆性",
@@ -6114,36 +2316,6 @@ const { Q, P, N, notes, vocab, more } = {
     },
     {
       "i": 11,
-      "j": 6,
-      "key": "11-006",
-      "title": "《威尼斯宪章》第 1 条 · 保护对象",
-      "zh": "单体建筑、城乡环境以及随时间获得文化意义的普通建筑都可能有保护价值。",
-      "en": [],
-      "extra": "A monument includes its setting. Modest buildings can also acquire cultural significance over time.",
-      "img": "slides/11-006.jpg"
-    },
-    {
-      "i": 11,
-      "j": 9,
-      "key": "11-009",
-      "title": "第 5 条 · 适应性再利用",
-      "zh": "有益的社会用途有助于持续保护。改变用途时，要守住原有布局与装饰。",
-      "en": [],
-      "extra": "A useful new function can support conservation if it respects the existing layout and decoration.",
-      "img": "slides/11-009.jpg"
-    },
-    {
-      "i": 11,
-      "j": 11,
-      "key": "11-011",
-      "title": "第 7 条 · 迁移的条件",
-      "zh": "建筑与历史环境相联。迁移只在保护本体确有需要，或有极重要的国家或国际利益时才可例外考虑。",
-      "en": [],
-      "extra": "Relocation is exceptional. It requires a compelling conservation need or an overriding national or international interest.",
-      "img": "slides/11-011.jpg"
-    },
-    {
-      "i": 11,
       "j": 13,
       "key": "11-013",
       "title": "第 9 条 · 证据的边界",
@@ -6151,16 +2323,6 @@ const { Q, P, N, notes, vocab, more } = {
       "en": [],
       "extra": "Restoration must stop where conjecture begins. Original fabric and authentic records should guide the work.",
       "img": "slides/11-013.jpg"
-    },
-    {
-      "i": 11,
-      "j": 14,
-      "key": "11-014",
-      "title": "第 10 条 · 现代加固技术",
-      "zh": "传统技术不足时，现代技术的有效性要有科学数据和实践经验支持。",
-      "en": [],
-      "extra": "If traditional methods are inadequate, a modern technique needs support from scientific data and practical experience.",
-      "img": "slides/11-014.jpg"
     },
     {
       "i": 11,
@@ -6191,16 +2353,6 @@ const { Q, P, N, notes, vocab, more } = {
       "en": [],
       "extra": "Anastylosis reassembles surviving original pieces. Use only the minimum identifiable material needed to reunite them.",
       "img": "slides/11-021.jpg"
-    },
-    {
-      "i": 11,
-      "j": 22,
-      "key": "11-022",
-      "title": "第 16 条 · 记录干预",
-      "zh": "用报告、图纸和照片逐阶段记录清理、加固、重组与补配，保存发现的构造信息。",
-      "en": [],
-      "extra": "Record each stage in drawings, photographs and analytical reports so that later investigators can trace the changes.",
-      "img": "slides/11-022.jpg"
     },
     {
       "i": 11,
@@ -6253,44 +2405,34 @@ const { Q, P, N, notes, vocab, more } = {
       "img": "slides/11-029.jpg"
     },
     {
+      "key": "12-047",
       "i": 12,
-      "j": 13,
-      "key": "12-013",
-      "title": "城市更新理念的演变",
-      "zh": "从战后重建、街区复兴到综合再生，评价重点逐渐扩展到社区生活、环境和经济。",
-      "en": [],
-      "extra": "The emphasis shifted from physical reconstruction towards regeneration that also addresses community life, the environment and the economy.",
-      "img": "slides/12-013.jpg"
+      "j": 47,
+      "title": "可持续发展",
+      "img": "slides/12-047.jpg",
+      "zh": "可持续发展要求城市更新兼顾资源利用、环境影响和长期使用。",
+      "extra": "Sustainable renewal considers resource use, environmental impact and long-term performance.",
+      "en": []
     },
     {
+      "key": "12-048",
       "i": 12,
-      "j": 24,
-      "key": "12-024",
-      "title": "纽约高线公园 · 再利用",
-      "zh": "废弃货运高架铁路成为线性公共花园。举例时说清原有设施、保留部分和新增公共用途。",
-      "en": [],
-      "extra": "The High Line reused an elevated freight railway as a linear park, retaining industrial infrastructure while creating public space.",
-      "img": "slides/12-024.jpg"
+      "j": 48,
+      "title": "从拆建保到保改拆",
+      "img": "slides/12-048.jpg",
+      "zh": "保改拆强调优先保留与改造，评估拆除重建时要比较全生命周期碳排放。",
+      "extra": "Consider retention and adaptation before demolition. Compare carbon emissions over the whole life cycle.",
+      "en": []
     },
     {
+      "key": "12-049",
       "i": 12,
-      "j": 34,
-      "key": "12-034",
-      "title": "上海 · 从单体到片区",
-      "zh": "黄浦江与苏州河沿线更新展示了尺度变化。把单幢建筑与连续公共空间、街区和滨水岸线一起考虑。",
-      "en": [],
-      "extra": "Shanghai’s waterfront projects illustrate the shift from individual buildings to connected districts along the Huangpu River and Suzhou Creek.",
-      "img": "slides/12-034.jpg"
-    },
-    {
-      "i": 12,
-      "j": 44,
-      "key": "12-044",
-      "title": "城市更新的定义",
-      "zh": "通过维护、改造、拆除或扩建调整既有建成区，改善土地利用、城市功能和居住质量。",
-      "en": [],
-      "extra": "Urban renewal adapts existing built-up areas to improve land use, urban functions and quality of life.",
-      "img": "slides/12-044.jpg"
+      "j": 49,
+      "title": "数字化转型",
+      "img": "slides/12-049.jpg",
+      "zh": "数字化转型让测绘、评估和运维信息在更新各阶段持续使用。",
+      "extra": "Digital transformation connects survey, assessment and operation data across the renewal process.",
+      "en": []
     },
     {
       "i": 12,
@@ -6311,16 +2453,6 @@ const { Q, P, N, notes, vocab, more } = {
       "en": [],
       "extra": "The three approaches are demolition and reconstruction, organic renewal, and comprehensive improvement. A district can combine them.",
       "img": "slides/12-057.jpg"
-    },
-    {
-      "i": 12,
-      "j": 58,
-      "key": "12-058",
-      "title": "拆除重建",
-      "zh": "重整用地与空间结构，可调整功能和开发方式。比较方案时交代会失去的原有建筑及社会联系。",
-      "en": [],
-      "extra": "Redevelopment can reorganise land use and urban functions. Its benefits must be weighed against the loss of existing fabric and social ties.",
-      "img": "slides/12-058.jpg"
     },
     {
       "i": 12,
@@ -6424,63 +2556,33 @@ const { Q, P, N, notes, vocab, more } = {
     },
     {
       "i": 13,
-      "j": 5,
-      "key": "13-005",
-      "title": "玉佛寺 · 多源建模",
-      "zh": "BIM 表达主体结构和施工措施，激光扫描记录立面与室内装饰，航拍补足周边环境。",
-      "en": [],
-      "extra": "At the Jade Buddha Temple, BIM described the structure and temporary works, laser scans captured finishes, and aerial images supplied the site context.",
-      "img": "slides/13-005.jpg"
-    },
-    {
-      "i": 13,
       "j": 10,
       "key": "13-010",
       "title": "玉佛寺 · 移动过程监测",
-      "zh": "设备侧看顶推行程和油缸压力，建筑侧看变形、佛像倾斜和整体平整度。两类数据相互核对。",
+      "zh": "玉佛寺迁移时，对照顶推与殿体变形数据。",
       "en": [],
-      "extra": "Compare jack strokes and cylinder pressures with structural deformation, statue tilt and overall levelness during the move.",
+      "extra": "The temple project compared jack movement with deformation of the hall.",
       "img": "slides/13-010.jpg"
-    },
-    {
-      "i": 13,
-      "j": 24,
-      "key": "13-024",
-      "title": "金仓文华 · 过渡工况",
-      "zh": "拆除原结构和搭建过渡钢结构时受力路径改变。图中区分临时与永久构件，逐工况分析稳定性。",
-      "en": [],
-      "extra": "The load path changes during demolition and transfer to temporary steelwork. Check stability at each intermediate stage.",
-      "img": "slides/13-024.jpg"
-    },
-    {
-      "i": 13,
-      "j": 36,
-      "key": "13-036",
-      "title": "金仓文华 · 周边监测",
-      "zh": "跟踪主体位移、倾斜、楼板平整度，以及管线位移和基坑周边地面沉降。",
-      "en": [],
-      "extra": "Monitor building displacement, tilt and floor levels alongside movement of nearby utilities and settlement around the excavation.",
-      "img": "slides/13-036.jpg"
     },
     {
       "i": 13,
       "j": 46,
       "key": "13-046",
       "title": "港汇恒隆 · 不停业改造",
-      "zh": "按出入口跟踪客流密度。用客流变化调整施工分区、通行路线和作业时段。",
+      "zh": "港汇恒隆用客流数据安排不停业改造的施工分区。",
       "en": [],
-      "extra": "Footfall data at different entrances can guide work zones, pedestrian routes and scheduling while the mall stays open.",
+      "extra": "Pedestrian counts helped plan work zones while the mall remained open.",
       "img": "slides/13-046.jpg"
     },
     {
+      "key": "13-071",
       "i": 13,
-      "j": 50,
-      "key": "13-050",
-      "title": "港汇恒隆 · 分区与管线切换",
-      "zh": "划分施工隔离区，规划设备和管线的分期切换与临时替代，保障持续使用。",
-      "en": [],
-      "extra": "Isolate work zones and plan phased utility changeovers with temporary services to maintain operation.",
-      "img": "slides/13-050.jpg"
+      "j": 71,
+      "title": "数字孪生六个阶段",
+      "img": "slides/13-071.jpg",
+      "zh": "实体孪生、虚实同步、机理孪生、智能预测、自主学习、自动优化。",
+      "extra": "Physical twin, virtual–real synchronisation, mechanistic twin, intelligent prediction, autonomous learning and automatic optimisation.",
+      "en": []
     },
     {
       "i": 13,
@@ -6517,40 +2619,10 @@ const { Q, P, N, notes, vocab, more } = {
       "j": 80,
       "key": "13-080",
       "title": "上海音乐厅 · 数字档案与运维",
-      "zh": "把历史记录、传统工艺和特色部位与健康监测及运维关联，解释同一模型怎样服务保护和管理。",
+      "zh": "上海音乐厅将屋盖监测与数字孪生关联。",
       "en": [],
-      "extra": "The Shanghai Concert Hall platform links historical records and craft knowledge with condition monitoring and maintenance.",
+      "extra": "The concert hall linked roof monitoring to its digital twin.",
       "img": "slides/13-080.jpg"
-    },
-    {
-      "i": 13,
-      "j": 86,
-      "key": "13-086",
-      "title": "上海音乐厅 · 屋盖监测",
-      "zh": "对照屋盖有限元分析与监测传感器布置，说明如何核查关键区域的实测响应。",
-      "en": [],
-      "extra": "Compare readings from roof sensors with the finite element model to check how critical areas respond in service.",
-      "img": "slides/13-086.jpg"
-    },
-    {
-      "i": 13,
-      "j": 96,
-      "key": "13-096",
-      "title": "里弄更新 · 留墙换结构",
-      "zh": "保留外墙、置换内部结构时，先交代临时支承体系，再解释 BIM 施工策划与分步模拟的作用。",
-      "en": [],
-      "extra": "When replacing an internal structure behind a retained façade, plan temporary support and simulate the sequence before construction.",
-      "img": "slides/13-096.jpg"
-    },
-    {
-      "i": 13,
-      "j": 98,
-      "key": "13-098",
-      "title": "里弄更新 · 构件分类保护",
-      "zh": "分类登记可再用砖瓦和特色构件，拆解前记录位置。重点建筑还应比较原址保护与迁移的影响。",
-      "en": [],
-      "extra": "Catalogue reusable bricks, tiles and distinctive components before dismantling. Assess what would be lost if a building were moved.",
-      "img": "slides/13-098.jpg"
     },
     {
       "i": 14,
@@ -6571,36 +2643,6 @@ const { Q, P, N, notes, vocab, more } = {
       "en": [],
       "extra": "For a weak or damaged member, ask what original material can be retained and how the intervention affects future repairs.",
       "img": "slides/14-008.jpg"
-    },
-    {
-      "i": 14,
-      "j": 9,
-      "key": "14-009",
-      "title": "材料层 · FRP 黏结",
-      "zh": "观察模型系数随黏结长度的变化。若误差随输入参数系统变化，应检查模型偏差再谈可靠度。",
-      "en": [],
-      "extra": "At the FRP interface, check whether the model factor varies systematically with bond length before relying on the prediction.",
-      "img": "slides/14-009.jpg"
-    },
-    {
-      "i": 14,
-      "j": 10,
-      "key": "14-010",
-      "title": "构件层 · 混凝土加固",
-      "zh": "对比加固前后的荷载与挠度曲线、包裹效果及破坏位置，分别讨论刚度和承载力。",
-      "en": [],
-      "extra": "Compare load–deflection curves, wrapping details and failure locations. The slope and peak load describe different aspects of performance.",
-      "img": "slides/14-010.jpg"
-    },
-    {
-      "i": 14,
-      "j": 14,
-      "key": "14-014",
-      "title": "结构层 · 填充钢框架",
-      "zh": "框架、填墙和 CFRP 共同影响侧向强度与刚度。不能用单个试件的增幅直接代替整体评估。",
-      "en": [],
-      "extra": "Frame action, infill and CFRP interact. The lateral strength and stiffness of the whole system require a system-level assessment.",
-      "img": "slides/14-014.jpg"
     },
     {
       "i": 14,
@@ -6631,141 +2673,16 @@ const { Q, P, N, notes, vocab, more } = {
     "中国历史建筑保护性加固"
   ],
   "notes": [
-    [
-      "\u003cdiv class=\"table\">\u003ctable>\n\u003cthead>\n\u003ctr>\n\u003cth>看见什么\u003c/th>\n\u003cth>先提出哪两种可能\u003c/th>\n\u003cth>能区分它们的证据\u003c/th>\n\u003cth>可以怎样开口\u003c/th>\n\u003c/tr>\n\u003c/thead>\n\u003ctbody>\u003ctr>\n\u003ctd>墙上斜裂缝\u003c/td>\n\u003ctd>面内剪切、差异沉降\u003c/td>\n\u003ctd>地震与施工时间线、墙体方向、沉降观测\u003c/td>\n\u003ctd>The pattern suggests shear, but I would check the levels as well.\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>混凝土顺筋裂缝\u003c/td>\n\u003ctd>锈胀、其他受力或变形\u003c/td>\n\u003ctd>钢筋位置、保护层、碳化深度和氯盐剖面\u003c/td>\n\u003ctd>The crack follows the bar. I would investigate corrosion.\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>木柱脚变色\u003c/td>\n\u003ctd>表面潮湿、内部腐朽\u003c/td>\n\u003ctd>湿源、声波异常、局部微钻\u003c/td>\n\u003ctd>Staining alone does not establish section loss.\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>铁柱外形完整\u003c/td>\n\u003ctd>截面尚好、石墨残留掩盖损失\u003c/td>\n\u003ctd>校准测厚、有限揭露、材料鉴别\u003c/td>\n\u003ctd>The visible outline can be misleading.\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>水刷石局部空鼓\u003c/td>\n\u003ctd>层间脱黏、基层损伤或锈胀\u003c/td>\n\u003ctd>空鼓图、构造剖面、渗水与金属位置\u003c/td>\n\u003ctd>I would identify which interface has failed.\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>施工中自振频率下降\u003c/td>\n\u003ctd>质量增加、刚度降低\u003c/td>\n\u003ctd>施工日志、两向时程、环境与连接变化\u003c/td>\n\u003ctd>I would compare the readings with the construction sequence.\u003c/td>\n\u003c/tr>\n\u003c/tbody>\u003c/table>\u003c/div>\n",
-      []
-    ],
-    [
-      "\u003cp>\u003cstrong>口答顺序\u003c/strong>　价值与用途 → 现有传力 → 可见病害 → 可能机制 → 验证证据 → 方案及代价 → 复查。时间不够就保留现象、原因、验证、选择四步。\u003c/p>\n\u003cul>\n\u003cli>\u003cstrong>Inspection / assessment / monitoring\u003c/strong> 分别回答「看到了什么」「是否满足需要」「随时间怎样变化」。先看档案和现场，再制订详检计划。初勘、详检、补勘各有目的，最后出具可追溯报告。\u003c/li>\n\u003cli>\u003cstrong>Repair / strengthening\u003c/strong>　修复意在恢复或保存受损部分的性能，加固针对明确的能力缺口。两者可并用。区分承载能力、正常使用及耐久性。挠度超限与材料即将断裂是不同问题。\u003c/li>\n\u003cli>\u003cstrong>Conservation\u003c/strong>　先找有价值的原物和后加层。最小干预、可逆性、可识别性、相容性可相互制约。胶粘 FRP 薄且轻，却未必易拆。说明为何选它以及将失去什么。\u003c/li>\n\u003cli>\u003cstrong>可靠度\u003c/strong>　用 Z=R−S 表达抗力与作用效应的余量。比较 β 前要统一基准期和失效后果。历史最大荷载给出过去承受过的下界，未来劣化仍需估计。泊松模型 P=1−e^(−λT)，固定 λ 时 T 越长，至少超越一次的概率越大。\u003c/li>\n\u003cli>\u003cstrong>构件到系统\u003c/strong>　aᵤ 达标，bᵤ 可暂不处置，cᵤ 应处置，dᵤ 需立即处置。AHP 先分层、两两比较、归一并查一致性，再把楼层和构件权重相乘，按等级汇总。构件数量相同不代表风险相同。\u003c/li>\n\u003c/ul>\n",
-      [
-        "02-007",
-        "02-022",
-        "02-031",
-        "02-032",
-        "02-036",
-        "02-041",
-        "07-024"
-      ]
-    ],
-    [
-      "\u003cdiv class=\"table\">\u003ctable>\n\u003cthead>\n\u003ctr>\n\u003cth>层级\u003c/th>\n\u003cth>关键区别\u003c/th>\n\u003cth>口试要讲出的因果\u003c/th>\n\u003c/tr>\n\u003c/thead>\n\u003ctbody>\u003ctr>\n\u003ctd>体系\u003c/td>\n\u003ctd>抬梁式粗柱宽距，穿斗式细柱密排、穿枋串联\u003c/td>\n\u003ctd>先指出柱距和构架证据，才讲适用空间。干栏式关注架空，井干式关注水平原木叠置。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>材料\u003c/td>\n\u003ctd>纵、径、弦向不同\u003c/td>\n\u003ctd>横纹受压可能局部压溃，横纹受拉易劈裂。木材试表的非洲花梨木数据不能移作所有树种的强度。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>节点\u003c/td>\n\u003ctd>直榫、燕尾榫、斗拱\u003c/td>\n\u003ctd>直榫弯曲可见断榫、劈裂、木销弯坏。斗拱的昂如杠杆托檐，层间摩擦和滑移影响振动。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>体系响应\u003c/td>\n\u003ctd>浮放柱脚、填充墙、生起侧脚\u003c/td>\n\u003ctd>柱脚摇摆或滑动，填墙抗侧抗扭但也可能开裂脱落。开窗改变路径，应比较同类试件。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>诊断\u003c/td>\n\u003ctd>腐朽、虫蛀、干缩裂隙\u003c/td>\n\u003ctd>潮湿处追查水源，电阻率受离子与湿度干扰，声波可筛查，微钻只代表路径附近。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>修复\u003c/td>\n\u003ctd>填缝、STS、FRP、后张\u003c/td>\n\u003ctd>填缝不自动恢复承载。螺钉跨缝限制扩展或分担力，包裹提供约束，后张有助整体性及复位。\u003c/td>\n\u003c/tr>\n\u003c/tbody>\u003c/table>\u003c/div>\n\u003cp>\u003cstrong>读曲线时用四句话\u003c/strong>　The horizontal axis shows displacement. The initial slope indicates stiffness. The peak shows the maximum resistance reached. The enclosed area measures the energy dissipated in one cycle. 换成 M–θ 图时读 moment、rotation 和 rotational stiffness。比较同一幅值下的循环，留意捏缩和卸载刚度。\u003c/p>\n\u003cp>\u003cstrong>单独记住\u003c/strong>　应县木塔风险是倾斜和扭转。环境振动经济无损但信噪比低，强迫振动利于识别高阶，振动台用于受控输入下的模型响应。课件中原塔实测、缩尺试验和仿唐木塔施工监测是不同证据。不要混讲。\u003c/p>\n",
-      [
-        "01-025",
-        "01-032",
-        "01-040",
-        "01-050",
-        "01-057",
-        "01-062",
-        "01-075",
-        "02-018",
-        "02-047",
-        "02-059"
-      ]
-    ],
-    [
-      "\u003cp>\u003cstrong>平面内\u003c/strong>　手掌竖着代表墙，另一只手沿掌面推。此时重点是剪切、灰缝滑移和斜裂缝，可讨论网筋砂浆、钢筋混凝土面层、斜向 CFRP。\u003cstrong>平面外\u003c/strong>　垂直掌面推，墙面发生弯曲，顶部失去约束时可能倒出。讨论弯拉能力、楼墙锚固和侧向支点。\u003cstrong>整体性\u003c/strong>　两只手拼成 L 形，解释转角拉结、圈梁和构造柱如何把墙连起来。\u003c/p>\n\u003cdiv class=\"table\">\u003ctable>\n\u003cthead>\n\u003ctr>\n\u003cth>检测对象\u003c/th>\n\u003cth>手段\u003c/th>\n\u003cth>它回答什么\u003c/th>\n\u003cth>限制\u003c/th>\n\u003c/tr>\n\u003c/thead>\n\u003ctbody>\u003ctr>\n\u003ctd>砖单体\u003c/td>\n\u003ctd>回弹与取样抗压\u003c/td>\n\u003ctd>表面指标能否代表单砖强度\u003c/td>\n\u003ctd>历史砖须标定\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>砂浆\u003c/td>\n\u003ctd>贯入\u003c/td>\n\u003ctd>局部阻力推算强度\u003c/td>\n\u003ctd>灰缝宽度、含水率、位置影响结果\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>砌体\u003c/td>\n\u003ctd>原位轴压或扁顶法\u003c/td>\n\u003ctd>组合体受压表现\u003c/td>\n\u003ctd>装置、位置与边界条件要说明\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>灰缝\u003c/td>\n\u003ctd>单剪、双剪\u003c/td>\n\u003ctd>沿灰缝滑移抗力\u003c/td>\n\u003ctd>局部结果不能直接当整墙抗力\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>墙片\u003c/td>\n\u003ctd>对角压缩\u003c/td>\n\u003ctd>斜裂破坏与等效抗剪\u003c/td>\n\u003ctd>试件与换算模型限制\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>黏结\u003c/td>\n\u003ctd>扳手、侧向自平衡加载\u003c/td>\n\u003ctd>灰缝法向弯拉\u003c/td>\n\u003ctd>力臂、实际破坏位置、约束\u003c/td>\n\u003c/tr>\n\u003c/tbody>\u003c/table>\u003c/div>\n\u003cp>\u003cstrong>两组证据\u003c/strong>　青砖回弹8.35、实验室6.1 MPa，偏高约37%。青砖墙原位受压0.95 MPa，和青砖短柱0.986 MPa接近。第一组说单砖，第二组说组合砌体，不能混算。空斗墙更高瘦时，课件试件承载下降、极限位移上升，破坏从剪切趋向弯曲。洞口增高还削弱耗能。\u003c/p>\n\u003cp>\u003cstrong>西南一楼现场口述路线\u003c/strong>　从底向上数八项。加宽条基→洞口角钢→构造柱纵筋应变测点→木楼盖钢拉索→局部换混凝土叠合板→独立砖墙包角钢→网筋砂浆面层→转角外加构造柱。测点用于取得证据，其余措施的有效性仍要看连接与基底。老师的三道报告问题集中在 Q17–19。\u003c/p>\n",
-      [
-        "04-003",
-        "04-007",
-        "04-008",
-        "04-009",
-        "05-010",
-        "05-013",
-        "05-017",
-        "06-002",
-        "06-009"
-      ]
-    ],
-    [
-      "\u003col>\n\u003cli>\u003cstrong>识别体系\u003c/strong>　板→梁→柱或墙→基础。无梁楼盖直接传到柱，板柱区查冲切。历史光圆钢筋的黏结锚固、预制接头和预应力构造要分别查。\u003c/li>\n\u003cli>\u003cstrong>锈蚀链条\u003c/strong>　高碱使钢筋钝化。碳化降低 pH，氯盐可局部破坏钝化膜。水氧维持腐蚀，锈胀导致开裂剥落，钢筋损失还影响承载和黏结。酚酞不是测锈蚀速率的工具。\u003c/li>\n\u003cli>\u003cstrong>证据组合\u003c/strong>　保护层测定配合碳化深度、氯盐剖面。回弹看表层，超声看均匀性与间断，选择性钻芯校准。荷载试验须有具体问题、分级、监测和停止条件。\u003c/li>\n\u003cli>\u003cstrong>修复选择\u003c/strong>　稳定的表面裂缝可讨论封闭；持续位移先找原因。锈蚀可考虑局修处理钢筋、表面防护、再碱化、除氯或阴极保护，选择须对应机制。\u003c/li>\n\u003cli>\u003cstrong>FRP\u003c/strong>　EBR 在表面粘贴，NSM 在保护层开槽嵌贴。前者查端部剥离，后者先核实可用保护层和原钢筋位置。两者都要核查基材、锚固、改变后的破坏模式、火与温湿度。10.1 MPa 梁例中剥落、纤维部分断裂、保护层分离和压碎都出现过。持续荷载还要看挠度和钢筋应力。\u003c/li>\n\u003c/ol>\n",
-      [
-        "07-015",
-        "07-022",
-        "07-025",
-        "07-031",
-        "07-033",
-        "07-039",
-        "07-040"
-      ]
-    ],
-    [
-      "\u003cdiv class=\"table\">\u003ctable>\n\u003cthead>\n\u003ctr>\n\u003cth>材料\u003c/th>\n\u003cth>线索与常用位置\u003c/th>\n\u003cth>可能控制的薄弱点\u003c/th>\n\u003c/tr>\n\u003c/thead>\n\u003ctbody>\u003ctr>\n\u003ctd>Cast iron 铸铁\u003c/td>\n\u003ctd>合模线、整体铸出的端部，柱与拱\u003c/td>\n\u003ctd>拉伸延性低，局部拉力、冲击、热梯度\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>Wrought iron 熟铁\u003c/td>\n\u003ctd>锤痕、锻焊、拉杆、拼合梁\u003c/td>\n\u003ctd>夹层或层状组织、隐蔽端、连接分担\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>Early steel 早期钢\u003c/td>\n\u003ctd>轧制型材、后期框架与桁架\u003c/td>\n\u003ctd>牌号及可焊性不确定，须验证\u003c/td>\n\u003c/tr>\n\u003c/tbody>\u003c/table>\u003c/div>\n\u003cul>\n\u003cli>现场线索 → 成分与金相 → 必要时力学试验。不同材料可在同一节点相遇。渗透查表面开口，磁粉限铁磁材料，超声可测厚和查内部反射。\u003c/li>\n\u003cli>电偶腐蚀需异种金属电接触和电解质。铁在阳极溶解。板缝滞水、盐分、砌体包埋端是重点。石墨残留可能掩盖截面损失。先恢复排水、量余厚，再选防护。\u003c/li>\n\u003cli>冷修时追问力从哪来、跨过哪里、传到哪去。盖板和金属缝合依靠机械咬合，粘贴纤维依靠界面。临时支撑与分步替换决定施工稳定。\u003c/li>\n\u003cli>防护顺序为辨别旧漆及风险→试清洁→验清洁度和粗糙度→底漆、中间层、面漆→湿膜干膜检查和维护。转锈剂不补回截面。\u003c/li>\n\u003cli>\u003cstrong>Corona 桥\u003c/strong>　船撞情境下关注铸铁脆断。四点弯曲看弯曲行为，夏比看冲击吸能，数值模型依赖质量、速度、接触、边界和黏结。AFRP 现场固化和后续界面复查把试件研究接到桥上。\u003c/li>\n\u003c/ul>\n",
-      [
-        "08-023",
-        "08-025",
-        "08-033",
-        "08-039",
-        "08-049",
-        "08-057",
-        "08-063",
-        "08-064"
-      ]
-    ],
-    [
-      "\u003cp>\u003cstrong>竖向\u003c/strong>　原墙柱 → 托换平台 → 滚轴或滑动支承 → 轨道及托梁 → 沿线地基 → 新基础。\u003cstrong>水平\u003c/strong>　反力架 → 千斤顶或钢绞线 → 平台 → 上部结构。先查原址、沿线和新址基础及既有裂缝、沉降、倾斜，移动时控制不同步和变形，最后核查落位与连接。\u003c/p>\n\u003cul>\n\u003cli>滚动阻力小但滚轴可能压变形，滑动稳但摩擦大，轮式利于长距离。顶推的反力架在后，牵拉在前。转向时角位移相同，各点路程随半径变化。\u003c/li>\n\u003cli>F=kfG。G 是重量，单位用 kN。k 计入直径、压力和平整度，课件范围1.5–2.0。实验室 f 约0.015–0.03，现场约0.036–0.08。启动比运行高约25%与润滑减阻约25%是两个不同描述，不能在未核清基准时叠加。\u003c/li>\n\u003cli>上海音乐厅先升1.7 m、东南移约66.46 m、再升1.68 m后落位。玉佛寺北移30.66 m、升1.05 m。厦门客运站转90°，远端路径达288 m，使用532台千斤顶。\u003c/li>\n\u003c/ul>\n",
-      [
-        "09-007",
-        "09-027",
-        "09-029",
-        "09-056",
-        "09-059",
-        "09-064",
-        "09-068",
-        "09-069"
-      ]
-    ],
-    [
-      "\u003cul>\n\u003cli>木饰面、土灰抹面、石材、清水砖、混凝土肌理和历史涂层都能承载信息。平遥内侧土面换砖会丢失历史价值。后加层也可能记录重要事件。石材可按成因分火成、沉积、变质，或按成分讨论硅酸盐与碳酸盐。\u003c/li>\n\u003cli>水刷石在初凝前洗去表层浆体以露出骨料。典型次序为基层上找平、清浆黏结、面层。大连早期单层石涂和上海多层做法有别。配方、层次、工具痕迹和色彩能帮助断代。\u003c/li>\n\u003cli>典型问题是污渍、生物附着、开裂、脱层和胶凝料流失。先记录与测绘，治理进水，试清洁并保留有价值的古锈。空鼓可讨论锚固与注浆，缺失处做匹配样板，避免整面覆盖。\u003c/li>\n\u003cli>\u003cstrong>领事馆案例\u003c/strong>　特定提案排除压力水洗，选择蒸汽与改性敷贴。配方按重量试配50%白水泥、40%普通硅酸盐水泥、10%高钙熟石灰，另配花岗岩和替代深棕玻璃的电气石。试配本身可能偏强，不能只追求颜色一致。\u003c/li>\n\u003cli>\u003cstrong>校门五问\u003c/strong>　先查身份，辨材料，绘病害，写方法与验收要求，核实许可。仅凭照片不确定材料和法定身份，可以说 \u003cem>I would need documentary evidence and a closer inspection before confirming that.\u003c/em>\u003c/li>\n\u003c/ul>\n",
-      [
-        "10-008",
-        "10-043",
-        "10-045",
-        "10-057",
-        "10-074",
-        "10-081",
-        "10-082",
-        "10-086"
-      ]
-    ],
-    [
-      "\u003cdiv class=\"table\">\u003ctable>\n\u003cthead>\n\u003ctr>\n\u003cth>出处\u003c/th>\n\u003cth>复习处理\u003c/th>\n\u003c/tr>\n\u003c/thead>\n\u003ctbody>\u003ctr>\n\u003ctd>01 p.50\u003c/td>\n\u003ctd>初始刚度 k 的单位为 kN/mm，读力增量除以位移增量。表中倒置的比值疑为笔误。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>02 pp.31–32\u003c/td>\n\u003ctd>bᵤ 与 cᵤ 不等式重复。按下页表6区分未调整和括号内调整分界，避免把两套数字拼在一起。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>04 pp.6–7\u003c/td>\n\u003ctd>“红砖比青砖高40%”与所列均值不完全吻合。另一句“回弹比室内高37%–40%”指同一种砖跨方法比较。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>09 pp.6–7\u003c/td>\n\u003ctd>音乐厅水平距离一页写66.46，一页写66.4。口述用 about sixty-six and a half metres。\u003c/td>\n\u003c/tr>\n\u003ctr>\n\u003ctd>10 p.20\u003c/td>\n\u003ctd>雷士德奠基石的中英文岩性不一致。可说 the captions disagree, so I would verify the stone type。\u003c/td>\n\u003c/tr>\n\u003c/tbody>\u003c/table>\u003c/div>\n\u003cp>以上是课程复习材料。课件年代、数值和标准版本按讲义语境理解，案例参数用于解释思路，不能直接用于现场设计。\u003c/p>\n",
-      []
-    ],
-    [
-      "\u003cp>\u003cstrong>修复前先问什么\u003c/strong>　指出有价值的原物和环境，判断继续使用会改变什么。课件把科学、艺术、历史价值并列。最小干预要求说明为什么需要这一步、还可保留什么。\u003c/p>\n\u003cp>\u003cstrong>《威尼斯宪章》如何用在判断题里\u003c/strong>　缺少证据时停止复原（第 9 条）。有价值的后加层也要尊重（第 11 条）。补配既要协调，又要能辨认（第 12 条）。若考官问迁移，先说明原址与环境价值，再谈第 7 条的例外。\u003c/p>\n\u003cp>\u003cstrong>为什么不能直接加承载力\u003c/strong>　原构件可能已经带载。新增部分何时开始受力、连接能否传力、两者何时达到极限，共同决定加固效果。\u003c/p>\n\u003cp>\u003cstrong>看图练习 · 廊桥\u003c/strong>　按 27 页看河弯，28 页记墙裂，29 页看拱腹。先说 I can see cracks in the arch. 再把推测改成待验证的问题，例如 Could the piers have moved? 最后根据调查结果给出有条件的方案。\u003c/p>\n",
-      [
-        "11-005",
-        "11-011",
-        "11-013",
-        "11-016",
-        "11-023",
-        "11-024",
-        "11-029"
-      ]
-    ],
-    [
-      "\u003cp>\u003cstrong>更新方式怎么选\u003c/strong>　先说明要保留的建筑、空间和社区关系。拆除重建能改变空间格局，有机更新兼顾渐进变化与生活延续，综合整治在既有格局下补足消防和公共服务。街区内可以组合使用。\u003c/p>\n\u003cp>\u003cstrong>从图纸到现场\u003c/strong>　旧图与现状可能不同。用点云和照片核实几何，检测材料与损伤，协调各专业设计。施工阶段模拟临时传力，再用监测数据校验。\u003c/p>\n\u003cp>\u003cstrong>玉佛寺和上海音乐厅不要混答\u003c/strong>　玉佛寺讲迁移施工，比较千斤顶行程、压力和殿体变形。上海音乐厅讲长期运维，把屋盖实测和分析结果对照。静态模型能展示几何，数字孪生还要依据实际状态持续更新。\u003c/p>\n\u003cp>\u003cstrong>准备一个反问\u003c/strong>　If the readings differ from the model, what would you check first? 先排查传感器、环境和荷载差异，再检查模型假设与真实损伤。\u003c/p>\n",
-      [
-        "12-044",
-        "12-057",
-        "12-065",
-        "13-005",
-        "13-010",
-        "13-076",
-        "13-086"
-      ]
-    ],
-    [
-      "\u003cp>\u003cstrong>先查修缮史\u003c/strong>　早期材料低强、原设计条件、长期劣化和历次改动可能共同影响现状。先核对实物与记录，再判断哪些原构件还能保留。\u003c/p>\n\u003cp>\u003cstrong>材料相容性 · 三个问题\u003c/strong>　力学上，刚度或强度差异会不会让旧材料先受损？物理上，孔隙和吸水差异会不会改变水分路径？化学上，成分接触后有没有有害反应？把修补试样与原材对照。\u003c/p>\n\u003cp>\u003cstrong>证据分三层\u003c/strong>　材料层看 FRP 与基材的黏结，构件层看荷载与挠度、峰值和破坏方式，结构层看框架、填墙与连接共同提供的抗侧能力。每上一个层次都要补充证据。\u003c/p>\n\u003cp>\u003cstrong>口试收尾\u003c/strong>　A strong repair can still damage weak original material. 接着举一个验证办法，例如比较试样与原材的吸水性。\u003c/p>\n",
-      [
-        "14-007",
-        "14-008",
-        "14-009",
-        "14-010",
-        "14-014",
-        "14-016"
-      ]
-    ]
+    "遗产保护通用理论",
+    "砌体结构修复与加固",
+    "钢与混凝土",
+    "中国历史建筑保护性加固",
+    "中国传统木结构概论",
+    "传统木结构检测鉴定与加固技术",
+    "历史建筑整体移位技术",
+    "城市更新理论",
+    "城市更新、数字技术与数字孪生",
+    "建筑饰面材料保护"
   ],
   "vocab": [
     [
@@ -6857,29 +2774,14 @@ const { Q, P, N, notes, vocab, more } = {
         "monitor long-term deflection"
       ],
       [
-        "抗力、荷载效应",
-        "resistance, load effect",
-        "compare resistance with the load effect"
-      ],
-      [
         "差异沉降、倾斜",
         "differential settlement, tilt",
         "check for differential settlement"
       ],
       [
-        "榫卯、榫头、卯眼",
-        "mortise-and-tenon joint, tenon, mortise",
-        "inspect the tenon for splitting"
-      ],
-      [
         "斗拱、檩条",
         "dougong bracket set, purlin",
         "support the eave purlin"
-      ],
-      [
-        "顺纹、横纹",
-        "parallel to the grain, perpendicular to the grain",
-        "crushing perpendicular to the grain"
       ],
       [
         "腐朽、虫害",
@@ -6890,21 +2792,6 @@ const { Q, P, N, notes, vocab, more } = {
         "自攻螺钉",
         "self-tapping screw",
         "bridge a split with screws"
-      ],
-      [
-        "滞回、捏缩",
-        "hysteresis, pinching",
-        "a pinched hysteresis loop"
-      ],
-      [
-        "自振频率、阻尼比",
-        "natural frequency, damping ratio",
-        "identify the first natural frequency"
-      ],
-      [
-        "无筋砌体、空斗墙",
-        "unreinforced masonry, rowlock cavity wall",
-        "test a masonry wall panel"
       ],
       [
         "灰缝、水平灰缝",
@@ -6932,11 +2819,6 @@ const { Q, P, N, notes, vocab, more } = {
         "reduce salt deposits and repoint open joints"
       ],
       [
-        "钢筋保护层、冲切",
-        "concrete cover, punching shear",
-        "check punching shear at the column"
-      ],
-      [
         "钝化、碳化、氯盐侵入",
         "passivation, carbonation, chloride ingress",
         "disrupt the passive film"
@@ -6952,21 +2834,6 @@ const { Q, P, N, notes, vocab, more } = {
         "verify substrate integrity and end anchorage"
       ],
       [
-        "铸铁、熟铁、钢",
-        "cast iron, wrought iron, steel",
-        "identify a mixed iron and steel frame"
-      ],
-      [
-        "铆钉、金属缝合",
-        "rivet, metal stitching",
-        "transfer force through rivets"
-      ],
-      [
-        "电偶腐蚀、牺牲阳极",
-        "galvanic corrosion, sacrificial anode",
-        "maintain electrical continuity"
-      ],
-      [
         "底漆、中间层、面漆",
         "primer, intermediate coat, finish coat",
         "check the dry film thickness"
@@ -6980,11 +2847,6 @@ const { Q, P, N, notes, vocab, more } = {
         "滚轴、千斤顶、反力架",
         "roller, hydraulic jack, reaction bracket",
         "push against a reaction bracket"
-      ],
-      [
-        "抹灰、外墙抹灰、装饰灰塑",
-        "plaster, render, stucco",
-        "retain the original render"
       ],
       [
         "水刷石、露骨料",
@@ -7054,11 +2916,6 @@ const { Q, P, N, notes, vocab, more } = {
         "CFRP、GFRP、AFRP、BFRP 首字母分别指 carbon、glass、aramid、basalt。"
       ],
       [
-        "EBR / NSM",
-        "externally bonded reinforcement / near-surface mounted",
-        "外贴、近表面嵌贴。"
-      ],
-      [
         "NDT / UPV",
         "non-destructive testing / ultrasonic pulse velocity",
         "前者是类别，后者是方法。"
@@ -7079,11 +2936,6 @@ const { Q, P, N, notes, vocab, more } = {
         "砌体和砂浆，重音都在前。"
       ],
       [
-        "wrought / iron",
-        "rawt / EYE-ern",
-        "wrought 中的 w 不发音。"
-      ],
-      [
         "shear / seismic",
         "sheer / SIZE-mik",
         "剪切、地震的。"
@@ -7092,26 +2944,6 @@ const { Q, P, N, notes, vocab, more } = {
         "corrosion / deterioration",
         "kuh-ROH-zhuhn / dih-teer-ee-uh-RAY-shuhn",
         "锈蚀、劣化。"
-      ],
-      [
-        "0.64 Hz / 10.1 MPa",
-        "zero point six four hertz / ten point one megapascals",
-        "小数点后逐位读。"
-      ],
-      [
-        "600 kN / 90°",
-        "six hundred kilonewtons / ninety degrees",
-        "力和角度。"
-      ],
-      [
-        "1∶5 / 25%",
-        "a one-fifth scale model / twenty-five percent",
-        "区分 increased by 和 recovered to。"
-      ],
-      [
-        "F = kfG",
-        "F equals k times f times G",
-        "先说明每个符号，再报数值和单位。"
       ]
     ]
   ],
