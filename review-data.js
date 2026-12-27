@@ -2689,261 +2689,1254 @@ const { Q, P, N, notes, vocab, more } = {
       [
         "解释机理",
         "The main mechanism is …",
-        "用 because 接原因，再用 This can lead to … 接后果。"
+        "The main mechanism is rust expansion, which can crack the concrete cover.",
+        "主要机理是锈胀，它会使混凝土保护层开裂。",
+        3,
+        "Q17"
       ],
       [
         "比较方案",
-        "Both methods aim to … The main difference is how they transfer force.",
-        "各给一个适用条件，最后给选择。"
+        "Both methods aim to … The main difference is …",
+        "Both methods aim to strengthen timber. The main difference is how they transfer force.",
+        "两种方法都旨在加固木材，主要区别在于传力方式。",
+        4,
+        "Q32"
       ],
       [
-        "看图",
-        "I can see … near … This is consistent with …",
-        "补一句 I would check … before confirming the cause."
+        "看图定位",
+        "I can see … near …",
+        "I can see a crack near the edge of the arch.",
+        "我能看到拱圈边缘附近有一条裂缝。",
+        2,
+        "Q05"
       ],
       [
         "评估试验",
-        "In this series, the specimens showed …",
-        "说试件、单位、比较对象，再说局限。"
+        "In this series of tests, …",
+        "In this series of tests, the repaired members recovered their original capacity.",
+        "在这组试验中，修复后的构件恢复了原有承载力。",
+        5,
+        "Q32"
       ],
       [
         "提出修复",
         "My first priority would be to …",
-        "接 This would help … 和 I would verify it by …"
+        "My first priority would be to stop water entering the concrete.",
+        "我的首要任务是阻止水进入混凝土。",
+        4,
+        "Q19"
       ],
       [
-        "问得太宽",
+        "缩小回答范围",
+        "May I focus on … first?",
         "May I focus on the wall–floor connection first?",
-        "缩小范围后马上回答。"
+        "我可以先谈楼板与墙体的连接吗？",
+        6,
+        "Q15"
       ],
       [
-        "没听清",
+        "没听清问题",
+        "Could you repeat …, please?",
         "Could you repeat the last part of the question, please?",
-        "只请对方重复没听清的部分。"
+        "请您再说一遍问题的最后一部分好吗？",
+        6,
+        "Q05"
       ],
       [
-        "区分两种理解",
+        "确认提问对象",
+        "Do you mean … or …?",
         "Do you mean the strength of the brick or the strength of the wall?",
-        "确认对象后再给数据。"
+        "您指的是砖的强度，还是整面墙的强度？",
+        6,
+        "Q08"
       ],
       [
         "记不准数字",
-        "I don’t recall the exact figure, but the measured trend was …",
-        "不要编数，说明方向和原因。"
+        "I don’t recall the exact figure, but …",
+        "I don’t recall the exact figure, but the lecture suggested that relocation could save time.",
+        "我记不清具体数字，但课上提到移位可能节省工期。",
+        6,
+        "Q44"
       ],
       [
-        "修正自己",
-        "Let me correct that. I was referring to stiffness, not strength.",
-        "紧接正确说法，别停在道歉上。"
+        "及时纠正口误",
+        "Let me correct that. I meant …",
+        "Let me correct that. I meant stiffness. It describes resistance to deformation.",
+        "让我更正一下，我说的是刚度，指抵抗变形的能力。",
+        6,
+        "Q24"
+      ],
+      [
+        "分层回答",
+        "I would assess … at three levels.",
+        "I would assess the retrofit at three levels, starting with materials, then members and finally the whole structure.",
+        "我会从材料、构件和整体结构三个层面评估加固方案。",
+        1,
+        "Q24"
+      ],
+      [
+        "先说最重要的一点",
+        "The key point is to …",
+        "The key point is to retain as much historic fabric as possible.",
+        "关键是尽可能保留历史原物。",
+        1,
+        "Q01"
+      ],
+      [
+        "一句话定义",
+        "By …, I mean …",
+        "By a digital twin, I mean a model that changes as new measurements come in.",
+        "我说的数字孪生，是一个能随新测量数据更新的模型。",
+        1,
+        "Q54"
+      ],
+      [
+        "交代先后顺序",
+        "I would start by … and then …",
+        "I would start by reviewing the report and then check the findings on site.",
+        "我会先审阅报告，然后到现场核实结论。",
+        1,
+        "Q04"
+      ],
+      [
+        "用实例说明",
+        "A good example is …",
+        "A good example is the use of steel angles around a new opening.",
+        "一个好例子是在新开洞口周围使用角钢。",
+        1,
+        "Q12"
+      ],
+      [
+        "收束答案",
+        "To sum up, I would …",
+        "To sum up, I would control moisture, retain the original finish and monitor the repair.",
+        "总之，我会控制水分、保留原饰面并跟踪修复效果。",
+        1,
+        "Q55"
+      ],
+      [
+        "描述裂缝走向",
+        "The crack runs diagonally from … towards …",
+        "The crack runs diagonally from the corner of the opening towards the floor.",
+        "裂缝从洞口角部斜向延伸至楼面方向。",
+        2,
+        "Q09"
+      ],
+      [
+        "描述病害分布",
+        "The damage appears to be concentrated around …",
+        "The damage appears to be concentrated around the base of the gate.",
+        "损伤似乎集中在校门底部周围。",
+        2,
+        "Q60"
+      ],
+      [
+        "沿图追踪传力",
+        "The load passes from … through … to …",
+        "The load passes from the walls through the platform to the rollers.",
+        "荷载从墙体经平台传到滚轴。",
+        2,
+        "Q42"
+      ],
+      [
+        "比较两幅图",
+        "Compared with the first frame, the second has …",
+        "Compared with the first frame, the second has more closely spaced columns.",
+        "与第一幅构架相比，第二幅的柱距更小。",
+        2,
+        "Q29"
+      ],
+      [
+        "从现象提出假设",
+        "This pattern is consistent with …",
+        "This pattern is consistent with moisture moving through the masonry.",
+        "这种分布与水分在砌体中迁移的现象相符。",
+        2,
+        "Q06"
+      ],
+      [
+        "指出照片的局限",
+        "The photograph alone cannot tell us whether …",
+        "The photograph alone cannot tell us whether the finish has detached.",
+        "仅凭照片无法判断饰面是否脱层。",
+        2,
+        "Q60"
+      ],
+      [
+        "串联因果",
+        "… reduces …, which can lead to …",
+        "Carbonation reduces alkalinity, which can lead to loss of passivity.",
+        "碳化会降低碱性，可能导致钢筋失钝。",
+        3,
+        "Q17"
+      ],
+      [
+        "说明作用方向",
+        "When the force acts parallel to …, …",
+        "When the force acts parallel to the wall, the wall may crack in shear.",
+        "力平行于墙面作用时，墙体可能发生剪切开裂。",
+        3,
+        "Q09"
+      ],
+      [
+        "解释构件作用",
+        "The role of … is to …",
+        "The role of the bracket set is to transfer roof loads to the columns.",
+        "斗拱的作用是把屋面荷载传给柱子。",
+        3,
+        "Q27"
+      ],
+      [
+        "说明缺少约束的后果",
+        "Without adequate …, … may …",
+        "Without adequate restraint, the wall may fall outwards.",
+        "缺乏足够约束时，墙体可能向外倒塌。",
+        3,
+        "Q15"
+      ],
+      [
+        "解释不能直接相加的原因",
+        "We cannot simply … because …",
+        "We cannot simply add the peak capacities because the two parts may reach them at different times.",
+        "不能直接把峰值承载力相加，因为两部分可能在不同时间达到峰值。",
+        3,
+        "Q03"
+      ],
+      [
+        "说明怎样发挥作用",
+        "By comparing … with …, we can …",
+        "By comparing current readings with the baseline, we can spot unusual movement.",
+        "将当前读数与基准值对比，就能发现异常位移。",
+        3,
+        "Q54"
+      ],
+      [
+        "说明取舍",
+        "The advantage is …, but the drawback is …",
+        "The advantage is smooth movement, but the drawback is higher friction.",
+        "优点是移动平稳，缺点是摩擦较大。",
+        4,
+        "Q41"
+      ],
+      [
+        "按条件选方案",
+        "If …, I would … Otherwise, I would …",
+        "If the crack is active, I would monitor it. Otherwise, I would assess whether sealing is appropriate.",
+        "如果裂缝仍在发展，我会监测它。若已稳定，我会评估是否适合封闭。",
+        4,
+        "Q20"
+      ],
+      [
+        "交代选择标准",
+        "My choice would depend on …",
+        "My choice would depend on the strength and porosity of the original mortar.",
+        "我的选择会取决于原砂浆的强度和孔隙率。",
+        4,
+        "Q26"
+      ],
+      [
+        "对比两种做法",
+        "… focuses on …, whereas …",
+        "Organic renewal focuses on gradual change, whereas reconstruction replaces existing buildings.",
+        "有机更新强调渐进改变，而拆除重建会替换既有建筑。",
+        4,
+        "Q45"
+      ],
+      [
+        "提出应避免的做法",
+        "I would avoid … because it could …",
+        "I would avoid high-pressure washing because it could damage the original surface.",
+        "我会避免高压水洗，因为这可能损坏原有表面。",
+        4,
+        "Q59"
+      ],
+      [
+        "说明如何验证",
+        "To test this hypothesis, I would …",
+        "To test this hypothesis, I would survey the piers for movement.",
+        "为验证这个假设，我会测量桥墩是否发生位移。",
+        5,
+        "Q05"
+      ],
+      [
+        "从筛查到核实",
+        "I would follow up … with …",
+        "I would follow up the thermal survey with a closer inspection on site.",
+        "热成像筛查后，我会在现场进一步检查。",
+        5,
+        "Q51"
+      ],
+      [
+        "说明检测局限",
+        "The result is only reliable if …",
+        "The strength estimate is only reliable if the rebound readings are properly calibrated.",
+        "只有妥善校准回弹读数，强度估计才可靠。",
+        5,
+        "Q08"
+      ],
+      [
+        "限定假设的范围",
+        "This assumption applies only to …",
+        "This assumption applies only to the temporary moving stage in the lecture example.",
+        "这个假设仅适用于课件示例中的临时移位阶段。",
+        5,
+        "Q40"
+      ],
+      [
+        "避免过度推断",
+        "I would be cautious about applying this result to …",
+        "I would be cautious about applying this result to beams with a different damage pattern.",
+        "将这一结果用于损伤形态不同的梁时，我会持谨慎态度。",
+        5,
+        "Q32"
+      ],
+      [
+        "请求换一种问法",
+        "Could you rephrase the part about …?",
+        "Could you rephrase the part about the direction of shaking?",
+        "关于振动方向的部分，您能换个说法吗？",
+        6,
+        "Q09"
+      ],
+      [
+        "补充遗漏的要点",
+        "One more thing I would check is …",
+        "One more thing I would check is whether existing cracks are widening.",
+        "我还会检查已有裂缝是否在变宽。",
+        6,
+        "Q43"
       ]
     ],
     [
       [
         "历史原物",
         "historic fabric",
-        "retain sound historic fabric"
+        "I would keep the sound sections of the wall to preserve the historic fabric.",
+        "我会保留墙体中完好的部分，以保护历史原物。",
+        1,
+        "Q01"
       ],
       [
         "真实性、相容性",
         "authenticity, compatibility",
-        "preserve authenticity and check compatibility"
+        "To preserve authenticity, I would check the compatibility of the new finish.",
+        "为保留真实性，我会检查新饰面与原材料是否相容。",
+        10,
+        "Q55"
       ],
       [
         "最小干预、可逆性",
         "minimum intervention, reversibility",
-        "consider the reversibility of the repair"
+        "Minimum intervention limits the work we do now. Reversibility lets us undo it later.",
+        "最小干预限制当下改动的范围，可逆性让我们日后能撤除这些改动。",
+        1,
+        "Q01"
       ],
       [
         "传力路径",
         "load path",
-        "trace the load path to the foundation"
+        "I would trace the load path from the roof to the foundations.",
+        "我会从屋顶到基础逐段追踪传力路径。",
+        1,
+        "Q03"
       ],
       [
         "承载力、需求",
         "load-bearing capacity, demand",
-        "compare capacity with demand"
+        "I would compare the remaining load-bearing capacity with the new demand.",
+        "我会将剩余承载力与新的荷载需求作比较。",
+        1,
+        "Q03"
       ],
       [
         "刚度、强度、延性",
         "stiffness, strength, ductility",
-        "distinguish initial stiffness from peak strength"
+        "I would compare stiffness, strength and ductility before and after the retrofit.",
+        "我会比较加固前后的刚度、强度和延性。",
+        4,
+        "Q24"
       ],
       [
         "挠度、层间位移",
         "deflection, inter-storey drift",
-        "monitor long-term deflection"
+        "I would measure beam deflection and check for excessive inter-storey drift.",
+        "我会测量梁的挠度，并检查层间位移是否过大。",
+        6,
+        "Q33"
       ],
       [
         "差异沉降、倾斜",
         "differential settlement, tilt",
-        "check for differential settlement"
+        "I would monitor tilt and differential settlement during the move.",
+        "移位时我会监测倾斜和差异沉降。",
+        7,
+        "Q38"
       ],
       [
         "斗拱、檩条",
         "dougong bracket set, purlin",
-        "support the eave purlin"
+        "The dougong bracket sets support the eave purlin and transfer loads to the columns.",
+        "斗拱承托檐檩，并把荷载传给柱子。",
+        5,
+        "Q27"
       ],
       [
         "腐朽、虫害",
         "decay, insect attack",
-        "locate concealed decay"
+        "I would inspect the beam ends for decay and insect attack.",
+        "我会检查梁端有无腐朽和虫蛀。",
+        6,
+        "Q33"
       ],
       [
         "自攻螺钉",
         "self-tapping screw",
-        "bridge a split with screws"
+        "Self-tapping screws can transfer force across a split.",
+        "自攻螺钉能跨越裂缝传力。",
+        6,
+        "Q32"
       ],
       [
         "灰缝、水平灰缝",
         "mortar joint, bed joint",
-        "sliding along a bed joint"
+        "A bed joint is the horizontal mortar joint between two courses of masonry.",
+        "水平灰缝是上下两皮砌体之间的砂浆缝。",
+        2,
+        "Q13"
       ],
       [
         "面内剪切、面外弯曲",
         "in-plane shear, out-of-plane bending",
-        "fail in out-of-plane bending"
+        "Parallel shaking can cause in-plane shear. Perpendicular shaking can cause out-of-plane bending.",
+        "平行墙面的振动可能引起面内剪切，垂直墙面的振动可能引起面外弯曲。",
+        2,
+        "Q09"
       ],
       [
         "构造柱、圈梁、拉杆",
         "tie column, ring beam, tie rod",
-        "tie the walls together"
+        "Tie columns and ring beams connect the walls. Tie rods can also improve continuity.",
+        "构造柱和圈梁把墙体连成整体，拉杆也能改善整体性。",
+        2,
+        "Q14"
       ],
       [
         "楼盖水平传力作用",
         "diaphragm action",
-        "improve diaphragm action"
+        "Diaphragm action allows the floor to transfer horizontal loads to the walls.",
+        "楼盖的水平传力作用能把水平荷载传给墙体。",
+        2,
+        "Q15"
       ],
       [
         "泛盐、灌浆、勾缝",
         "efflorescence, grouting, repointing",
-        "reduce salt deposits and repoint open joints"
+        "I would investigate the moisture behind the efflorescence before considering grouting or repointing.",
+        "考虑灌浆或重新勾缝前，我会先查明泛盐背后的水分来源。",
+        2,
+        "Q10"
       ],
       [
         "钝化、碳化、氯盐侵入",
         "passivation, carbonation, chloride ingress",
-        "disrupt the passive film"
+        "High alkalinity promotes passivation. Carbonation and chloride ingress can break down that protection.",
+        "高碱性有利于钝化，碳化和氯盐侵入可能破坏这层保护。",
+        3,
+        "Q17"
       ],
       [
         "剥落、脱层、脱黏",
         "spalling, delamination, debonding",
-        "distinguish cover spalling from interface debonding"
+        "I would check for cover spalling, delamination within the concrete and debonding at the repair interface.",
+        "我会检查保护层剥落、混凝土内部分层和修补界面脱黏。",
+        3,
+        "Q17"
       ],
       [
         "基材、锚固",
         "substrate, anchorage",
-        "verify substrate integrity and end anchorage"
+        "The substrate must be sound enough to provide reliable anchorage.",
+        "基材要足够坚实，才能提供可靠的锚固。",
+        2,
+        "Q11"
       ],
       [
         "底漆、中间层、面漆",
         "primer, intermediate coat, finish coat",
-        "check the dry film thickness"
+        "The primer promotes adhesion, the intermediate coat forms a barrier and the finish coat resists weathering.",
+        "底漆增强附着力，中间层形成屏障，面漆抵抗风化。",
+        3,
+        "Q22"
       ],
       [
         "整体迁移、托换",
         "whole-building relocation, underpinning",
-        "transfer loads onto temporary supports"
+        "For whole-building relocation, underpinning can transfer the loads to temporary supports.",
+        "整体移位时，托换可以将荷载转移到临时支承上。",
+        7,
+        "Q36"
       ],
       [
         "滚轴、千斤顶、反力架",
-        "roller, hydraulic jack, reaction bracket",
-        "push against a reaction bracket"
+        "roller, hydraulic jack, reaction frame",
+        "Hydraulic jacks push against a reaction frame to move the platform along the rollers.",
+        "液压千斤顶借助反力架推动平台沿滚轴移动。",
+        7,
+        "Q41"
       ],
       [
         "水刷石、露骨料",
         "Shanghai plaster, exposed aggregate",
-        "wash off the surface paste before initial set"
+        "Shanghai plaster is an exposed aggregate finish.",
+        "水刷石是一种露骨料饰面。",
+        10,
+        "Q58"
       ],
       [
         "敷贴、古锈、空鼓",
         "poultice, patina, hollow-sounding area",
-        "apply a poultice and retain the patina"
+        "A poultice can draw out salts. I would protect the patina and map any hollow-sounding areas.",
+        "敷贴可吸出盐分。我会保护历史表面并标出空鼓区域。",
+        10,
+        "Q57"
       ],
       [
         "病害测绘、试样板",
         "condition mapping, trial panel",
-        "assess the repair on a trial panel"
+        "After condition mapping, I would test the proposed repair on a trial panel.",
+        "完成病害测绘后，我会在试样板上验证修复方案。",
+        10,
+        "Q56"
       ],
       [
         "廊桥、拱腹",
         "covered bridge, arch soffit",
-        "map cracks on the arch soffit"
+        "I can see a crack along the arch soffit of the covered bridge.",
+        "我能看到廊桥拱腹上有一条裂缝。",
+        1,
+        "Q05"
       ],
       [
         "冲刷、墩台位移",
         "scour, support movement",
-        "check the piers for signs of scour"
+        "I would check the piers for scour and look for signs of support movement.",
+        "我会检查桥墩有无冲刷，并寻找墩台位移的迹象。",
+        1,
+        "Q05"
       ],
       [
         "原构件归安",
         "anastylosis",
-        "reassemble surviving original pieces"
+        "Anastylosis uses surviving original pieces to reassemble a monument.",
+        "原构件归安利用留存的原构件重新组装古迹。",
+        1,
+        "Q02"
       ],
       [
         "有机更新、综合整治",
         "organic renewal, comprehensive improvement",
-        "upgrade services while retaining the street layout"
+        "Organic renewal allows gradual change. Comprehensive improvement upgrades services within the existing layout.",
+        "有机更新允许渐进式改变，综合整治则在既有格局内改善设施。",
+        8,
+        "Q45"
       ],
       [
         "点云、倾斜摄影",
         "point cloud, oblique photography",
-        "compare the point cloud with the original drawings"
+        "Oblique photography can provide images for building a point cloud.",
+        "倾斜摄影能为生成点云提供影像。",
+        9,
+        "Q51"
       ],
       [
         "数字孪生",
         "digital twin",
-        "update the model with measurements from the building"
+        "New measurements keep the digital twin up to date.",
+        "新的实测数据让数字孪生模型持续更新。",
+        9,
+        "Q54"
       ],
       [
         "临时工程、分期施工",
         "temporary works, phased construction",
-        "check the load path at every stage"
+        "In phased construction, I would check the temporary works at each stage.",
+        "分期施工时，我会逐阶段检查临时工程。",
+        9,
+        "Q50"
       ],
       [
         "吸水性、材料相容性",
         "water absorption, material compatibility",
-        "test a trial mix against the original substrate"
+        "I would compare water absorption as part of the material compatibility assessment.",
+        "评估材料相容性时，我会比较吸水性。",
+        4,
+        "Q26"
+      ],
+      [
+        "修复、加固、改造加固",
+        "rehabilitation, strengthening, retrofitting",
+        "Rehabilitation restores use. Strengthening increases capacity. Retrofitting adapts a building to new demands.",
+        "修复恢复使用功能，加固提高承载力，改造加固让建筑适应新的需求。",
+        1,
+        "Q04"
+      ],
+      [
+        "可识别性",
+        "distinguishability",
+        "Distinguishability means that people can tell new work from the original on close inspection.",
+        "可识别性指近看时能分辨新增部分和原物。",
+        1,
+        "Q01"
+      ],
+      [
+        "已有应力、荷载分担",
+        "initial stress, load sharing",
+        "Initial stress in the original member affects load sharing after strengthening.",
+        "原构件的已有应力会影响加固后的荷载分担。",
+        1,
+        "Q03"
+      ],
+      [
+        "现场核查",
+        "on-site verification",
+        "On-site verification helps me check the assessment report against actual conditions.",
+        "现场核查有助于我对照实际情况检查鉴定报告。",
+        1,
+        "Q04"
+      ],
+      [
+        "原位检测、扁千斤顶试验",
+        "in-situ testing, flat-jack test",
+        "A flat-jack test is a form of in-situ testing for masonry.",
+        "扁千斤顶试验是一种砌体原位检测方法。",
+        2,
+        "Q08"
+      ],
+      [
+        "回弹法、校准",
+        "rebound test, calibration",
+        "A rebound test needs local calibration to give a useful strength estimate.",
+        "回弹法需要结合当地材料校准，才能有效估算强度。",
+        2,
+        "Q08"
+      ],
+      [
+        "贯入深度",
+        "penetration depth",
+        "Penetration depth helps us estimate mortar strength near the surface.",
+        "贯入深度有助于估算表层附近的砂浆强度。",
+        2,
+        "Q08"
+      ],
+      [
+        "对角斜压试验",
+        "diagonal compression test",
+        "A diagonal compression test helps estimate the shear resistance of a masonry panel.",
+        "对角斜压试验有助于估算砌体墙片的抗剪能力。",
+        2,
+        "Q08"
+      ],
+      [
+        "弯拉强度、扳手法",
+        "flexural tensile strength, bond wrench test",
+        "I would use a bond wrench test to estimate flexural tensile strength across the bed joint.",
+        "我会用扳手法估算垂直于水平灰缝的弯拉强度。",
+        2,
+        "Q13"
+      ],
+      [
+        "纵墙、横墙",
+        "longitudinal wall, transverse wall",
+        "I would check how the longitudinal wall connects to the transverse wall.",
+        "我会检查纵墙与横墙如何连接。",
+        2,
+        "Q14"
+      ],
+      [
+        "支承长度、滑移",
+        "bearing length, sliding",
+        "I would check the slab’s bearing length and look for signs of sliding.",
+        "我会核查楼板的支承长度，并寻找滑移迹象。",
+        2,
+        "Q15"
+      ],
+      [
+        "钢筋网砂浆面层",
+        "mesh-reinforced mortar overlay",
+        "A mesh-reinforced mortar overlay can improve the shear resistance of the wall.",
+        "钢筋网砂浆面层能提高墙体抗剪能力。",
+        2,
+        "Q12"
+      ],
+      [
+        "钢筋、混凝土保护层",
+        "reinforcement, concrete cover",
+        "The concrete cover protects the steel reinforcement from exposure.",
+        "混凝土保护层能隔开钢筋与外部环境。",
+        3,
+        "Q17"
+      ],
+      [
+        "钝化膜、氯离子诱发锈蚀",
+        "passive film, chloride-induced corrosion",
+        "Chlorides can damage the passive film locally and trigger chloride-induced corrosion.",
+        "氯离子能局部破坏钝化膜，引发钢筋锈蚀。",
+        3,
+        "Q17"
+      ],
+      [
+        "锈胀、截面损失",
+        "rust expansion, section loss",
+        "Rust expansion can crack the cover, and section loss weakens the bar.",
+        "锈胀会使保护层开裂，截面损失会削弱钢筋。",
+        3,
+        "Q17"
+      ],
+      [
+        "冻融、硫酸盐侵蚀",
+        "freeze–thaw damage, sulphate attack",
+        "The exposure conditions help me assess the risk of freeze–thaw damage and sulphate attack.",
+        "根据暴露环境，我可以评估冻融损伤和硫酸盐侵蚀的风险。",
+        3,
+        "Q16"
+      ],
+      [
+        "钻芯取样、荷载试验",
+        "core sampling, load test",
+        "Core sampling checks the material, while a load test checks the structural response.",
+        "钻芯取样检查材料，荷载试验检查结构响应。",
+        3,
+        "Q18"
+      ],
+      [
+        "活动裂缝、稳定裂缝",
+        "active crack, dormant crack",
+        "An active crack still changes in width. A dormant crack remains stable.",
+        "活动裂缝的宽度仍有变化，稳定裂缝的宽度保持稳定。",
+        3,
+        "Q20"
+      ],
+      [
+        "电偶腐蚀、缝隙腐蚀",
+        "galvanic corrosion, crevice corrosion",
+        "I would check metal contacts for galvanic corrosion and narrow gaps for crevice corrosion.",
+        "我会检查金属接触部位的电偶腐蚀和狭缝内的缝隙腐蚀。",
+        3,
+        "Q21"
+      ],
+      [
+        "表面处理、附着力",
+        "surface preparation, adhesion",
+        "Good surface preparation improves coating adhesion.",
+        "良好的表面处理能提高涂层附着力。",
+        3,
+        "Q22"
+      ],
+      [
+        "疏松混凝土、修补砂浆",
+        "unsound concrete, repair mortar",
+        "I would remove unsound concrete before applying a compatible repair mortar.",
+        "我会先清除疏松混凝土，再使用相容的修补砂浆。",
+        3,
+        "Q19"
+      ],
+      [
+        "抗震设防、材料劣化",
+        "seismic provisions, material deterioration",
+        "I would check the original seismic provisions and assess material deterioration.",
+        "我会核查原有抗震设防情况并评估材料劣化。",
+        4,
+        "Q23"
+      ],
+      [
+        "可恢复式加固",
+        "recoverable retrofitting",
+        "In recoverable retrofitting, I would consider how to remove the added parts in the future.",
+        "进行可恢复式加固时，我会考虑今后如何拆除新增部分。",
+        4,
+        "Q24"
+      ],
+      [
+        "构件层面、整体结构层面",
+        "member level, structural system level",
+        "I would check deformation at the member level and load paths at the structural system level.",
+        "我会在构件层面核查变形，在整体结构层面核查传力路径。",
+        4,
+        "Q24"
+      ],
+      [
+        "胶合木、螺栓连接",
+        "glued laminated timber, bolted connection",
+        "I would inspect the bolted connection in the glued laminated timber beam.",
+        "我会检查胶合木梁上的螺栓连接。",
+        4,
+        "Q25"
+      ],
+      [
+        "疲劳性能",
+        "fatigue performance",
+        "The aim is to improve the fatigue performance of the steel member under repeated loading.",
+        "目的是改善钢构件在反复荷载下的疲劳性能。",
+        4,
+        "Q25"
+      ],
+      [
+        "孔隙率、化学相容性",
+        "porosity, chemical compatibility",
+        "I would compare the porosity of the two mortars and check their chemical compatibility.",
+        "我会比较两种砂浆的孔隙率，并检查化学相容性。",
+        4,
+        "Q26"
+      ],
+      [
+        "榫卯节点",
+        "mortise-and-tenon joint",
+        "A mortise-and-tenon joint can accommodate some rotation.",
+        "榫卯节点能容许一定转动。",
+        5,
+        "Q27"
+      ],
+      [
+        "浮搁柱脚、摇摆",
+        "unanchored column base, rocking",
+        "An unanchored column base can allow rocking during an earthquake.",
+        "浮搁柱脚在地震时可发生摇摆。",
+        5,
+        "Q27"
+      ],
+      [
+        "摩擦耗能",
+        "energy dissipation through friction",
+        "Sliding between timber elements allows energy dissipation through friction.",
+        "木构件之间的滑移可以通过摩擦耗能。",
+        5,
+        "Q27"
+      ],
+      [
+        "填充墙、抗侧刚度",
+        "infill wall, lateral stiffness",
+        "Infill walls can increase the lateral stiffness of the frame.",
+        "填充墙可以提高框架的抗侧刚度。",
+        5,
+        "Q27"
+      ],
+      [
+        "整体倾斜、扭转变形",
+        "overall tilt, torsional deformation",
+        "The two concerns are overall tilt and torsional deformation.",
+        "主要关注整体倾斜和扭转变形。",
+        5,
+        "Q28"
+      ],
+      [
+        "抬梁式、穿斗式",
+        "tai-liang frame, chuan-dou frame",
+        "A tai-liang frame typically has wider column spacing than a chuan-dou frame.",
+        "抬梁式构架的柱距通常比穿斗式大。",
+        5,
+        "Q29"
+      ],
+      [
+        "柱距、柱径",
+        "column spacing, column diameter",
+        "I would compare column spacing and column diameter to identify the frame type.",
+        "我会比较柱距和柱径来判断构架类型。",
+        5,
+        "Q29"
+      ],
+      [
+        "结构鉴定、改变用途",
+        "structural assessment, change of use",
+        "A change of use may call for a new structural assessment.",
+        "改变用途可能需要重新开展结构鉴定。",
+        6,
+        "Q30"
+      ],
+      [
+        "局部置换、裂缝填补",
+        "local replacement, crack filling",
+        "Local replacement removes decayed timber. Crack filling alone may leave a beam too weak.",
+        "局部置换去除腐朽木材，单靠填缝可能仍无法满足梁的强度要求。",
+        6,
+        "Q31"
+      ],
+      [
+        "劈裂、干缩裂缝",
+        "splitting, shrinkage cracks",
+        "I would check whether the splitting affects the joint and whether the shrinkage cracks are growing.",
+        "我会检查劈裂是否影响节点，以及干缩裂缝是否在发展。",
+        6,
+        "Q33"
+      ],
+      [
+        "缠绕约束",
+        "confinement by wrapping",
+        "Confinement by wrapping can limit lateral expansion of a timber column under compression.",
+        "缠绕约束可限制木柱受压时的横向膨胀。",
+        6,
+        "Q32"
+      ],
+      [
+        "植入胶合杆、后张预应力",
+        "glued-in rods, post-tensioning",
+        "Glued-in rods can connect timber members. Post-tensioning can help a joint re-centre.",
+        "植入胶合杆可以连接木构件，后张预应力有助于节点复位。",
+        6,
+        "Q32"
+      ],
+      [
+        "阻力微钻、钻进阻力",
+        "resistance drilling, drilling resistance",
+        "During resistance drilling, a sudden drop in resistance may indicate a void.",
+        "阻力微钻检测时，钻进阻力下降可能提示内部空洞。",
+        6,
+        "Q34"
+      ],
+      [
+        "两两比较、权重",
+        "pairwise comparison, weight",
+        "Pairwise comparisons help us assign a weight to each factor.",
+        "两两比较有助于给每项因素赋予权重。",
+        6,
+        "Q35"
+      ],
+      [
+        "拆解重组、整体移位",
+        "dismantling and reassembly, moving a building intact",
+        "Moving a building intact preserves connections that dismantling and reassembly would disturb.",
+        "整体移位能保留拆解重组时会被拆动的连接。",
+        7,
+        "Q36"
+      ],
+      [
+        "地基承载力",
+        "bearing capacity of the ground",
+        "I would check the bearing capacity of the ground along the entire route.",
+        "我会检查整条移位路线沿线的地基承载力。",
+        7,
+        "Q38"
+      ],
+      [
+        "永久构件、临时支承",
+        "permanent members, temporary supports",
+        "Permanent members and temporary supports may face different load combinations.",
+        "永久构件和临时支承所受的荷载组合可能不同。",
+        7,
+        "Q40"
+      ],
+      [
+        "滚动阻力、滑动摩擦",
+        "rolling resistance, sliding friction",
+        "I would compare rolling resistance with sliding friction when choosing a system.",
+        "选择行走系统时，我会比较滚动阻力与滑动摩擦。",
+        7,
+        "Q41"
+      ],
+      [
+        "托换平台、轨道",
+        "transfer platform, tracks",
+        "The transfer platform carries the wall loads to the rollers and tracks.",
+        "托换平台把墙体荷载传给滚轴和轨道。",
+        7,
+        "Q42"
+      ],
+      [
+        "顶推、牵拉",
+        "pushing, pulling",
+        "The reaction frame sits behind the building for pushing and ahead of it for pulling.",
+        "顶推时反力架在建筑后方，牵拉时则在前方。",
+        7,
+        "Q41"
+      ],
+      [
+        "试移、落位",
+        "trial move, final positioning",
+        "I would check the monitoring data after the trial move and again after final positioning.",
+        "我会在试移后检查监测数据，并在落位后再次检查。",
+        7,
+        "Q43"
+      ],
+      [
+        "城市更新、拆除重建",
+        "urban renewal, demolition and reconstruction",
+        "One approach to urban renewal is demolition and reconstruction.",
+        "拆除重建是城市更新的一种模式。",
+        8,
+        "Q45"
+      ],
+      [
+        "保留、改造、拆除",
+        "retention, renovation, demolition",
+        "I would consider retention and renovation before resorting to demolition.",
+        "我会优先考虑保留和改造，最后才考虑拆除。",
+        8,
+        "Q46"
+      ],
+      [
+        "全生命周期碳排放",
+        "whole-life carbon emissions",
+        "I would compare the whole-life carbon emissions of renovation and rebuilding.",
+        "我会比较改造与重建的全生命周期碳排放。",
+        8,
+        "Q46"
+      ],
+      [
+        "可持续发展、低碳发展",
+        "sustainable development, low-carbon development",
+        "Low-carbon development is one aspect of sustainable development.",
+        "低碳发展是可持续发展的一个方面。",
+        8,
+        "Q47"
+      ],
+      [
+        "数字化转型",
+        "digital transformation",
+        "Digital transformation can link survey records to maintenance decisions.",
+        "数字化转型能把测绘记录与维护决策联系起来。",
+        8,
+        "Q47"
+      ],
+      [
+        "历史延续、城市功能",
+        "historical continuity, urban functions",
+        "Renewal can preserve historical continuity while improving urban functions.",
+        "更新能在延续历史文脉的同时改善城市功能。",
+        8,
+        "Q48"
+      ],
+      [
+        "资源效率、产业升级",
+        "resource efficiency, industrial upgrading",
+        "Resource efficiency and industrial upgrading are two possible project goals.",
+        "资源效率和产业升级是项目可能追求的两个目标。",
+        8,
+        "Q48"
+      ],
+      [
+        "竣工图、现场实测",
+        "as-built drawings, site measurements",
+        "I would compare the as-built drawings with current site measurements.",
+        "我会将竣工图与现状实测数据进行比较。",
+        9,
+        "Q50"
+      ],
+      [
+        "激光扫描、几何测绘",
+        "laser scanning, geometric survey",
+        "Laser scanning provides detailed surface data for a geometric survey.",
+        "激光扫描为几何测绘提供详细的表面数据。",
+        9,
+        "Q51"
+      ],
+      [
+        "红外热像、温差",
+        "infrared thermography, temperature difference",
+        "Infrared thermography reveals temperature differences that may indicate detachment.",
+        "红外热像显示的温差可能提示饰面脱层。",
+        9,
+        "Q51"
+      ],
+      [
+        "图像识别、裂缝检测",
+        "image recognition, crack detection",
+        "Image recognition can speed up crack detection across a large façade.",
+        "图像识别能加快大面积外立面的裂缝检测。",
+        9,
+        "Q51"
+      ],
+      [
+        "数值模拟、碰撞检查",
+        "numerical simulation, clash detection",
+        "Numerical simulation predicts structural response. Clash detection flags conflicting design details.",
+        "数值模拟预测结构响应，碰撞检查识别设计细节之间的冲突。",
+        9,
+        "Q51"
+      ],
+      [
+        "结构健康监测、基准值",
+        "structural health monitoring, baseline",
+        "For structural health monitoring, I would compare current readings with a baseline.",
+        "进行结构健康监测时，我会将当前读数与基准值比较。",
+        9,
+        "Q54"
+      ],
+      [
+        "多源数据融合、损伤预测",
+        "data fusion, damage prediction",
+        "Data fusion combines records from several sources to support damage prediction.",
+        "多源数据融合汇集不同来源的记录，支持损伤预测。",
+        9,
+        "Q54"
+      ],
+      [
+        "预防性保护",
+        "preventive conservation",
+        "Preventive conservation starts with controlling the source of damage.",
+        "预防性保护从控制损伤源开始。",
+        10,
+        "Q55"
+      ],
+      [
+        "修复施工方案、许可",
+        "repair method statement, permission",
+        "I would prepare a repair method statement and check whether permission is required.",
+        "我会编制修复施工方案，并确认是否需要许可。",
+        10,
+        "Q56"
+      ],
+      [
+        "结构性干预、非结构性干预",
+        "structural intervention, non-structural intervention",
+        "Stabilising a supporting wall is a structural intervention. Gentle cleaning is non-structural.",
+        "稳定支承墙属于结构性干预，温和清洗属于非结构性干预。",
+        10,
+        "Q57"
+      ],
+      [
+        "初凝、表层浆体",
+        "initial set, surface paste",
+        "The surface paste is washed away before the initial set to expose the aggregate.",
+        "初凝前洗去表层浆体，使骨料外露。",
+        10,
+        "Q58"
+      ],
+      [
+        "原址保护、局部修补",
+        "conservation in situ, local patching",
+        "Local patching can support conservation in situ by retaining the original finish.",
+        "局部修补能保留原有饰面，有助于原址保护。",
+        10,
+        "Q59"
       ]
     ],
     [
       [
         "RC / URM",
         "reinforced concrete / unreinforced masonry",
-        "第一次说全称，之后可读字母。"
+        "第一次说全称，之后可读字母。",
+        "",
+        0,
+        "Q09"
       ],
       [
         "FRP",
         "fibre-reinforced polymer",
-        "CFRP、GFRP、AFRP、BFRP 首字母分别指 carbon、glass、aramid、basalt。"
+        "CFRP、GFRP、AFRP、BFRP 首字母分别指 carbon、glass、aramid、basalt。",
+        "",
+        0,
+        "Q32"
       ],
       [
         "NDT / UPV",
         "non-destructive testing / ultrasonic pulse velocity",
-        "前者是类别，后者是方法。"
+        "前者是类别，后者是方法。",
+        "",
+        0,
+        "Q18"
       ],
       [
         "AHP / STS",
         "analytic hierarchy process / self-tapping screws",
-        "层次分析法、自攻螺钉。"
+        "层次分析法、自攻螺钉。",
+        "",
+        0,
+        "Q32"
       ],
       [
         "NHL / SPMT",
         "natural hydraulic lime / self-propelled modular transporter",
-        "天然水硬石灰、自行式模块运输车。"
+        "天然水硬石灰、自行式模块运输车。",
+        "",
+        0,
+        "Q41"
       ],
       [
         "masonry / mortar",
         "MAY-suhn-ree / MOR-ter",
-        "砌体和砂浆，重音都在前。"
+        "砌体和砂浆，重音都在前。",
+        "",
+        0,
+        "Q06"
       ],
       [
         "shear / seismic",
         "sheer / SIZE-mik",
-        "剪切、地震的。"
+        "剪切、地震的。",
+        "",
+        0,
+        "Q09"
       ],
       [
         "corrosion / deterioration",
         "kuh-ROH-zhuhn / dih-teer-ee-uh-RAY-shuhn",
-        "锈蚀、劣化。"
+        "锈蚀、劣化。",
+        "",
+        0,
+        "Q17"
+      ],
+      [
+        "ECC",
+        "engineered cementitious composite",
+        "工程水泥基复合材料。课件中用于砌体加固。",
+        "",
+        0,
+        "Q25"
+      ],
+      [
+        "CFRP",
+        "carbon fibre reinforced polymer",
+        "碳纤维增强复合材料。可用于钢构件抗疲劳加固。",
+        "",
+        0,
+        "Q25"
+      ],
+      [
+        "BIM",
+        "building information modelling",
+        "建筑信息模型。用于多专业协同和碰撞检查。",
+        "",
+        0,
+        "Q51"
+      ],
+      [
+        "UAV",
+        "unmanned aerial vehicle",
+        "无人机。可用于航拍测绘。",
+        "",
+        0,
+        "Q51"
+      ],
+      [
+        "SEM",
+        "scanning electron microscopy",
+        "扫描电子显微术。用于观察材料微观结构。",
+        "",
+        0,
+        "Q51"
+      ],
+      [
+        "FEA",
+        "finite element analysis",
+        "有限元分析。用于预测结构响应。",
+        "",
+        0,
+        "Q51"
+      ],
+      [
+        "IoT",
+        "Internet of Things",
+        "物联网。将传感器数据接入监测系统。",
+        "",
+        0,
+        "Q51"
+      ],
+      [
+        "AI",
+        "artificial intelligence",
+        "人工智能。可辅助识别裂缝。",
+        "",
+        0,
+        "Q51"
       ]
     ]
   ],

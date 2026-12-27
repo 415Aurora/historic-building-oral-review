@@ -266,3 +266,36 @@ table.pairs{table-layout:fixed;width:100%;min-width:0;margin:12px 0;overflow-wra
 .pairs th,.pairs td{padding:10px 8px;text-align:left;white-space:normal;vertical-align:top;border-bottom:1px solid var(--bd);font-size:15px;line-height:1.55}
 .pairs th{width:40%;background:var(--paper)}
 @media(max-width:600px){.shortcuts{display:grid;grid-template-columns:1fr 1fr}.shortcuts a{padding:6px}.concept h3{flex-basis:50%}.concept .row{flex-wrap:wrap}.pairs th,.pairs td{font-size:14px}}
+
+.word-picker{display:flex;gap:10px;margin:16px 0}
+.word-picker select{flex:1;min-width:0;text-overflow:ellipsis}
+.word-card{padding:20px 26px}
+.word-card .flash{overflow-wrap:anywhere;margin:8px auto 22px}
+.word-card .flash h2{margin:18px 0;max-width:100%;line-height:1.4}
+.word-card #reverse{max-width:100%;width:650px}
+.word-card .word-example{margin:16px auto 8px;padding:15px 18px;border-left:3px solid #b66848;border-radius:0 8px 8px 0;background:#f9f6f0;text-align:left}
+.word-example p{margin:0;line-height:1.55}
+.word-example p[lang=en]{font:19px/1.55 Georgia,serif}
+.word-example p+p{margin-top:6px;color:#515f66}
+.word-card .related-quiz{display:inline-flex;white-space:normal;text-align:left;color:var(--green);margin-top:4px}
+.word-index a{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid var(--bd);overflow-wrap:anywhere}
+.word-index a:last-child{border:none;padding-bottom:0}
+.word-index span[lang=en],.word-index .accent{font-size:17px}
+@media(max-width:740px){
+  .word-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .word-tabs>*{font-size:13px;padding:8px 0}
+  .word-picker{flex-direction:column;gap:7px;margin:10px 0}
+  .word-picker select{flex:none;width:100%}
+  .word-card{padding:12px}
+  .word-card .flash h2{font-size:21px;margin:12px 0}
+  .word-card .flash .en{font-size:20px}
+  .word-card .flash{margin:5px auto 15px}
+  .word-card .word-example{padding:10px 12px}
+  .word-example p[lang=en]{font-size:18px}
+  .word-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  .word-controls button{padding:8px 0;justify-content:center;font-size:13px}
+  .word-controls .icon{display:none}
+  .word-card .row:first-child small{display:none}
+  .word-card .row:first-child .tag{margin-right:auto}
+}
+@media(max-width:360px){.word-tabs>*{font-size:12px}.word-controls button{font-size:12px}}

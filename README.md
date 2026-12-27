@@ -14,6 +14,14 @@
 - 从 14 份课件精选 120 页，保留原 PDF 页码。中英对照为提炼后的复习笔记，点原图可放大核对。部分原图遮盖了联系方式和二维码。
 - 复习进度和收藏保存在当前设备的浏览器中。旧版记录按相应题目迁移，已删课件页的阅读位置会转到相关页。朗读依赖浏览器英语语音支持。
 
+## 词汇与表达
+
+- [100 组专业词汇](https://415aurora.github.io/historic-building-oral-review/#word/0-0) 按十章筛选。章节笔记中的「本章词汇」直接打开对应词组。
+- [40 组常用表达](https://415aurora.github.io/historic-building-oral-review/#word/2-0) 覆盖开场、看图、解释机理、比较方案、说明局限和澄清追问。时间有限时可以先练 [10 句](https://415aurora.github.io/historic-building-oral-review/#word/2-11/quick)。
+- [16 组缩写与读音](https://415aurora.github.io/historic-building-oral-review/#word/1-0) 用于核对全称和易读错的词。
+
+先看中文提示，自己说一句英文。翻面后可分别听英文和完整例句，再进入对应的模拟口试题。点击「换方向」可从英文回忆中文。
+
 ## 文件
 
 - `index.html` 是网页入口。
