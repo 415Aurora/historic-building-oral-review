@@ -14,6 +14,10 @@
 - 从 14 份课件精选 120 页，保留原 PDF 页码。中英对照为提炼后的复习笔记，点原图可放大核对。部分原图遮盖了联系方式和二维码。
 - 复习进度和收藏保存在当前设备的浏览器中。旧版记录按相应题目迁移，已删课件页的阅读位置会转到相关页。朗读依赖浏览器英语语音支持。
 
+## 题下提示
+
+[模拟口试](https://415aurora.github.io/historic-building-oral-review/#quiz/all/Q15) 和 [重点复习](https://415aurora.github.io/historic-building-oral-review/#focus/A/Q15) 的每道题下方都有 2–4 个中英关键词和一句常用表达。点词或句子可朗读英文，展开追问可查看相应的回应。练习脱稿时点「收起」，换题后沿用同一设置。
+
 ## 词汇与表达
 
 - [100 组专业词汇](https://415aurora.github.io/historic-building-oral-review/#word/0-0) 按十章筛选。章节笔记中的「本章词汇」直接打开对应词组。

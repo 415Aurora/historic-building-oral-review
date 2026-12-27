@@ -20,6 +20,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "四大保护原则",
         "zh": "最小干预，最大限度保留历史价值。新增部分应可辨认，尽可能可逆。",
         "en": "Minimise intervention and retain as much historical value as possible. Make new work distinguishable and reversible where possible."
+      },
+      "language": {
+        "terms": [
+          [
+            "minimum intervention",
+            "最小干预"
+          ],
+          [
+            "historic fabric",
+            "历史原物"
+          ],
+          [
+            "distinguishability",
+            "可识别性"
+          ],
+          [
+            "reversibility",
+            "可逆性"
+          ]
+        ],
+        "lead": [
+          "The key is to retain as much of the original fabric as possible.",
+          "关键是尽可能保留原有材料和构件。"
+        ],
+        "follow": [
+          "In the case of a window, I would first check which parts are sound.",
+          "以窗户为例，我会先检查哪些部分完好。"
+        ]
       }
     },
     {
@@ -45,6 +73,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "《威尼斯宪章》",
         "zh": "尊重原材、史料与有价值的历代叠加。补配协调可辨。考古遗址可用现存原件归安。",
         "en": "Respect original fabric, records and significant later layers. Make replacements harmonious but identifiable. At archaeological sites, anastylosis reassembles surviving pieces."
+      },
+      "language": {
+        "terms": [
+          [
+            "original fabric",
+            "原有实物"
+          ],
+          [
+            "authentic records",
+            "真实档案"
+          ],
+          [
+            "historic layers",
+            "历史分层"
+          ],
+          [
+            "anastylosis",
+            "原构件归安"
+          ]
+        ],
+        "lead": [
+          "The Charter asks us to respect contributions from different periods.",
+          "宪章要求我们尊重不同时期有价值的遗存。"
+        ],
+        "follow": [
+          "By anastylosis, I mean reassembling the surviving original pieces.",
+          "我说的原构件归安，是将留存的原构件重新组装。"
+        ]
       }
     },
     {
@@ -67,6 +123,30 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "新旧构件协同受力",
         "zh": "原构件可能已带载。先看初始应力、连接传力和变形协调，两者未必同时达到极限。",
         "en": "The original member may already carry load. Check how the connection transfers force and whether both parts can reach their limits together."
+      },
+      "language": {
+        "terms": [
+          [
+            "initial stress",
+            "已有应力"
+          ],
+          [
+            "load sharing",
+            "荷载分担"
+          ],
+          [
+            "peak capacity",
+            "峰值承载力"
+          ]
+        ],
+        "lead": [
+          "We cannot simply add the two peaks because they may occur at different stages.",
+          "不能直接把两个峰值相加，因为它们可能出现在不同阶段。"
+        ],
+        "follow": [
+          "In the limiting case, we could neglect its contribution.",
+          "在极限情况下，可以忽略它的贡献。"
+        ]
       }
     },
     {
@@ -89,6 +169,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "修复加固工作流程",
         "zh": "分析鉴定报告，现场核实，设计并实施修复或加固，最后评估效果。",
         "en": "I would review the assessment report, verify it on site, design and carry out the intervention, then check the result."
+      },
+      "language": {
+        "terms": [
+          [
+            "assessment report",
+            "鉴定报告"
+          ],
+          [
+            "on-site verification",
+            "现场核查"
+          ],
+          [
+            "carry out the work",
+            "实施工程"
+          ],
+          [
+            "evaluate performance",
+            "评估效果"
+          ]
+        ],
+        "lead": [
+          "I would start by reviewing the report and then verify the findings on site.",
+          "我会先审阅报告，再到现场核实结论。"
+        ],
+        "follow": [
+          "I need to check whether conditions have changed since the last survey.",
+          "我需要确认上次调查后情况是否发生了变化。"
+        ]
       }
     },
     {
@@ -113,6 +221,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "廊桥裂缝与加固建议",
         "zh": "先描述拱腹与墙体裂缝，再查墩台位移、冲刷和裂缝活动性。按病因提出有条件的修复方案。",
         "en": "I can see cracks in the arch and walls. I would check for movement and scour before deciding how to repair the masonry."
+      },
+      "language": {
+        "terms": [
+          [
+            "arch soffit",
+            "拱腹"
+          ],
+          [
+            "pier movement",
+            "桥墩位移"
+          ],
+          [
+            "scour",
+            "冲刷"
+          ],
+          [
+            "crack width",
+            "裂缝宽度"
+          ]
+        ],
+        "lead": [
+          "I can see cracks in the arch, but the cause still needs to be confirmed.",
+          "我能看到拱圈开裂，原因还有待核实。"
+        ],
+        "follow": [
+          "To test the scour hypothesis, I would compare riverbed surveys over time.",
+          "为验证冲刷假设，我会比较不同时期的河床测量结果。"
+        ]
       }
     },
     {
@@ -136,6 +272,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "砌体六类损伤",
         "zh": "受潮、霉菌、剥落、砂浆劣化、泛盐、开裂。水带盐迁移，蒸发后结晶。裂缝可能与收缩、温度、沉降或地震有关。",
         "en": "Look for dampness, mould, spalling, mortar deterioration, efflorescence and cracking. Salts crystallise as moisture evaporates."
+      },
+      "language": {
+        "terms": [
+          [
+            "dampness",
+            "受潮"
+          ],
+          [
+            "efflorescence",
+            "泛盐"
+          ],
+          [
+            "spalling",
+            "剥落"
+          ],
+          [
+            "mortar deterioration",
+            "砂浆劣化"
+          ]
+        ],
+        "lead": [
+          "White deposits may form as water evaporates and salts crystallise.",
+          "水分蒸发、盐分析晶时可能形成白色沉积物。"
+        ],
+        "follow": [
+          "Settlement is one possibility. I would also check the loading history.",
+          "沉降是一种可能，我还会核查以往的荷载情况。"
+        ]
       }
     },
     {
@@ -158,6 +322,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "室内试验",
         "zh": "抗压、抗剪、抗弯测相应性能。拟静力看循环受力，振动台看动力响应。",
         "en": "Compression, shear and bending tests measure resistance. Quasi-static cyclic tests show repeated-load behaviour, and shaking tables show dynamic response."
+      },
+      "language": {
+        "terms": [
+          [
+            "compression test",
+            "抗压试验"
+          ],
+          [
+            "shear test",
+            "抗剪试验"
+          ],
+          [
+            "quasi-static cyclic test",
+            "拟静力循环试验"
+          ],
+          [
+            "shaking-table test",
+            "振动台试验"
+          ]
+        ],
+        "lead": [
+          "I would group the tests by what they measure.",
+          "我会按测量目的对试验分类。"
+        ],
+        "follow": [
+          "A shaking table can reproduce ground motion.",
+          "振动台可以模拟地面运动。"
+        ]
       }
     },
     {
@@ -200,7 +392,35 @@ const { Q, P, N, notes, vocab, more } = {
           "对角斜压 · 砌体受剪",
           "Diagonal compression estimates shear resistance. The result depends on panel boundaries."
         ]
-      ]
+      ],
+      "language": {
+        "terms": [
+          [
+            "rebound test",
+            "回弹法"
+          ],
+          [
+            "penetration depth",
+            "贯入深度"
+          ],
+          [
+            "flat-jack test",
+            "扁千斤顶试验"
+          ],
+          [
+            "diagonal compression",
+            "对角斜压"
+          ]
+        ],
+        "lead": [
+          "My choice depends on which property I need to measure.",
+          "选哪种方法取决于我要测什么性能。"
+        ],
+        "follow": [
+          "A rebound reading is indirect, so local calibration is essential.",
+          "回弹读数属于间接测量，所以需要针对当地材料进行校准。"
+        ]
+      }
     },
     {
       "num": "Q09",
@@ -223,6 +443,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "面内剪切与面外弯曲",
         "zh": "沿墙面作用易发生面内剪切，出现斜裂缝或阶梯裂缝。垂直墙面作用引起面外弯曲，约束弱时墙可能倒出。",
         "en": "Shaking parallel to the wall can cause in-plane shear cracks. Perpendicular shaking bends the wall out of plane and may overturn it."
+      },
+      "language": {
+        "terms": [
+          [
+            "parallel to",
+            "平行于"
+          ],
+          [
+            "perpendicular to",
+            "垂直于"
+          ],
+          [
+            "in-plane shear",
+            "面内剪切"
+          ],
+          [
+            "out-of-plane bending",
+            "面外弯曲"
+          ]
+        ],
+        "lead": [
+          "When shaking acts parallel to the wall, shear cracks may develop.",
+          "当振动方向平行于墙面时，可能出现剪切裂缝。"
+        ],
+        "follow": [
+          "The same ground motion acts differently on walls with different orientations.",
+          "同一地震动对不同朝向的墙作用不同。"
+        ]
       }
     },
     {
@@ -246,6 +494,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "清洗、脱盐与裂缝修复",
         "zh": "先控湿，小样比较水洗、化学与磨蚀清洗，敷贴脱盐。先查裂缝是否活动，再考虑填补、灌浆、外贴网或局部置换。",
         "en": "Control the moisture source and test cleaning locally. A poultice can draw out salts. Check crack movement before choosing filling, grouting, mesh or local replacement."
+      },
+      "language": {
+        "terms": [
+          [
+            "moisture source",
+            "水分来源"
+          ],
+          [
+            "poultice",
+            "敷贴材料"
+          ],
+          [
+            "grouting",
+            "灌浆"
+          ],
+          [
+            "local replacement",
+            "局部置换"
+          ]
+        ],
+        "lead": [
+          "Before treating the surface, I would trace the source of moisture.",
+          "处理表面之前，我会先查清水分来源。"
+        ],
+        "follow": [
+          "The deposits may return if water keeps carrying salts to the surface.",
+          "如果水持续将盐分带到表面，泛盐就可能复发。"
+        ]
       }
     },
     {
@@ -272,6 +548,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "砌体加固方法怎么选",
         "zh": "混凝土面层改善受压和受剪，钢筋网砂浆面层改善抗剪。FRP 可抗剪或抗弯，注意脱粘。角钢补洞口，构造柱、圈梁和拉杆加强整体性。",
         "en": "I would match overlays or FRP to wall demand, frame new openings with steel and use ties or ring beams to connect the building."
+      },
+      "language": {
+        "terms": [
+          [
+            "failure mode",
+            "破坏模式"
+          ],
+          [
+            "reinforced overlay",
+            "配筋面层"
+          ],
+          [
+            "anchorage",
+            "锚固"
+          ],
+          [
+            "debonding",
+            "脱黏"
+          ]
+        ],
+        "lead": [
+          "I would match the strengthening method to the likely failure mode.",
+          "我会根据可能的破坏模式选择加固方法。"
+        ],
+        "follow": [
+          "A weak substrate can limit how much force the fibres carry.",
+          "基材薄弱会限制纤维所能承担的力。"
+        ]
       }
     },
     {
@@ -300,6 +604,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "西南一楼现场识图",
         "zh": "辨认洞口角钢、独立墙约束、网筋砂浆、转角构造柱、木楼盖拉索、叠合楼板与基础加宽。每张照片讲出传力或约束变化。",
         "en": "Angles redirect forces around openings. A reinforced mortar overlay improves wall shear resistance, while ties and corner columns help the building act together."
+      },
+      "language": {
+        "terms": [
+          [
+            "steel angle",
+            "角钢"
+          ],
+          [
+            "opening",
+            "洞口"
+          ],
+          [
+            "mortar overlay",
+            "砂浆面层"
+          ],
+          [
+            "tie column",
+            "构造柱"
+          ]
+        ],
+        "lead": [
+          "The steel angles redirect forces around the opening.",
+          "角钢使荷载沿洞口周边传递。"
+        ],
+        "follow": [
+          "Changing the floor changes both mass and stiffness.",
+          "更换楼盖会同时改变质量和刚度。"
+        ]
       }
     },
     {
@@ -323,6 +655,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "灰缝弯拉原位试验",
         "zh": "先确定受拉方向和试验边界。扳手法记录破坏荷载与力臂，结合有效截面推算强度。",
         "en": "I would use the failure moment from a bond wrench and the effective section to estimate flexural tensile strength normal to the bed joints."
+      },
+      "language": {
+        "terms": [
+          [
+            "bed joint",
+            "水平灰缝"
+          ],
+          [
+            "flexural tensile strength",
+            "弯拉强度"
+          ],
+          [
+            "bond wrench",
+            "扳手法试验装置"
+          ],
+          [
+            "lever arm",
+            "力臂"
+          ]
+        ],
+        "lead": [
+          "I would use the failure load and the lever arm to calculate the moment.",
+          "我会用破坏荷载和力臂计算破坏弯矩。"
+        ],
+        "follow": [
+          "If access is limited, I would consider a self-balancing test.",
+          "若操作空间受限，我会考虑自平衡试验。"
+        ]
       }
     },
     {
@@ -347,6 +707,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "纵横墙连接",
         "zh": "检查转角咬槎和开裂。用拉结件或圈梁与构造柱连接两墙，核实锚固部位。",
         "en": "I would check the corner bond and anchor ties into sound masonry so that the two walls can act together."
+      },
+      "language": {
+        "terms": [
+          [
+            "longitudinal wall",
+            "纵墙"
+          ],
+          [
+            "transverse wall",
+            "横墙"
+          ],
+          [
+            "corner bond",
+            "转角咬槎"
+          ],
+          [
+            "ring beam",
+            "圈梁"
+          ]
+        ],
+        "lead": [
+          "The aim is to make the two walls act together.",
+          "目的是使两面墙共同受力。"
+        ],
+        "follow": [
+          "A good example is the added tie column at the corner.",
+          "一个典型例子是转角处增设的构造柱。"
+        ]
       }
     },
     {
@@ -371,6 +759,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "楼板与支承墙连接",
         "zh": "竖向查支承长度，水平查楼盖传力、锚固及滑移。可靠拉结有助于防止墙面外倒塌。",
         "en": "I would check bearing length and anchorage. The floor must transfer horizontal forces and restrain the wall against out-of-plane movement."
+      },
+      "language": {
+        "terms": [
+          [
+            "bearing length",
+            "支承长度"
+          ],
+          [
+            "anchorage",
+            "锚固"
+          ],
+          [
+            "diaphragm action",
+            "楼盖水平传力作用"
+          ],
+          [
+            "sliding",
+            "滑移"
+          ]
+        ],
+        "lead": [
+          "I would check both vertical support and horizontal load transfer.",
+          "我会同时核查竖向支承和水平传力。"
+        ],
+        "follow": [
+          "Even strong anchors need a continuous load path through the floor.",
+          "即使锚固很牢，楼盖内也需要连续的传力路径。"
+        ]
       }
     },
     {
@@ -393,6 +809,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "混凝土耐久性",
         "zh": "看材料、构造细节和使用环境。记住碳化、氯盐锈蚀、碱骨料反应、冻融和硫酸盐侵蚀。",
         "en": "Durability depends on materials, detailing and exposure. Risks include carbonation, chloride-induced corrosion, alkali–aggregate reaction, freeze–thaw damage and sulphate attack."
+      },
+      "language": {
+        "terms": [
+          [
+            "exposure conditions",
+            "暴露环境"
+          ],
+          [
+            "detailing",
+            "构造细节"
+          ],
+          [
+            "freeze–thaw damage",
+            "冻融损伤"
+          ],
+          [
+            "sulphate attack",
+            "硫酸盐侵蚀"
+          ]
+        ],
+        "lead": [
+          "Durability depends on the material, the detailing and the environment.",
+          "耐久性取决于材料、构造细节和环境。"
+        ],
+        "follow": [
+          "For example, inadequate cover leaves the steel more exposed.",
+          "例如，保护层不足会使钢筋更容易受到外界侵蚀。"
+        ]
       }
     },
     {
@@ -415,6 +859,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "碳化、氯盐与钢筋锈蚀",
         "zh": "混凝土高碱环境使钢筋钝化。碳化降低 pH，氯盐局部破坏钝化膜。锈胀使保护层开裂剥落，黏结和钢筋截面受损。",
         "en": "Carbonation lowers the pH, while chlorides can break down the passive film locally. Expanding rust can crack and detach the cover."
+      },
+      "language": {
+        "terms": [
+          [
+            "carbonation",
+            "碳化"
+          ],
+          [
+            "chloride ingress",
+            "氯盐侵入"
+          ],
+          [
+            "passive film",
+            "钝化膜"
+          ],
+          [
+            "rust expansion",
+            "锈胀"
+          ]
+        ],
+        "lead": [
+          "Carbonation lowers the pH, whereas chlorides can damage the passive film locally.",
+          "碳化会降低 pH 值，氯盐则可能局部破坏钝化膜。"
+        ],
+        "follow": [
+          "I would compare the carbonation depth with the depth of the steel.",
+          "我会比较碳化深度和钢筋埋深。"
+        ]
       }
     },
     {
@@ -439,6 +911,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "混凝土调查与检测",
         "zh": "目视测绘，回弹、超声与钢筋扫描用于筛查，钻芯或取样核实。荷载试验回答特定性能问题，长期监测看变化。",
         "en": "I would map defects, screen the concrete with non-destructive tests and verify findings with samples. Monitoring shows whether movement continues."
+      },
+      "language": {
+        "terms": [
+          [
+            "visual inspection",
+            "目视检查"
+          ],
+          [
+            "non-destructive testing",
+            "无损检测"
+          ],
+          [
+            "core sampling",
+            "钻芯取样"
+          ],
+          [
+            "long-term monitoring",
+            "长期监测"
+          ]
+        ],
+        "lead": [
+          "I would use non-destructive tests to identify where to take samples.",
+          "我会先用无损检测确定取样位置。"
+        ],
+        "follow": [
+          "Sound areas give us a reference for comparison.",
+          "完好区域可以提供对照基准。"
+        ]
       }
     },
     {
@@ -463,6 +963,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "以病因为导向的修复",
         "zh": "先阻断进水或盐分来源，再清除疏松、受污染混凝土，评估并处理钢筋，最后用相容材料恢复保护层。",
         "en": "Control the source, remove unsound concrete, assess and treat the steel, then restore the cover with a compatible material."
+      },
+      "language": {
+        "terms": [
+          [
+            "unsound concrete",
+            "疏松混凝土"
+          ],
+          [
+            "reinforcement",
+            "钢筋"
+          ],
+          [
+            "repair mortar",
+            "修补砂浆"
+          ],
+          [
+            "restore the cover",
+            "恢复保护层"
+          ]
+        ],
+        "lead": [
+          "My first priority would be to stop water reaching the steel.",
+          "我会优先阻止水分到达钢筋表面。"
+        ],
+        "follow": [
+          "The patch may fail again if the source of corrosion remains.",
+          "如果腐蚀源仍在，修补区域可能再次损坏。"
+        ]
       }
     },
     {
@@ -486,6 +1014,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "混凝土裂缝处理",
         "zh": "分别判断裂缝是否活动、是否影响受力。稳定细裂缝可考虑封闭，活动裂缝先查原因，结构性裂缝还需评估承载力。",
         "en": "I would check movement and structural significance separately. A dormant surface crack may need sealing. A structural crack calls for assessment before injection or strengthening."
+      },
+      "language": {
+        "terms": [
+          [
+            "active crack",
+            "活动裂缝"
+          ],
+          [
+            "dormant crack",
+            "稳定裂缝"
+          ],
+          [
+            "sealing",
+            "封缝"
+          ],
+          [
+            "injection",
+            "压注修补"
+          ]
+        ],
+        "lead": [
+          "I would first ask whether the crack is still moving.",
+          "我会先判断裂缝是否仍在发展。"
+        ],
+        "follow": [
+          "Width alone cannot tell us how the crack affects load transfer.",
+          "仅凭宽度无法判断裂缝对传力的影响。"
+        ]
       }
     },
     {
@@ -509,6 +1065,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "钢铁腐蚀机理",
         "zh": "理解电化学腐蚀、异种金属接触引起的电偶腐蚀、积水处的缝隙腐蚀和铸铁石墨化腐蚀。",
         "en": "Moisture supports electrochemical corrosion. Dissimilar metals can form a galvanic couple, and crevices can trap water. Graphitic corrosion can leave cast iron looking intact."
+      },
+      "language": {
+        "terms": [
+          [
+            "electrochemical corrosion",
+            "电化学腐蚀"
+          ],
+          [
+            "galvanic corrosion",
+            "电偶腐蚀"
+          ],
+          [
+            "crevice corrosion",
+            "缝隙腐蚀"
+          ],
+          [
+            "graphitic corrosion",
+            "石墨化腐蚀"
+          ]
+        ],
+        "lead": [
+          "I would look for moisture, trapped water and contact between dissimilar metals.",
+          "我会留意潮气、积水和异种金属接触。"
+        ],
+        "follow": [
+          "The shape may remain even after much of the metal has been lost.",
+          "即使金属已大量流失，外形仍可能保持。"
+        ]
       }
     },
     {
@@ -532,6 +1116,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "钢材表面处理与涂层",
         "zh": "先处理水源，检查旧漆、清除污染和松锈。底漆附着，中间层阻隔，面漆耐候并决定外观。",
         "en": "Prepare the surface first. The primer adheres to the metal, intermediate coats build a barrier, and the topcoat provides weather resistance and colour."
+      },
+      "language": {
+        "terms": [
+          [
+            "surface preparation",
+            "表面处理"
+          ],
+          [
+            "primer",
+            "底漆"
+          ],
+          [
+            "intermediate coat",
+            "中间漆"
+          ],
+          [
+            "topcoat",
+            "面漆"
+          ]
+        ],
+        "lead": [
+          "Each layer has a different role, starting with adhesion to the steel.",
+          "每层涂料各有作用，第一层要牢固附着在钢材上。"
+        ],
+        "follow": [
+          "I would also check compatibility with the existing paint.",
+          "我还会检查与原有涂层的相容性。"
+        ]
       }
     },
     {
@@ -554,6 +1166,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "历史建筑五大常见问题",
         "zh": "原始设计与施工局限、缺少抗震设计、材料低强、长期劣化和多次修缮都可能影响性能。",
         "en": "I would consider original design and workmanship, limited seismic provision, low material strength, deterioration and previous interventions."
+      },
+      "language": {
+        "terms": [
+          [
+            "workmanship",
+            "施工质量"
+          ],
+          [
+            "seismic provisions",
+            "抗震设防"
+          ],
+          [
+            "material deterioration",
+            "材料劣化"
+          ],
+          [
+            "previous repairs",
+            "历次修缮"
+          ]
+        ],
+        "lead": [
+          "I would consider both the original construction and later changes.",
+          "我会兼顾最初的建造情况和后续改动。"
+        ],
+        "follow": [
+          "Earlier repairs may have changed the load path.",
+          "早期修缮可能改变了传力路径。"
+        ]
       }
     },
     {
@@ -576,6 +1216,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "三个研究层级与可恢复式加固",
         "zh": "材料层看相容和黏结，构件层看承载与变形，整体层看传力与抗侧表现。低强受损构件强调可恢复式加固。",
         "en": "I would assess materials, individual members and the whole structure. For weak, damaged members, I would consider recoverable retrofitting."
+      },
+      "language": {
+        "terms": [
+          [
+            "material level",
+            "材料层面"
+          ],
+          [
+            "member level",
+            "构件层面"
+          ],
+          [
+            "structural system",
+            "整体结构体系"
+          ],
+          [
+            "recoverable retrofitting",
+            "可恢复式加固"
+          ]
+        ],
+        "lead": [
+          "I would assess the retrofit at three levels.",
+          "我会从三个层面评估加固方案。"
+        ],
+        "follow": [
+          "A material test alone cannot predict how the building will respond.",
+          "仅靠材料试验无法预测整栋建筑的反应。"
+        ]
       }
     },
     {
@@ -616,7 +1284,35 @@ const { Q, P, N, notes, vocab, more } = {
           "钢构件 · CFRP 抗疲劳",
           "Use carbon fibre reinforced polymer to improve fatigue performance."
         ]
-      ]
+      ],
+      "language": {
+        "terms": [
+          [
+            "FRP wrap",
+            "纤维复合材料包裹"
+          ],
+          [
+            "reinforced mortar",
+            "配筋砂浆"
+          ],
+          [
+            "bolted glulam joint",
+            "胶合木螺栓节点"
+          ],
+          [
+            "fatigue performance",
+            "疲劳性能"
+          ]
+        ],
+        "lead": [
+          "For each member, I would first identify the weakness to address.",
+          "针对每类构件，我会先找出要解决的薄弱环节。"
+        ],
+        "follow": [
+          "The steel example deals with fatigue under repeated loading.",
+          "钢构件的例子针对反复荷载下的疲劳问题。"
+        ]
+      }
     },
     {
       "num": "Q26",
@@ -638,6 +1334,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "修补材料的相容性",
         "zh": "力学看强度和刚度，物理看孔隙和吸水，化学看成分和潜在反应。",
         "en": "Check mechanical, physical and chemical compatibility by comparing stiffness, water absorption and composition with the original material."
+      },
+      "language": {
+        "terms": [
+          [
+            "stiffness",
+            "刚度"
+          ],
+          [
+            "porosity",
+            "孔隙率"
+          ],
+          [
+            "water absorption",
+            "吸水性"
+          ],
+          [
+            "chemical compatibility",
+            "化学相容性"
+          ]
+        ],
+        "lead": [
+          "I would compare the repair material with the original in three respects.",
+          "我会从三个方面比较修补材料与原材料。"
+        ],
+        "follow": [
+          "An overly stiff patch can concentrate stress in the weaker material.",
+          "过硬的修补层会使应力集中在较弱的材料中。"
+        ]
       }
     },
     {
@@ -662,6 +1386,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "传统木结构三大抗震机理",
         "zh": "浮搁柱脚可摇摆滑移，斗拱接触面摩擦耗能，填充墙提供抗侧和抗扭能力。",
         "en": "Column bases can rock and slide. Friction in dou-gong brackets dissipates energy. Infill panels add lateral and torsional resistance."
+      },
+      "language": {
+        "terms": [
+          [
+            "rocking",
+            "摇摆"
+          ],
+          [
+            "dougong bracket set",
+            "斗拱"
+          ],
+          [
+            "frictional energy dissipation",
+            "摩擦耗能"
+          ],
+          [
+            "infill wall",
+            "填充墙"
+          ]
+        ],
+        "lead": [
+          "Sliding between timber elements helps dissipate energy.",
+          "木构件之间的滑移有助于耗能。"
+        ],
+        "follow": [
+          "Friction depends partly on how firmly the surfaces are pressed together.",
+          "摩擦力部分取决于接触面被压紧的程度。"
+        ]
       }
     },
     {
@@ -684,6 +1436,26 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "应县木塔的两大风险",
         "zh": "整体倾斜、扭转变形。",
         "en": "The main risks are overall inclination and torsional deformation."
+      },
+      "language": {
+        "terms": [
+          [
+            "overall tilt",
+            "整体倾斜"
+          ],
+          [
+            "torsional deformation",
+            "扭转变形"
+          ]
+        ],
+        "lead": [
+          "The two main concerns are tilt and twisting.",
+          "主要担心的是倾斜和扭转。"
+        ],
+        "follow": [
+          "The technical term for twisting is torsional deformation.",
+          "扭转的专业说法是扭转变形。"
+        ]
       }
     },
     {
@@ -707,6 +1479,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "抬梁式与穿斗式识图",
         "zh": "抬梁式柱粗、间距大，常见于宫殿庙宇。穿斗式柱细密，穿枋串联，常见于民居。",
         "en": "Tai-liang frames use substantial columns at wide intervals. Chuan-dou frames have closely spaced slender columns connected by horizontal ties."
+      },
+      "language": {
+        "terms": [
+          [
+            "Tai-liang frame",
+            "抬梁式构架"
+          ],
+          [
+            "Chuan-dou frame",
+            "穿斗式构架"
+          ],
+          [
+            "column spacing",
+            "柱距"
+          ],
+          [
+            "column diameter",
+            "柱径"
+          ]
+        ],
+        "lead": [
+          "I would compare the size and spacing of the columns.",
+          "我会比较柱径和柱距。"
+        ],
+        "follow": [
+          "Wider spacing leaves more room for an open hall.",
+          "较大的柱距能为开敞大厅留出更多空间。"
+        ]
       }
     },
     {
@@ -729,6 +1529,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "何时开展木结构鉴定",
         "zh": "明显倾斜开裂、构件劣化、邻近施工、改扩建或用途变化、遗产保护、超期服役、灾后。",
         "en": "Triggers include visible distress, decay, nearby construction, changes in use, conservation work, extended service life and damage after a disaster."
+      },
+      "language": {
+        "terms": [
+          [
+            "structural assessment",
+            "结构鉴定"
+          ],
+          [
+            "change of use",
+            "用途改变"
+          ],
+          [
+            "service life",
+            "使用年限"
+          ],
+          [
+            "visible distress",
+            "可见损伤"
+          ]
+        ],
+        "lead": [
+          "I would reassess the building if its use or condition changed.",
+          "如果建筑用途或状况改变，我会重新开展鉴定。"
+        ],
+        "follow": [
+          "The new use may impose different loads on the structure.",
+          "新用途可能使结构承受不同的荷载。"
+        ]
       }
     },
     {
@@ -752,6 +1580,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "腐木置换与裂缝填补",
         "zh": "先查湿源与虫害，尽量保留健康木材。课件中的填缝主要改善外观，不能据此认定承载力恢复。",
         "en": "I would control moisture and pests before replacing decayed wood. Filling a split may improve appearance without restoring force transfer."
+      },
+      "language": {
+        "terms": [
+          [
+            "local replacement",
+            "局部置换"
+          ],
+          [
+            "decayed timber",
+            "腐朽木材"
+          ],
+          [
+            "crack filling",
+            "裂缝填补"
+          ],
+          [
+            "force transfer",
+            "传力"
+          ]
+        ],
+        "lead": [
+          "Filling a split may improve its appearance without restoring strength.",
+          "填缝可能改善外观，但未必能恢复强度。"
+        ],
+        "follow": [
+          "Before filling it, I would check whether the split is widening.",
+          "填补之前，我会检查裂缝是否在变宽。"
+        ]
       }
     },
     {
@@ -779,6 +1635,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "现代木结构加固与 STS、FRP 比较",
         "zh": "自攻螺钉跨缝传力并限制开裂，FRP 包裹约束受压木柱，须查脱粘。另记植入胶合杆、后张预应力、纳米防护。",
         "en": "Self-tapping screws bridge splits and transfer force through their threads. FRP wraps confine columns, but bond quality matters."
+      },
+      "language": {
+        "terms": [
+          [
+            "self-tapping screw",
+            "自攻螺钉"
+          ],
+          [
+            "bridge a split",
+            "跨缝连接"
+          ],
+          [
+            "confinement",
+            "约束作用"
+          ],
+          [
+            "bond quality",
+            "黏结质量"
+          ]
+        ],
+        "lead": [
+          "Screws bridge the split, whereas a wrap confines the column.",
+          "螺钉跨缝传力，包裹层则对柱子形成约束。"
+        ],
+        "follow": [
+          "Full recovery was observed only under specific test conditions.",
+          "完全恢复承载力只在特定试验条件下得到验证。"
+        ]
       }
     },
     {
@@ -804,6 +1688,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "木结构典型损伤",
         "zh": "真菌腐朽、虫蛀、劈裂与干缩裂缝、节点失效、挠度及倾斜。",
         "en": "I would look for fungal decay, insect attack, splits and checks, joint failure, excessive deflection and inclination."
+      },
+      "language": {
+        "terms": [
+          [
+            "fungal decay",
+            "真菌腐朽"
+          ],
+          [
+            "insect attack",
+            "虫蛀"
+          ],
+          [
+            "shrinkage crack",
+            "干缩裂缝"
+          ],
+          [
+            "excessive deflection",
+            "挠度过大"
+          ]
+        ],
+        "lead": [
+          "I would look for damage to both the timber and the joints.",
+          "我会同时检查木材本身和节点的损伤。"
+        ],
+        "follow": [
+          "I would pay particular attention to places where water collects.",
+          "我会特别留意容易积水的部位。"
+        ]
       }
     },
     {
@@ -826,6 +1738,30 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "阻力微钻检测",
         "zh": "微钻沿钻进路径记录阻力变化，辅助识别内部腐朽或空洞。",
         "en": "A resistograph records drilling resistance to help locate decay or voids in timber."
+      },
+      "language": {
+        "terms": [
+          [
+            "resistograph",
+            "阻力微钻仪"
+          ],
+          [
+            "drilling resistance",
+            "钻进阻力"
+          ],
+          [
+            "internal void",
+            "内部空洞"
+          ]
+        ],
+        "lead": [
+          "A drop in resistance may indicate decay or a void.",
+          "阻力下降可能提示腐朽或空洞。"
+        ],
+        "follow": [
+          "It measures resistance along the drill path.",
+          "它测量沿钻进路径的阻力。"
+        ]
       }
     },
     {
@@ -848,6 +1784,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "层次分析法 AHP",
         "zh": "对不同构件赋权，辅助评估整体结构可靠性等级。",
         "en": "The analytic hierarchy process weights individual members to help assess overall structural reliability."
+      },
+      "language": {
+        "terms": [
+          [
+            "analytic hierarchy process",
+            "层次分析法"
+          ],
+          [
+            "pairwise comparison",
+            "两两比较"
+          ],
+          [
+            "weight",
+            "权重"
+          ],
+          [
+            "structural reliability",
+            "结构可靠性"
+          ]
+        ],
+        "lead": [
+          "We use pairwise comparisons to assign weights to the factors.",
+          "我们通过两两比较给各因素赋权。"
+        ],
+        "follow": [
+          "Some members contribute more to overall reliability than others.",
+          "不同构件对整体可靠性的贡献有差别。"
+        ]
       }
     },
     {
@@ -870,6 +1834,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "拆解重组与整体移位",
         "zh": "拆解后异地重组，或保留原有连接整体平移、旋转。",
         "en": "A building can be dismantled and reassembled, or moved intact by translation, rotation or both."
+      },
+      "language": {
+        "terms": [
+          [
+            "dismantling and reassembly",
+            "拆解重组"
+          ],
+          [
+            "move intact",
+            "整体移位"
+          ],
+          [
+            "translation",
+            "平移"
+          ],
+          [
+            "rotation",
+            "旋转"
+          ]
+        ],
+        "lead": [
+          "One option is to dismantle it. The other is to move it intact.",
+          "一种方法是拆解，另一种是保持整体移动。"
+        ],
+        "follow": [
+          "This allows the original connections to remain in place.",
+          "这样可以保留原有连接。"
+        ]
       }
     },
     {
@@ -892,6 +1884,30 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "建筑移位动因",
         "zh": "城市更新、土地权属变化、原址危险时的遗产保护。",
         "en": "Possible reasons include urban renewal, a change in ownership and conservation when the original site is threatened."
+      },
+      "language": {
+        "terms": [
+          [
+            "urban renewal",
+            "城市更新"
+          ],
+          [
+            "change of ownership",
+            "权属变更"
+          ],
+          [
+            "heritage conservation",
+            "遗产保护"
+          ]
+        ],
+        "lead": [
+          "Relocation may be considered when the original site is under threat.",
+          "当原址受到威胁时，可以考虑移位。"
+        ],
+        "follow": [
+          "In that case, the aim is to protect the building itself.",
+          "在这种情况下，目的是保护建筑本体。"
+        ]
       }
     },
     {
@@ -915,6 +1931,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "移位前的勘察检测",
         "zh": "核对地勘、图纸和使用记录。查沉降、倾斜、裂缝、构件强度及沿途地基承载力。",
         "en": "I would review records, measure settlement and tilt, map cracks, assess the members and check ground conditions along the route."
+      },
+      "language": {
+        "terms": [
+          [
+            "differential settlement",
+            "差异沉降"
+          ],
+          [
+            "tilt",
+            "倾斜"
+          ],
+          [
+            "bearing capacity",
+            "地基承载力"
+          ],
+          [
+            "transport route",
+            "移位路线"
+          ]
+        ],
+        "lead": [
+          "I would assess both the building and the ground along the route.",
+          "我会同时评估建筑本体和移位沿线地基。"
+        ],
+        "follow": [
+          "Uneven movement can distort the structure and cause cracking.",
+          "不均匀位移会使结构变形并引起开裂。"
+        ]
       }
     },
     {
@@ -937,6 +1981,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "移位前的预加固",
         "zh": "混凝土可增大截面、施加预应力、粘钢或 CFRP。木构可夹固或局部托换。砌体可注浆或设钢框。",
         "en": "Options include section enlargement or bonded plates for concrete, clamps or local underpinning for timber, and grouting or steel frames for masonry."
+      },
+      "language": {
+        "terms": [
+          [
+            "section enlargement",
+            "增大截面"
+          ],
+          [
+            "bonded steel plates",
+            "粘贴钢板"
+          ],
+          [
+            "timber clamps",
+            "木构夹具"
+          ],
+          [
+            "grouting",
+            "灌浆"
+          ]
+        ],
+        "lead": [
+          "The method depends on the material and the weakness we need to address.",
+          "方法取决于构件材料和需要解决的薄弱环节。"
+        ],
+        "follow": [
+          "The shared aim is to maintain integrity as the supports change.",
+          "共同目标是在支承条件变化时维持整体性。"
+        ]
       }
     },
     {
@@ -960,6 +2032,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "永久与临时构件荷载",
         "zh": "考虑恒、活、风、地震和移动附加作用。课件只对移位期间工作的临时构件假设十年一遇风、忽略地震。",
         "en": "The lecture distinguishes permanent members from moving-only supports. Its temporary case assumes a ten-year return-period wind and neglects seismic action."
+      },
+      "language": {
+        "terms": [
+          [
+            "permanent member",
+            "永久构件"
+          ],
+          [
+            "temporary support",
+            "临时支承"
+          ],
+          [
+            "return period",
+            "重现期"
+          ],
+          [
+            "seismic action",
+            "地震作用"
+          ]
+        ],
+        "lead": [
+          "The lecture makes a separate assumption for the moving stage.",
+          "课件对移位阶段单独作了假设。"
+        ],
+        "follow": [
+          "Low speed alone cannot justify neglecting seismic action.",
+          "仅凭移动速度低，无法说明可以忽略地震作用。"
+        ]
       }
     },
     {
@@ -986,6 +2086,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "滚动、滑动和轮式运输",
         "zh": "滚轴阻力小，滑动平稳但摩擦大，轮式适合长距离。SPMT 可运重物。另区分顶推和牵拉。",
         "en": "Rollers reduce resistance, sliding gives smooth motion with more friction, and wheeled transport suits longer routes. The drive can push or pull."
+      },
+      "language": {
+        "terms": [
+          [
+            "rolling resistance",
+            "滚动阻力"
+          ],
+          [
+            "sliding friction",
+            "滑动摩擦"
+          ],
+          [
+            "wheeled transport",
+            "轮式运输"
+          ],
+          [
+            "reaction frame",
+            "反力架"
+          ]
+        ],
+        "lead": [
+          "Sliding gives smooth movement, but the trade-off is higher friction.",
+          "滑动方式移动平稳，代价是摩擦较大。"
+        ],
+        "follow": [
+          "SPMT stands for self-propelled modular transporter.",
+          "SPMT 是自行式模块运输车的缩写。"
+        ]
       }
     },
     {
@@ -1009,6 +2137,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "移位平台与传力路径",
         "zh": "与原墙柱可靠连接，传递竖向荷载和水平驱动力。平台强度和刚度要足够，以控制变形。",
         "en": "The platform must connect securely to the original walls and columns, transmit vertical and horizontal forces and limit distortion through adequate stiffness and strength."
+      },
+      "language": {
+        "terms": [
+          [
+            "transfer platform",
+            "托换平台"
+          ],
+          [
+            "load path",
+            "传力路径"
+          ],
+          [
+            "horizontal force",
+            "水平力"
+          ],
+          [
+            "stiffness",
+            "刚度"
+          ]
+        ],
+        "lead": [
+          "The platform must transfer the loads while limiting distortion.",
+          "平台必须在传递荷载的同时控制变形。"
+        ],
+        "follow": [
+          "The load passes from the walls through the platform to the rollers.",
+          "荷载从墙体经平台传到滚轴。"
+        ]
       }
     },
     {
@@ -1032,6 +2188,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "整体移位流程与监测",
         "zh": "勘察与预加固，施工平台轨道，安装液压系统，试移后正式移动，落位连接新基础，再拆临时设施。全程监测倾斜、差异沉降与裂缝扩展。",
         "en": "Inspect and strengthen the building, install the platform, tracks and hydraulic system, make a trial move, then relocate and connect it to the new foundation before removing temporary works. Monitor tilt, differential settlement and crack growth."
+      },
+      "language": {
+        "terms": [
+          [
+            "pre-strengthening",
+            "预加固"
+          ],
+          [
+            "hydraulic system",
+            "液压系统"
+          ],
+          [
+            "trial move",
+            "试移"
+          ],
+          [
+            "final positioning",
+            "落位"
+          ]
+        ],
+        "lead": [
+          "I would carry out a trial move before the main operation.",
+          "正式移位之前，我会先进行试移。"
+        ],
+        "follow": [
+          "I would track changes in tilt, settlement and crack width throughout the move.",
+          "我会在移位全程跟踪倾斜、沉降和裂缝宽度的变化。"
+        ]
       }
     },
     {
@@ -1054,6 +2238,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "移位相对重建的优势",
         "zh": "可能节省费用和工期，减少垃圾、扬尘与噪声。课件估算节约造价 30%–60%、时间 25%–30%，仅作参考。",
         "en": "Relocation can save time and cost while reducing construction waste, dust and noise."
+      },
+      "language": {
+        "terms": [
+          [
+            "relocation",
+            "移位"
+          ],
+          [
+            "rebuilding",
+            "重建"
+          ],
+          [
+            "construction waste",
+            "建筑垃圾"
+          ],
+          [
+            "time savings",
+            "工期节约"
+          ]
+        ],
+        "lead": [
+          "Compared with rebuilding, relocation can reduce waste and save time.",
+          "与重建相比，移位有可能减少垃圾并节省工期。"
+        ],
+        "follow": [
+          "The actual savings depend on the specific project.",
+          "实际节省多少取决于具体项目。"
+        ]
       }
     },
     {
@@ -1078,6 +2290,30 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "城市更新三种实施模式",
         "zh": "拆除重建重整用地，有机更新兼顾历史文化与空间品质，综合整治保留基本格局并完善设施。",
         "en": "Demolition and reconstruction reorganise a site. Organic renewal balances continuity and change. Comprehensive improvement upgrades services within the existing layout."
+      },
+      "language": {
+        "terms": [
+          [
+            "demolition and reconstruction",
+            "拆除重建"
+          ],
+          [
+            "organic renewal",
+            "有机更新"
+          ],
+          [
+            "comprehensive improvement",
+            "综合整治"
+          ]
+        ],
+        "lead": [
+          "The three approaches differ in how much of the existing fabric they retain.",
+          "三种方式的区别在于保留既有建筑和街区肌理的程度。"
+        ],
+        "follow": [
+          "I would adapt selected buildings while retaining the street’s character.",
+          "我会改造部分建筑，同时保留街道特色。"
+        ]
       }
     },
     {
@@ -1100,6 +2336,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "从拆建保到保改拆",
         "zh": "从优先拆建转向优先保留、改造，最后再考虑拆除。比较方案时看全生命周期碳排放。",
         "en": "The priority has shifted towards preserving and adapting buildings before considering demolition. Compare carbon emissions over the whole life cycle."
+      },
+      "language": {
+        "terms": [
+          [
+            "retention",
+            "保留"
+          ],
+          [
+            "renovation",
+            "改造"
+          ],
+          [
+            "demolition",
+            "拆除"
+          ],
+          [
+            "whole-life carbon emissions",
+            "全生命周期碳排放"
+          ]
+        ],
+        "lead": [
+          "The emphasis has shifted from demolition to retention and adaptation.",
+          "重点已从拆除转向保留与改造。"
+        ],
+        "follow": [
+          "We need to account for emissions at every stage of the building’s life.",
+          "我们需要考虑建筑生命周期各阶段的排放。"
+        ]
       }
     },
     {
@@ -1124,6 +2388,30 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "宏观三大需求",
         "zh": "可持续发展、绿色低碳、数字化转型。",
         "en": "The three priorities are sustainable development, green and low-carbon development, and digital transformation."
+      },
+      "language": {
+        "terms": [
+          [
+            "sustainable development",
+            "可持续发展"
+          ],
+          [
+            "low-carbon development",
+            "低碳发展"
+          ],
+          [
+            "digital transformation",
+            "数字化转型"
+          ]
+        ],
+        "lead": [
+          "I would group the main drivers into three broad categories.",
+          "我会把主要推动因素概括为三类。"
+        ],
+        "follow": [
+          "Digital records help us compare resource use over time.",
+          "数字档案有助于比较不同时期的资源使用情况。"
+        ]
       }
     },
     {
@@ -1146,6 +2434,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "项目六大需求",
         "zh": "历史文脉、结构安全、建筑品质、城市功能、资源效率、产业升级。",
         "en": "Projects address heritage continuity, safety, building quality, urban functions, resource efficiency and industrial upgrading."
+      },
+      "language": {
+        "terms": [
+          [
+            "heritage continuity",
+            "历史文脉延续"
+          ],
+          [
+            "urban functions",
+            "城市功能"
+          ],
+          [
+            "resource efficiency",
+            "资源效率"
+          ],
+          [
+            "industrial upgrading",
+            "产业升级"
+          ]
+        ],
+        "lead": [
+          "At project level, renewal can improve both safety and the use of resources.",
+          "在项目层面，更新可以提高安全性和资源利用效率。"
+        ],
+        "follow": [
+          "Two practical examples are safer structures and lower material consumption.",
+          "两个具体例子是结构更安全、材料消耗更低。"
+        ]
       }
     },
     {
@@ -1168,6 +2484,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "城市更新工作流程",
         "zh": "规划、检测鉴定、多专业设计、施工、运维，再根据反馈更新。",
         "en": "Planning leads to inspection and assessment, coordinated design, construction, operation and maintenance. Feedback informs the next renewal."
+      },
+      "language": {
+        "terms": [
+          [
+            "planning",
+            "策划"
+          ],
+          [
+            "inspection and assessment",
+            "检测鉴定"
+          ],
+          [
+            "coordinated design",
+            "协同设计"
+          ],
+          [
+            "operation and maintenance",
+            "运营维护"
+          ]
+        ],
+        "lead": [
+          "The process starts with planning and continues through operation and maintenance.",
+          "这一过程从策划开始，延续到运营维护。"
+        ],
+        "follow": [
+          "Coordination helps us resolve conflicts between different disciplines.",
+          "协同有助于解决不同专业之间的冲突。"
+        ]
       }
     },
     {
@@ -1190,6 +2534,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "城市更新技术难点",
         "zh": "档案缺失或图实不符，保护与周边限制多，加固、地下施工和不停业改造风险复杂。",
         "en": "Records may be incomplete, heritage and site constraints overlap, and the building may remain in use during complex work."
+      },
+      "language": {
+        "terms": [
+          [
+            "incomplete records",
+            "档案缺失"
+          ],
+          [
+            "site constraints",
+            "场地限制"
+          ],
+          [
+            "phased construction",
+            "分期施工"
+          ],
+          [
+            "as-built survey",
+            "现状实测"
+          ]
+        ],
+        "lead": [
+          "One challenge is keeping the building in use during construction.",
+          "难点之一是施工期间维持建筑正常使用。"
+        ],
+        "follow": [
+          "I would compare the drawings with site measurements and investigate any discrepancies.",
+          "我会把图纸与实测结果对照，查明不一致的原因。"
+        ]
       }
     },
     {
@@ -1243,7 +2615,35 @@ const { Q, P, N, notes, vocab, more } = {
           "BIM 协同 · 碰撞检查",
           "Building information modelling helps teams detect clashes."
         ]
-      ]
+      ],
+      "language": {
+        "terms": [
+          [
+            "laser scanning",
+            "激光扫描"
+          ],
+          [
+            "infrared thermography",
+            "红外热像"
+          ],
+          [
+            "numerical simulation",
+            "数值模拟"
+          ],
+          [
+            "clash detection",
+            "碰撞检查"
+          ]
+        ],
+        "lead": [
+          "I would choose the tool according to the task at each stage.",
+          "我会按各阶段的任务选择工具。"
+        ],
+        "follow": [
+          "A thermal anomaly tells me where to inspect more closely.",
+          "热异常能提示我需要重点检查哪里。"
+        ]
+      }
     },
     {
       "num": "Q52",
@@ -1267,6 +2667,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "三个项目与数字技术",
         "zh": "玉佛寺监测迁移，港汇恒隆监测客流并分区施工，上海音乐厅用数字孪生监测屋盖。",
         "en": "The temple tracked movement, the mall used pedestrian counts to plan work zones, and the concert hall linked roof monitoring to its digital twin."
+      },
+      "language": {
+        "terms": [
+          [
+            "movement monitoring",
+            "位移监测"
+          ],
+          [
+            "pedestrian counts",
+            "客流统计"
+          ],
+          [
+            "work zones",
+            "施工分区"
+          ],
+          [
+            "roof monitoring",
+            "屋盖监测"
+          ]
+        ],
+        "lead": [
+          "At the shopping centre, pedestrian counts helped the team plan work zones.",
+          "在商场项目中，客流统计帮助团队划分施工区域。"
+        ],
+        "follow": [
+          "Grand Gateway Plaza stayed open during the work.",
+          "港汇恒隆在施工期间保持营业。"
+        ]
       }
     },
     {
@@ -1289,6 +2717,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "数字孪生六个阶段",
         "zh": "实体孪生、虚实同步、机理孪生、智能预测、自主学习、自动优化。",
         "en": "Physical twin, virtual–real synchronisation, mechanistic twin, intelligent prediction, autonomous learning and automatic optimisation."
+      },
+      "language": {
+        "terms": [
+          [
+            "physical twin",
+            "实体孪生"
+          ],
+          [
+            "virtual–real synchronisation",
+            "虚实同步"
+          ],
+          [
+            "mechanistic twin",
+            "机理孪生"
+          ],
+          [
+            "intelligent prediction",
+            "智能预测"
+          ]
+        ],
+        "lead": [
+          "The final two stages are autonomous learning and automatic optimisation.",
+          "最后两个阶段是自主学习和自动优化。"
+        ],
+        "follow": [
+          "The mechanistic twin comes immediately after synchronisation.",
+          "同步之后紧接着是机理孪生阶段。"
+        ]
       }
     },
     {
@@ -1313,6 +2769,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "数字孪生与预防性保护",
         "zh": "融合几何、历史与工艺档案，实测数据持续更新模型，支持全生命周期管理、健康监测、损伤预判与预防性保护。",
         "en": "A digital twin links records and a model to updated measurements. Tracking changes over time helps prioritise inspections and preventive maintenance."
+      },
+      "language": {
+        "terms": [
+          [
+            "digital twin",
+            "数字孪生"
+          ],
+          [
+            "data fusion",
+            "数据融合"
+          ],
+          [
+            "structural health monitoring",
+            "结构健康监测"
+          ],
+          [
+            "preventive conservation",
+            "预防性保护"
+          ]
+        ],
+        "lead": [
+          "By comparing new readings with a baseline, we can spot unusual changes.",
+          "将新读数与基准值对比，就能发现异常变化。"
+        ],
+        "follow": [
+          "A static model captures one state, whereas a twin changes with new data.",
+          "静态模型记录某一状态，数字孪生则随新数据更新。"
+        ]
       }
     },
     {
@@ -1337,6 +2821,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "饰面保护五大原则",
         "zh": "真实性、最小干预、预防性保护、材料相容性、可识别与可逆。保留原物，先控制病因，再验证修补材料。",
         "en": "Respect authenticity, minimise intervention, prevent further damage, choose compatible materials and make new work identifiable and reversible where possible."
+      },
+      "language": {
+        "terms": [
+          [
+            "authenticity",
+            "真实性"
+          ],
+          [
+            "minimum intervention",
+            "最小干预"
+          ],
+          [
+            "material compatibility",
+            "材料相容性"
+          ],
+          [
+            "preventive conservation",
+            "预防性保护"
+          ]
+        ],
+        "lead": [
+          "I would protect the original finish by tackling the cause of damage first.",
+          "我会先控制病因，以保护原有饰面。"
+        ],
+        "follow": [
+          "For example, keeping drains clear helps prevent moisture damage.",
+          "例如，保持排水通畅有助于预防潮害。"
+        ]
       }
     },
     {
@@ -1360,6 +2872,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "饰面保护七步流程",
         "zh": "核实保护身份，现场调查与病害测绘，取样分析，编制方案，取得必要许可，施工，长期监测。",
         "en": "I would verify heritage status, map defects, analyse samples, prepare a method statement and obtain any required permissions. After the work, I would monitor performance."
+      },
+      "language": {
+        "terms": [
+          [
+            "heritage status",
+            "保护身份"
+          ],
+          [
+            "condition mapping",
+            "病害测绘"
+          ],
+          [
+            "repair method statement",
+            "修复施工方案"
+          ],
+          [
+            "permission",
+            "许可"
+          ]
+        ],
+        "lead": [
+          "Before work begins, I would document the defects and obtain the necessary permissions.",
+          "施工前，我会记录病害并取得必要许可。"
+        ],
+        "follow": [
+          "The method statement should specify materials, procedures and acceptance criteria.",
+          "施工方案应明确材料、工序和验收标准。"
+        ]
       }
     },
     {
@@ -1384,6 +2924,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "结构性与非结构性干预",
         "zh": "按目的区分。稳定支承或恢复连接可涉及锚固、注浆。表面养护可包括清洗、去除生物、局补、勾缝和防护。",
         "en": "Structural measures stabilise supports or restore connections. Surface treatments include cleaning, biological removal, local patching and repointing."
+      },
+      "language": {
+        "terms": [
+          [
+            "structural intervention",
+            "结构性干预"
+          ],
+          [
+            "supporting wall",
+            "支承墙"
+          ],
+          [
+            "surface treatment",
+            "表面处理"
+          ],
+          [
+            "repointing",
+            "重新勾缝"
+          ]
+        ],
+        "lead": [
+          "Stabilising a wall is structural, whereas cleaning the finish is non-structural.",
+          "稳定墙体属于结构性干预，清洗饰面属于非结构性干预。"
+        ],
+        "follow": [
+          "I would classify the work by its purpose and the part it affects.",
+          "我会根据干预目的和作用部位来分类。"
+        ]
       }
     },
     {
@@ -1406,6 +2974,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "水刷石的定义与成形",
         "zh": "无机胶凝料包裹骨料，初凝前洗去表层浆体，形成骨料外露的装饰饰面。",
         "en": "Shanghai plaster is an exposed-aggregate finish made by washing away the surface paste before the binder sets."
+      },
+      "language": {
+        "terms": [
+          [
+            "Shanghai plaster",
+            "水刷石"
+          ],
+          [
+            "exposed aggregate",
+            "外露骨料"
+          ],
+          [
+            "surface paste",
+            "表层浆体"
+          ],
+          [
+            "initial set",
+            "初凝"
+          ]
+        ],
+        "lead": [
+          "The surface paste is washed off before the initial set.",
+          "在初凝前洗去表层浆体。"
+        ],
+        "follow": [
+          "This exposes the aggregate beneath the paste.",
+          "这样就露出了浆体下的骨料。"
+        ]
       }
     },
     {
@@ -1428,6 +3024,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "美国领事馆水刷石修复",
         "zh": "优先保留原物、局部修补。避免整体重做、不透明覆盖和高压水洗。",
         "en": "The proposal favoured local repairs and avoided wholesale replacement, opaque coatings and high-pressure washing."
+      },
+      "language": {
+        "terms": [
+          [
+            "conservation in situ",
+            "原址保护"
+          ],
+          [
+            "local patching",
+            "局部修补"
+          ],
+          [
+            "opaque coating",
+            "不透明涂层"
+          ],
+          [
+            "high-pressure washing",
+            "高压水洗"
+          ]
+        ],
+        "lead": [
+          "The priority was to preserve as much of the original surface as possible.",
+          "首要目标是尽可能保留原有表面。"
+        ],
+        "follow": [
+          "A strong water jet could wash away the weakened binder.",
+          "强水流可能冲掉已经弱化的胶凝材料。"
+        ]
       }
     },
     {
@@ -1450,6 +3074,34 @@ const { Q, P, N, notes, vocab, more } = {
         "name": "同济校门看图五问",
         "zh": "核实保护身份，辨认材料，记录病害，编制修复方案，确认许可。照片不能证实的部分要说出验证方法。",
         "en": "I would verify the gate’s heritage status, identify the finish, map defects, prepare a repair method statement and check which permissions are required."
+      },
+      "language": {
+        "terms": [
+          [
+            "heritage status",
+            "保护身份"
+          ],
+          [
+            "exposed aggregate",
+            "外露骨料"
+          ],
+          [
+            "defect mapping",
+            "病害测绘"
+          ],
+          [
+            "repair method statement",
+            "修复施工方案"
+          ]
+        ],
+        "lead": [
+          "I would first verify the gate’s heritage status and identify the finish.",
+          "我会先核实校门的保护身份并辨认饰面材料。"
+        ],
+        "follow": [
+          "The photograph alone cannot confirm the material. I would check it on site.",
+          "仅凭照片无法确认材料，我会到现场核实。"
+        ]
       }
     }
   ],

@@ -299,3 +299,31 @@ table.pairs{table-layout:fixed;width:100%;min-width:0;margin:12px 0;overflow-wra
   .word-card .row:first-child .tag{margin-right:auto}
 }
 @media(max-width:360px){.word-tabs>*{font-size:12px}.word-controls button{font-size:12px}}
+
+.language-aid{background:#faf6ef;border:1px solid #ebe2d5;border-radius:11px;padding:0 15px;margin:12px 0 18px;overflow-wrap:anywhere}
+.aid-toggle,.practice-line{width:100%;text-align:left}
+.aid-toggle{display:flex;align-items:center;min-height:41px;gap:4px}
+.aid-toggle strong,.phrase-label{font-size:14px;color:#924527;font-weight:650}
+.aid-toggle span{margin-left:auto;font-size:13px;color:#6e6359}
+.aid-toggle .icon{width:15px;height:15px;transform:rotate(90deg);color:#6e6359}
+.aid-toggle[aria-expanded=true] .icon{transform:rotate(-90deg)}
+.aid-content{padding-bottom:10px}
+.practice-line{display:grid;grid-template-columns:18px minmax(0,1.6fr) minmax(0,1fr);gap:1px 9px;align-items:center;min-height:36px;padding:5px 0;line-height:1.38}
+.practice-line .icon{width:16px;height:16px;color:var(--rust)}
+.practice-line [lang=en]{font:17px/1.35 Georgia,serif}
+.practice-line [lang=zh-CN]{font-size:14px;color:#535f64;text-align:right}
+.practice-line.term+.term{border-top:1px solid #eee6da}
+.phrase-label{margin-top:6px;padding-top:9px;border-top:1px solid #ded4c5}
+.practice-line.sentence{grid-template-columns:18px minmax(0,1fr);align-items:start;gap:4px 9px}
+.practice-line.sentence .icon{margin-top:4px}
+.practice-line.sentence [lang=zh-CN]{grid-column:2;text-align:left}
+.follow-aid{margin:9px 0 3px}
+@media(max-width:740px){
+  .language-aid{padding:0 11px;margin:10px 0 14px}
+  .practice-line{gap:2px 6px;grid-template-columns:16px minmax(0,1.5fr) minmax(0,1fr)}
+  .practice-line [lang=en]{font-size:16px}
+  .practice-line [lang=zh-CN]{font-size:13px}
+  .practice-line.sentence{grid-template-columns:16px minmax(0,1fr);gap:4px 6px}
+  .quiz .question{margin-bottom:14px}
+}
+@media(max-width:740px){.quiz-picker select:first-child{width:37%}.quiz-picker select{padding:0 7px;text-overflow:ellipsis}}
