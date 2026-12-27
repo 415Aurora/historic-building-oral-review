@@ -30,7 +30,10 @@ const nav=[['home','复习首页'],['focus','重点'],['note','知识梳理'],['
 const topics=notes, groups=topics, topicIds=topics.map((_,i)=>i);
 const english=['Conservation principles','Masonry repair and strengthening','Steel and concrete','Protective retrofitting in China','Traditional Chinese timber structures','Timber assessment and strengthening','Building relocation','Urban renewal','Digital tools and digital twins','Conservation of architectural finishes'];
 const symbols=['ScrollText','BrickWall','Factory','Landmark','Trees','ScanLine','Truck','Building2','Layers','Paintbrush'];
-const allQuestions=[...Q,...basics];
+const allQuestions=[...Q,...basics,...applied];
+const isApplied=x=>x?.num.startsWith('R');
+const pictureCases=applied.filter(x=>x.kind.includes('看图'));
+const casesByChapter=topics.map(t=>applied.filter(x=>x.t===t));
 const byKey=Object.fromEntries(P.map(x=>[x.key,x])),byQ=Object.fromEntries(allQuestions.map(x=>[x.num,x]));
 const countPoints=list=>new Set(list.map(q=>q.code)).size;
 const chapter=i=>(i+1)+'　'+topics[i];
@@ -128,7 +131,13 @@ return row('note/'+i,'<div class="ico t'+i+'">'+icon(symbols[i])+'</div>',chapte
 main.innerHTML='<section class="hero">'+$('drawing').innerHTML+'<div class="intro"><div class="eyebrow">英文口试复习　/　ORAL EXAM</div><h1 class="display">历史建筑修复与加固</h1><p class="subtitle">Rehabilitation and Strengthening of Historic Buildings</p><div class="row actions">'+homeActions+'</div>'+readingPosition+'</div></section>'+
 
 `<div class="shortcuts">${Object.keys(tiers).map(t=>link(t+' '+tiers[t]+' · '+countPoints(focusList(t)),'','focus/'+t,'tier tier-'+t)).join('')}${link('待加强 · '+focusList('weak').length,'','focus/weak','tier')}</div>`+
-`<a class="basic-start" href="#quiz/basic">${icon('Mic')}<span class="grow"><b>基础口试 · ${basics.length} 题</b><small>每章 3 题 · 已练 ${basics.filter(x=>st.done.includes(x.num)).length} 题</small></span><span class="basic-link">开始练习</span>${icon('ChevronRight')}</a>`+
+`<div class="practice-starts">
+  <a class="basic-start" href="#quiz/basic">${icon('Mic')}<span class="grow"><b>基础口试 · ${basics.length} 题</b><small>每章 3 题 · 已练 ${basics.filter(x=>st.done.includes(x.num)).length} 题</small></span>${icon('ChevronRight')}</a>
+  <div class="case-entry">
+    <a class="basic-start" href="#quiz/apply">${icon('Building2')}<span class="grow"><b>修复与加固应用 · ${applied.length} 题</b><small>判断病因、选择方法 · 已练 ${applied.filter(x=>st.done.includes(x.num)).length} 题</small></span>${icon('ChevronRight')}</a>
+    ${link('看图专练 · '+pictureCases.length+' 题','ScanLine','quiz/photos','photo-practice')}
+  </div>
+</div>`+
 '<div class="homegrid"><div>'+titleRow('按章复习','<small>'+countPoints(Q)+' 个知识点　·　'+Q.length+' 道分级题</small>')+'<div class="panel">'+topicList+'</div></div>'+
 '<div>'+titleRow('考前重点','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,allQuestions.length)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+progress('已掌握表达',st.known.filter(k=>k.startsWith('2-')).length,cards[2].length)+'<div class="links space">'+link('专业词汇','Layers','word/0-0','lite')+link('速练 10 句','Volume2',startWords(2,'quick'),'lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>' + (N.length-1) + ' 份课件　/　' + P.length + ' 页　/　' + allQuestions.length + ' 道主问题与追问</span></div>';plan(st.plan)}
 function progress(t,n,total){return '<div class="row"><span class="grow">'+t+'</span><b>'+n+' <small>/ '+total+'</small></b></div><div class="track"><i style="width:'+100*n/total+'%"></i></div>'}
@@ -370,7 +379,7 @@ function note(i){
   main.innerHTML=head('知识梳理','按复习稿编号排列，点开课件原图可查看中英对照。',btn('搜索知识点','Search',"findAll('note')"))+
   `<div class="split">${menu}<article class="panel section"><div class="kicker">CHAPTER ${i+1}　/　${english[i]}</div>
   <h2>${topics[i]}</h2><div class="row space"><small class="grow">${countPoints(list)} 个知识点 · ${list.length} 道题</small>
-  ${link('基础 3 题','Mic','quiz/b'+i,'lite')}${link('本章词汇','Layers',startWords(0,String(i+1)),'lite')}${link('练习本章','Play','quiz/t'+i,'btn primary')}</div>${points}
+  ${link('基础 3 题','Mic','quiz/b'+i,'lite')}${link('应用 '+casesByChapter[i].length+' 题','Building2','quiz/r'+i,'lite')}${link('本章词汇','Layers',startWords(0,String(i+1)),'lite')}${link('练习本章','Play','quiz/t'+i,'btn primary')}</div>${points}
   <div class="foot">${link('下一章 · '+topics[next],'ChevronRight','note/'+next,'lite')}</div></article></div>`;
 }
 function reader(key) {
@@ -541,37 +550,42 @@ function readPageEnglish() {
   const page = byKey[st.page];
   speak([page.extra, ...page.en].filter(Boolean).join(' '));
 }
-const modes={all:'全部 '+allQuestions.length+' 题',basic:'基础 30 题',core:'分级 60 题',fA:'A 必会',fB:'B 理解',fC:'C 了解',f10:'重点 · 10 分钟',f30:'重点 · 30 分钟',f90:'重点 · 90 分钟',asked:'课件发问',saved:'我的收藏',...Object.fromEntries(groups.map((g,i)=>['t'+i,'分级 · '+chapter(i)])),...Object.fromEntries(groups.map((g,i)=>['b'+i,'基础 · '+chapter(i)]))};
+const modes={all:'全部 '+allQuestions.length+' 题',basic:'基础 30 题',apply:'应用 '+applied.length+' 题',photos:'看图专练 '+pictureCases.length+' 题',core:'分级 60 题',fA:'A 必会',fB:'B 理解',fC:'C 了解',f10:'重点 · 10 分钟',f30:'重点 · 30 分钟',f90:'重点 · 90 分钟',asked:'课件发问',saved:'我的收藏',...Object.fromEntries(groups.map((g,i)=>['t'+i,'分级 · '+chapter(i)])),...Object.fromEntries(groups.map((g,i)=>['b'+i,'基础 · '+chapter(i)])),...Object.fromEntries(groups.map((g,i)=>['r'+i,'应用 · '+chapter(i)]))};
 function quizList(mode){
 if(mode.startsWith('f'))return focusList(mode.slice(1));
 if(mode==='all')return allQuestions;
 if(mode==='core')return Q;
 if(mode==='basic')return basics;
+if(mode==='apply')return applied;
+if(mode==='photos')return pictureCases;
+if(/^r\d+$/.test(mode))return casesByChapter[Number(mode.slice(1))];
 if(mode.startsWith('b'))return basics.filter(x=>mode==='b'+groups.indexOf(x.t));
 if(mode==='saved')return allQuestions.filter(x=>st.saved.includes(x.num));
 return Q.filter(x=>mode==='asked'&&/课|原题/.test(x.kind)||mode==='t'+groups.indexOf(x.t))}
 let activeQ,queue=[],qindex=0;
 function quiz(mode,num){mode=Object.hasOwn(modes,mode)?mode:'all';queue=quizList(mode);qindex=Math.max(0,queue.findIndex(x=>x.num===num));let x=activeQ=queue[qindex];st.mode=mode;
-if(x)st.q=x.num;save();let top=head(x?.related?'基础口试':'模拟口试',x?.related?'用一两句英语回答，再举例。':'先开口回答，再看示范与追问。',btn('随机抽题','Shuffle','mixQ()'));
+if(x)st.q=x.num;save();
+const title=mode==='photos'?'看图专练':isApplied(x)?'修复与加固应用':x?.related?'基础口试':'模拟口试';
+const tip=isApplied(x)?'先说你的判断，再解释原因。':x?.related?'用一两句英语回答，再举例。':'先开口回答，再看示范与追问。';
+let top=head(title,tip,btn('随机抽题','Shuffle','mixQ()'));
 let filter='<div class="row quiz-picker"><select aria-label="选择题组" onchange="goto(\'quiz/\'+this.value)">'+Object.entries(modes).map(([k,t])=>option(k,t,mode)).join('')+'</select>'+(x?'<select aria-label="选择英文题" class="grow" onchange="goto(\'quiz/\'+st.mode+\'/\'+this.value)">'+queue.map(y=>option(y.num,y.code+'　'+y.z+' · '+y.q,x.num)).join('')+'</select>':'')+'</div>';
 if(!x){main.innerHTML=top+filter+'<div class="space">'+empty('还没有收藏的题目。点题目右上角的书签即可收藏。',link('浏览全部题目','List','quiz/all'))+'</div>';return}
 let index=topicIds[groups.indexOf(x.t)];rest=st.limit;
-const basic=!!x.related;
-const related=basic?byQ[x.related]:null;
+const related=byQ[x.related];
 main.innerHTML=top+filter+`<section class="panel section quiz space">
   <div class="row"><span class="tag">${x.code}　${x.t}</span>
-    ${basic?'':link(badge(x),'',focusLink(x.focus.level,x),'tier-link')}
+    ${related?'':link(badge(x),'',focusLink(x.focus.level,x),'tier-link')}
     <small>${x.kind}</small></div>
   <div class="row speech-options">${listenTo(x,'q','听题')}${translationSwitch()}<span class="grow"></span>${bookmark(x.num)}</div>
   <h2 class="question">${pairedText(x,'q')}</h2>
   ${/看图/.test(x.kind)?questionImage(x.refs[0]):''}${languageAid(x)}`+
 '<div class="row"><span id="clock" class="timer"></span><select aria-label="设定时间" onchange="st.limit=+this.value;save();resetClock()">'+[20,30,45,60,90].map(n=>option(n,n+' 秒',st.limit)).join('')+'</select>'+btn('开始计时','Play','timer()','btn primary start')+square('RotateCcw','重置计时','resetClock()')+'<small id="timeTip"></small></div><div class="track"><i id="gauge"></i></div><div class="space">'+
-  (basic?'':'<details><summary>答题要点</summary><div class="hint"><b>'+esc(x.z)+'</b><p>'+esc(x.h)+'</p></div></details>')+
+  (related?'':'<details><summary>答题要点</summary><div class="hint"><b>'+esc(x.z)+'</b><p>'+esc(x.h)+'</p></div></details>')+
   fullAnswer(x)+followUp(x)+
   `<small>自拟示范答案，供口试练习使用。</small></div>
   <div class="foot">${btn('上一题','ChevronLeft','nextQ(-1)')}<small>${qindex+1} / ${queue.length}</small><span class="grow"></span><span id="donebutton"></span>${btn('下一题','ChevronRight','nextQ(1)','btn primary')}</div></section>
-  <div class="panel pad space">${titleRow(basic?'关联复习':'回看依据',link('章节笔记','BookOpen','note/'+index,'lite'))}
-  ${basic?link('进阶练习 · '+related.z,'ChevronRight','quiz/core/'+related.num,'lite'):''}${refs(x.refs)}</div>`;
+  <div class="panel pad space">${titleRow(related?'关联复习':'回看依据',link('章节笔记','BookOpen','note/'+index,'lite'))}
+  ${related?link('关联分级题 · '+related.z,'ChevronRight','quiz/core/'+related.num,'lite'):''}${refs(x.refs)}</div>`;
 paintClock();donebutton()}
 function donebutton(){$('donebutton').innerHTML=btn(st.done.includes(st.q)?'已练习':'标记已练','CircleCheck','toggle(st.done,st.q);donebutton()',st.done.includes(st.q)?'btn good':'btn')}
 function nextQ(n){goto('quiz/'+st.mode+'/'+queue[(qindex+n+queue.length)%queue.length].num)}
@@ -666,7 +680,7 @@ function sayWord(example=false){
 const searchable=[];
 
 topics.forEach((t,i)=>searchable.push(['note/'+i,'第 '+(i+1)+' 章',t,Q.filter(x=>x.t===t).map(x=>[x.code,x.z,x.h,x.focus.en,x.table?.flat().join(' ')].join(' ')).join(' ')]));
-for(let x of allQuestions)searchable.push([(x.related?'quiz/basic/':'quiz/all/')+x.num,x.num,x.q,[x.code,x.t,x.z,x.h,x.a,x.u,x.v,...Object.values(x.zh).flat(),x.table?.flat().join(' '),x.language.terms.flat().join(' '),...x.language.lead,...x.language.follow].join(' ')]);
+for(let x of allQuestions)searchable.push([(isApplied(x)?'quiz/apply/':x.related?'quiz/basic/':'quiz/all/')+x.num,x.num,x.q,[x.code,x.t,x.z,x.h,x.a,x.u,x.v,...Object.values(x.zh).flat(),x.table?.flat().join(' '),x.language.terms.flat().join(' '),...x.language.lead,...x.language.follow].join(' ')]);
 cards.forEach((a,g)=>a.forEach((r,i)=>searchable.push(['word/'+g+'-'+i,'闪卡',r[0]+' · '+r[1],[r[2],r[3],g===2?situations[r[4]-1]:g===0?topics[r[4]-1]:''].join(' ')])));
 reindexPages();
 function findAll(scope='all'){

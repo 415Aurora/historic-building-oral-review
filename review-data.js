@@ -1,4 +1,4 @@
-const { Q, P, N, notes, vocab, more, basics } = {
+const { Q, P, N, notes, vocab, more, basics, applied } = {
   "Q": [
     {
       "num": "Q01",
@@ -8224,6 +8224,1702 @@ const { Q, P, N, notes, vocab, more, basics } = {
         "v": [
           "水渍可能再次出现。",
           "漆层也可能剥落。"
+        ]
+      }
+    }
+  ],
+  "applied": [
+    {
+      "num": "R01",
+      "t": "遗产保护通用理论",
+      "kind": "应用自拟题",
+      "refs": [
+        "11-005",
+        "11-016"
+      ],
+      "code": "应用 01",
+      "z": "能拆下的加固件",
+      "q": "Why might you choose a removable steel brace?",
+      "a": "It can strengthen the frame now. We can remove it later with less damage.",
+      "u": "What part might still leave a mark?",
+      "v": "Bolt holes may remain in the original frame.",
+      "related": "Q01",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "steel brace",
+            "钢支撑"
+          ],
+          [
+            "reversibility",
+            "可逆性"
+          ],
+          [
+            "bolt hole",
+            "螺栓孔"
+          ]
+        ],
+        "lead": [
+          "One advantage is that …",
+          "一个好处是……"
+        ],
+        "follow": [
+          "Even after removal, …",
+          "即使拆除之后，……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "为什么会考虑使用可拆卸的钢支撑？"
+        ],
+        "a": [
+          "它现在能加固框架。",
+          "以后可以在较少损伤原构件的情况下拆除。"
+        ],
+        "u": [
+          "哪一部分仍可能留下痕迹？"
+        ],
+        "v": [
+          "原框架上可能仍会留下螺栓孔。"
+        ]
+      }
+    },
+    {
+      "num": "R02",
+      "t": "遗产保护通用理论",
+      "kind": "应用自拟题",
+      "refs": [
+        "11-023"
+      ],
+      "code": "应用 02",
+      "z": "加固前已有的荷载",
+      "q": "A beam already supports a floor. Will a new steel plate take half that load?",
+      "a": "Not necessarily. The beam already carries the old load. The plate mainly helps with new loads.",
+      "u": "What if we unload the beam first?",
+      "v": "Both parts can share the load when it returns.",
+      "related": "Q03",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "existing load",
+            "原有荷载"
+          ],
+          [
+            "steel plate",
+            "钢板"
+          ],
+          [
+            "unload",
+            "卸载"
+          ]
+        ],
+        "lead": [
+          "It depends on when …",
+          "这取决于何时……"
+        ],
+        "follow": [
+          "Once we apply the load again, …",
+          "重新加载后，……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "一根梁已经承托着楼板。",
+          "新加的钢板会分担原有荷载的一半吗？"
+        ],
+        "a": [
+          "不一定。",
+          "原有荷载已经由梁承担。",
+          "钢板主要分担之后增加的荷载。"
+        ],
+        "u": [
+          "如果先给梁卸载呢？"
+        ],
+        "v": [
+          "重新加载时，两部分就能共同承受荷载。"
+        ]
+      }
+    },
+    {
+      "num": "R03",
+      "t": "遗产保护通用理论",
+      "kind": "应用自拟题",
+      "refs": [
+        "11-024",
+        "07-026"
+      ],
+      "code": "应用 03",
+      "z": "修复后的效果复核",
+      "q": "A crack has been repaired. How would you check the result?",
+      "a": "I’d compare photos and readings from the same points. I’d check for new cracks nearby.",
+      "u": "Why keep the old photos?",
+      "v": "They show what changed after the repair.",
+      "related": "Q04",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "baseline",
+            "初始基准"
+          ],
+          [
+            "reading",
+            "读数"
+          ],
+          [
+            "follow-up inspection",
+            "复查"
+          ]
+        ],
+        "lead": [
+          "I’d compare … before and after repair.",
+          "我会对比修复前后的……"
+        ],
+        "follow": [
+          "The earlier record shows …",
+          "以前的记录显示……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "一条裂缝已经修补。",
+          "你会怎样检查修复效果？"
+        ],
+        "a": [
+          "我会对比同一位置的照片和测量读数。",
+          "我还会检查附近是否出现新裂缝。"
+        ],
+        "u": [
+          "为什么要保留旧照片？"
+        ],
+        "v": [
+          "它们能显示修复前后的变化。"
+        ]
+      }
+    },
+    {
+      "num": "R04",
+      "t": "砌体结构修复与加固",
+      "kind": "应用自拟题",
+      "refs": [
+        "04-008",
+        "03-005"
+      ],
+      "code": "应用 04",
+      "z": "砖墙的阶梯形裂缝",
+      "q": "Why might a crack take a stair-step path in brickwork?",
+      "a": "The mortar joints may be weaker than the bricks. The crack follows the joints.",
+      "u": "Does that shape prove an earthquake caused it?",
+      "v": "No. Uneven settlement can cause a similar pattern.",
+      "related": "Q06",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "stair-step crack",
+            "阶梯形裂缝"
+          ],
+          [
+            "mortar joint",
+            "灰缝"
+          ],
+          [
+            "settlement",
+            "沉降"
+          ]
+        ],
+        "lead": [
+          "The crack follows …",
+          "裂缝沿着……发展。"
+        ],
+        "follow": [
+          "Another possible cause is …",
+          "另一种可能的原因是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "为什么砖墙裂缝有时呈阶梯形？"
+        ],
+        "a": [
+          "灰缝可能比砖块薄弱。",
+          "裂缝就会沿灰缝发展。"
+        ],
+        "u": [
+          "这种形状能证明裂缝是地震引起的吗？"
+        ],
+        "v": [
+          "不能。",
+          "差异沉降也可能产生类似裂缝。"
+        ]
+      }
+    },
+    {
+      "num": "R05",
+      "t": "砌体结构修复与加固",
+      "kind": "看图自拟题",
+      "refs": [
+        "06-002"
+      ],
+      "code": "应用 05",
+      "z": "条形基础加宽",
+      "q": "Why was the strip footing widened in this photo?",
+      "a": "A wider footing spreads the load over more ground. This can reduce pressure on the soil.",
+      "u": "What must you check where old and new concrete meet?",
+      "v": "I’d check how the joint transfers load to the new part.",
+      "related": "Q12",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "strip footing",
+            "条形基础"
+          ],
+          [
+            "soil pressure",
+            "地基压力"
+          ],
+          [
+            "load transfer",
+            "传力"
+          ]
+        ],
+        "lead": [
+          "With the same load, a larger area …",
+          "荷载相同时，更大的面积……"
+        ],
+        "follow": [
+          "The key question is whether …",
+          "关键是看能否……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "图中的条形基础为什么要加宽？"
+        ],
+        "a": [
+          "加宽基础能把荷载分散到更大的地基面积上。",
+          "这样可以减小地基压力。"
+        ],
+        "u": [
+          "新旧混凝土交接处要检查什么？"
+        ],
+        "v": [
+          "我会检查接缝怎样把荷载传给新增部分。"
+        ]
+      }
+    },
+    {
+      "num": "R06",
+      "t": "砌体结构修复与加固",
+      "kind": "应用自拟题",
+      "refs": [
+        "05-002",
+        "03-004"
+      ],
+      "code": "应用 06",
+      "z": "勾缝和灌浆的区别",
+      "q": "When would you repoint a wall rather than grout it?",
+      "a": "I’d repoint worn joints at the surface. Grout can fill gaps deeper inside the wall.",
+      "u": "What would you check before choosing either method?",
+      "v": "I’d check how deep the damage goes.",
+      "related": "Q10",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "repointing",
+            "重新勾缝"
+          ],
+          [
+            "grout",
+            "灌浆料"
+          ],
+          [
+            "void",
+            "空隙"
+          ]
+        ],
+        "lead": [
+          "At the surface, I’d …",
+          "在表面，我会……"
+        ],
+        "follow": [
+          "First I need to know how deep …",
+          "首先要了解……有多深。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么情况下会选择重新勾缝而不是灌浆？"
+        ],
+        "a": [
+          "表层灰缝风化时，我会重新勾缝。",
+          "灌浆可以填充墙体深处的空隙。"
+        ],
+        "u": [
+          "选择这两种方法前要查什么？"
+        ],
+        "v": [
+          "我会检查损伤有多深。"
+        ]
+      }
+    },
+    {
+      "num": "R07",
+      "t": "砌体结构修复与加固",
+      "kind": "看图自拟题",
+      "refs": [
+        "06-007"
+      ],
+      "code": "应用 07",
+      "z": "独立砖墙的侧向约束",
+      "q": "What do the steel angles do for this free-standing wall?",
+      "a": "They give the wall side support. This helps stop it from tipping over.",
+      "u": "What if the angles have weak anchors?",
+      "v": "They may pull away when the wall moves.",
+      "related": "Q12",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "steel angle",
+            "角钢"
+          ],
+          [
+            "lateral restraint",
+            "侧向约束"
+          ],
+          [
+            "anchor",
+            "锚固件"
+          ]
+        ],
+        "lead": [
+          "The detail in the photo helps prevent …",
+          "照片里的构造有助于防止……"
+        ],
+        "follow": [
+          "If the connection fails, …",
+          "如果连接失效，……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "图中的角钢对这面独立砖墙起什么作用？"
+        ],
+        "a": [
+          "角钢为墙体提供侧向支承。",
+          "有助于防止墙体倾覆。"
+        ],
+        "u": [
+          "如果角钢锚固不牢，会怎样？"
+        ],
+        "v": [
+          "墙体移动时，角钢可能被拉脱。"
+        ]
+      }
+    },
+    {
+      "num": "R08",
+      "t": "砌体结构修复与加固",
+      "kind": "应用自拟题",
+      "refs": [
+        "05-010",
+        "06-009"
+      ],
+      "code": "应用 08",
+      "z": "圈梁与构造柱",
+      "q": "How do a ring beam and a tie column work together?",
+      "a": "The ring beam ties walls together horizontally. Tie columns link them vertically. Together they form a connected frame.",
+      "u": "Why are corners important?",
+      "v": "That’s where two walls can pull apart.",
+      "related": "Q14",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "ring beam",
+            "圈梁"
+          ],
+          [
+            "tie column",
+            "构造柱"
+          ],
+          [
+            "wall junction",
+            "墙体交接处"
+          ]
+        ],
+        "lead": [
+          "One runs horizontally. The other runs vertically.",
+          "一个沿水平方向，另一个沿竖直方向。"
+        ],
+        "follow": [
+          "That’s where …",
+          "那里正是……的位置。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "圈梁和构造柱怎样共同发挥作用？"
+        ],
+        "a": [
+          "圈梁在水平方向拉结墙体。",
+          "构造柱在竖向连接各部分。",
+          "两者共同形成连续的框架。"
+        ],
+        "u": [
+          "为什么墙角很重要？"
+        ],
+        "v": [
+          "两面墙容易在交接处拉开。"
+        ]
+      }
+    },
+    {
+      "num": "R09",
+      "t": "砌体结构修复与加固",
+      "kind": "看图自拟题",
+      "refs": [
+        "06-008",
+        "05-006"
+      ],
+      "code": "应用 09",
+      "z": "钢筋网与原墙连接",
+      "q": "Why must this mesh and mortar layer bond to the wall?",
+      "a": "The wall must pass shear forces to the new layer. A loose layer may peel off.",
+      "u": "Can a thicker layer solve poor bonding?",
+      "v": "No. The weak point is still the interface.",
+      "related": "Q11",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "steel mesh",
+            "钢筋网"
+          ],
+          [
+            "shear force",
+            "剪力"
+          ],
+          [
+            "interface",
+            "界面"
+          ]
+        ],
+        "lead": [
+          "The two layers need to work together.",
+          "两层需要共同受力。"
+        ],
+        "follow": [
+          "The weak point is …",
+          "薄弱部位是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "图中的钢筋网砂浆面层为什么要与原墙黏结牢固？"
+        ],
+        "a": [
+          "墙体必须把剪力传给新增面层。",
+          "松动的面层可能剥离。"
+        ],
+        "u": [
+          "加厚面层就能解决黏结不良吗？"
+        ],
+        "v": [
+          "不能。",
+          "薄弱部位仍在界面。"
+        ]
+      }
+    },
+    {
+      "num": "R10",
+      "t": "砌体结构修复与加固",
+      "kind": "应用自拟题",
+      "refs": [
+        "05-009",
+        "05-008"
+      ],
+      "code": "应用 10",
+      "z": "纤维方向为什么重要",
+      "q": "Why does fibre direction matter when a wall bends?",
+      "a": "Fibres carry tension best along their length. I’d align them with the tensile force.",
+      "u": "Which face of the wall would you check first?",
+      "v": "The face that stretches as the wall bends.",
+      "related": "Q11",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "fibre direction",
+            "纤维方向"
+          ],
+          [
+            "tension",
+            "拉力"
+          ],
+          [
+            "tension face",
+            "受拉面"
+          ]
+        ],
+        "lead": [
+          "The fibres work best when …",
+          "纤维在……时最能发挥作用。"
+        ],
+        "follow": [
+          "I’d start on the side that …",
+          "我会从……的那一面入手。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "墙体受弯时，纤维方向为什么重要？"
+        ],
+        "a": [
+          "纤维沿自身长度方向最能承受拉力。",
+          "我会让纤维方向与拉力方向一致。"
+        ],
+        "u": [
+          "你会先检查墙体的哪一面？"
+        ],
+        "v": [
+          "墙体弯曲时被拉伸的那一面。"
+        ]
+      }
+    },
+    {
+      "num": "R11",
+      "t": "钢与混凝土",
+      "kind": "应用自拟题",
+      "refs": [
+        "07-026",
+        "07-029"
+      ],
+      "code": "应用 11",
+      "z": "冬季张开、夏季闭合的裂缝",
+      "q": "A crack opens in winter and closes in summer. What might explain this?",
+      "a": "Temperature changes may cause movement. I’d compare crack width with temperature over time.",
+      "u": "Why compare readings from the same season?",
+      "v": "It helps separate seasonal changes from steady growth.",
+      "related": "Q20",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "thermal movement",
+            "温度变形"
+          ],
+          [
+            "crack width",
+            "缝宽"
+          ],
+          [
+            "seasonal change",
+            "季节性变化"
+          ]
+        ],
+        "lead": [
+          "One possible reason is …",
+          "一种可能的原因是……"
+        ],
+        "follow": [
+          "This helps me tell … apart.",
+          "这能帮我区分……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "一条裂缝冬天张开、夏天闭合。",
+          "可能是什么原因？"
+        ],
+        "a": [
+          "温度变化可能引起变形。",
+          "我会持续对比缝宽和温度。"
+        ],
+        "u": [
+          "为什么要比较同一季节的读数？"
+        ],
+        "v": [
+          "这样有助于区分季节性变化与持续扩展。"
+        ]
+      }
+    },
+    {
+      "num": "R12",
+      "t": "钢与混凝土",
+      "kind": "应用自拟题",
+      "refs": [
+        "07-029",
+        "07-031"
+      ],
+      "code": "应用 12",
+      "z": "封缝能否恢复承载力",
+      "q": "Does sealing a concrete crack restore the beam’s strength?",
+      "a": "Not necessarily. A seal can keep water out. It may not restore load transfer.",
+      "u": "How is injection different from surface sealing?",
+      "v": "Injection puts material inside the crack.",
+      "related": "Q20",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "surface sealing",
+            "表面封缝"
+          ],
+          [
+            "injection",
+            "注浆"
+          ],
+          [
+            "load transfer",
+            "传力"
+          ]
+        ],
+        "lead": [
+          "The main purpose of sealing is to …",
+          "封缝的主要目的是……"
+        ],
+        "follow": [
+          "The difference is where …",
+          "区别在于……的位置。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "封闭混凝土裂缝就能恢复梁的承载力吗？"
+        ],
+        "a": [
+          "不一定。",
+          "封缝可以阻止水进入。",
+          "但未必能恢复传力。"
+        ],
+        "u": [
+          "注浆和表面封缝有什么区别？"
+        ],
+        "v": [
+          "注浆把材料送入裂缝内部。"
+        ]
+      }
+    },
+    {
+      "num": "R13",
+      "t": "钢与混凝土",
+      "kind": "应用自拟题",
+      "refs": [
+        "07-030",
+        "07-028"
+      ],
+      "code": "应用 13",
+      "z": "修补层为什么脱落",
+      "q": "Why might a new concrete patch fall off?",
+      "a": "The old surface may be loose or dirty. The patch then has a weak bond.",
+      "u": "Would stronger repair mortar alone help?",
+      "v": "It cannot fix a weak base.",
+      "related": "Q19",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "patch",
+            "修补层"
+          ],
+          [
+            "loose concrete",
+            "松散混凝土"
+          ],
+          [
+            "bond",
+            "黏结"
+          ]
+        ],
+        "lead": [
+          "I’d first check the surface beneath …",
+          "我会先检查……下面的表面。"
+        ],
+        "follow": [
+          "The problem may lie in …",
+          "问题可能出在……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "新补的混凝土为什么可能脱落？"
+        ],
+        "a": [
+          "原有表面可能松散或有污物。",
+          "这样修补层就黏不牢。"
+        ],
+        "u": [
+          "单用更高强度的修补砂浆有用吗？"
+        ],
+        "v": [
+          "它解决不了基层薄弱的问题。"
+        ]
+      }
+    },
+    {
+      "num": "R14",
+      "t": "钢与混凝土",
+      "kind": "应用自拟题",
+      "refs": [
+        "07-022",
+        "07-031"
+      ],
+      "code": "应用 14",
+      "z": "沿钢筋方向开裂",
+      "q": "You see a long crack along a steel bar. What might cause it?",
+      "a": "The bar may be rusting. Rust expands and pushes the cover outwards.",
+      "u": "What other visible sign would support that idea?",
+      "v": "Rust stains near the crack would be a clue.",
+      "related": "Q17",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "rust stain",
+            "锈斑"
+          ],
+          [
+            "concrete cover",
+            "混凝土保护层"
+          ],
+          [
+            "expansion",
+            "膨胀"
+          ]
+        ],
+        "lead": [
+          "The crack runs along …",
+          "裂缝沿……延伸。"
+        ],
+        "follow": [
+          "I would also look for …",
+          "我还会寻找……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "沿钢筋方向有一条长裂缝。",
+          "可能是什么原因？"
+        ],
+        "a": [
+          "钢筋可能在锈蚀。",
+          "锈蚀产物膨胀，把保护层向外顶。"
+        ],
+        "u": [
+          "还有什么可见迹象能支持这个推测？"
+        ],
+        "v": [
+          "裂缝附近的锈斑就是一条线索。"
+        ]
+      }
+    },
+    {
+      "num": "R15",
+      "t": "钢与混凝土",
+      "kind": "应用自拟题",
+      "refs": [
+        "07-025",
+        "02-011"
+      ],
+      "code": "应用 15",
+      "z": "取芯试验与荷载试验",
+      "q": "Can a strong concrete core prove a whole floor is strong enough?",
+      "a": "No. A core tells us about the concrete at one spot. The floor also depends on steel and supports.",
+      "u": "What can a load test show?",
+      "v": "It shows how the floor responds to a known load.",
+      "related": "Q18",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "core sample",
+            "芯样"
+          ],
+          [
+            "load test",
+            "荷载试验"
+          ],
+          [
+            "structural response",
+            "结构响应"
+          ]
+        ],
+        "lead": [
+          "This test only tells us about …",
+          "这项试验只能说明……"
+        ],
+        "follow": [
+          "Under a known load, we can measure …",
+          "在已知荷载下，可以测量……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "混凝土芯样强度高，能证明整层楼板承载力足够吗？"
+        ],
+        "a": [
+          "不能。",
+          "芯样反映一个位置的混凝土性能。",
+          "楼板还取决于钢筋和支承条件。"
+        ],
+        "u": [
+          "荷载试验能说明什么？"
+        ],
+        "v": [
+          "它能显示楼板在已知荷载下的反应。"
+        ]
+      }
+    },
+    {
+      "num": "R16",
+      "t": "钢与混凝土",
+      "kind": "应用自拟题",
+      "refs": [
+        "08-050",
+        "08-057"
+      ],
+      "code": "应用 16",
+      "z": "钢构件涂装前的处理",
+      "q": "Why can paint fail quickly on rusty steel?",
+      "a": "Paint sticks to loose rust instead of sound steel. When the rust flakes off, the paint comes off too.",
+      "u": "Must we remove all the old paint on historic steel?",
+      "v": "No. First check its condition and historic value.",
+      "related": "Q22",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "loose rust",
+            "松锈"
+          ],
+          [
+            "adhesion",
+            "附着力"
+          ],
+          [
+            "protective coating",
+            "防护涂层"
+          ]
+        ],
+        "lead": [
+          "The paint may fail because …",
+          "涂层可能因为……而失效。"
+        ],
+        "follow": [
+          "Before removing anything, I’d check …",
+          "清除之前，我会先查……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "为什么锈钢上的涂层可能很快失效？"
+        ],
+        "a": [
+          "油漆黏在松锈上，没有附着到坚实的钢材上。",
+          "锈层剥落时，油漆也随之脱落。"
+        ],
+        "u": [
+          "历史钢构件上的旧漆必须全部清除吗？"
+        ],
+        "v": [
+          "不必。",
+          "先评估旧漆状况和历史价值。"
+        ]
+      }
+    },
+    {
+      "num": "R17",
+      "t": "中国历史建筑保护性加固",
+      "kind": "应用自拟题",
+      "refs": [
+        "14-016"
+      ],
+      "code": "应用 17",
+      "z": "同色修补砂浆的相容性",
+      "q": "Two repair mortars look the same. How would you choose between them?",
+      "a": "I’d compare them with the old mortar. I’d check stiffness, water absorption and chemical composition.",
+      "u": "What if the new mortar absorbs much less water?",
+      "v": "Moisture may move into the older material nearby.",
+      "related": "Q26",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "repair mortar",
+            "修补砂浆"
+          ],
+          [
+            "water absorption",
+            "吸水性"
+          ],
+          [
+            "compatibility",
+            "相容性"
+          ]
+        ],
+        "lead": [
+          "Colour is only one factor.",
+          "颜色只是其中一个因素。"
+        ],
+        "follow": [
+          "That could change how water moves.",
+          "那可能改变水分迁移的方式。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "两种修补砂浆外观一样。",
+          "你会怎么选？"
+        ],
+        "a": [
+          "我会把两者与原砂浆比较。",
+          "我会检查刚度、吸水性和化学组成。"
+        ],
+        "u": [
+          "如果新砂浆的吸水性低得多呢？"
+        ],
+        "v": [
+          "水分可能转移到旁边的旧材料里。"
+        ]
+      }
+    },
+    {
+      "num": "R18",
+      "t": "中国历史建筑保护性加固",
+      "kind": "应用自拟题",
+      "refs": [
+        "14-008",
+        "11-023"
+      ],
+      "code": "应用 18",
+      "z": "加固一根柱子对整体的影响",
+      "q": "If we stiffen one column, can other parts be affected?",
+      "a": "Yes. A stiffer column may attract more lateral force. That can change the forces in nearby joints.",
+      "u": "What else would you check besides the column?",
+      "v": "I’d check its connections and the foundation below.",
+      "related": "Q24",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "stiffness",
+            "刚度"
+          ],
+          [
+            "lateral force",
+            "水平力"
+          ],
+          [
+            "load distribution",
+            "荷载分配"
+          ]
+        ],
+        "lead": [
+          "A change in one member can affect …",
+          "一个构件的变化可能影响……"
+        ],
+        "follow": [
+          "I’d follow the load down to …",
+          "我会沿传力路径向下查到……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "如果把一根柱子的刚度提高，其他部位会受影响吗？"
+        ],
+        "a": [
+          "会。",
+          "刚度更大的柱可能分担更多水平力。",
+          "这会改变附近节点的受力。"
+        ],
+        "u": [
+          "除了这根柱子，还要检查什么？"
+        ],
+        "v": [
+          "我会检查其连接部位和下方的基础。"
+        ]
+      }
+    },
+    {
+      "num": "R19",
+      "t": "中国传统木结构概论",
+      "kind": "看图自拟题",
+      "refs": [
+        "01-057"
+      ],
+      "code": "应用 19",
+      "z": "浮搁柱脚",
+      "q": "What allows this timber column to rock during an earthquake?",
+      "a": "The column rests on a stone base. It is not fixed firmly to the stone.",
+      "u": "Would fixing it firmly change its behaviour?",
+      "v": "Yes. It would have less room to rock or slide.",
+      "related": "Q27",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "column base",
+            "柱脚"
+          ],
+          [
+            "rocking",
+            "摇摆"
+          ],
+          [
+            "sliding",
+            "滑移"
+          ]
+        ],
+        "lead": [
+          "In this detail, the column rests on …",
+          "在这个构造中，柱子搁置在……上。"
+        ],
+        "follow": [
+          "Fixing the base would limit …",
+          "固定柱脚会限制……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "图中的木柱为什么能在地震时摇摆？"
+        ],
+        "a": [
+          "木柱搁在石础上。",
+          "柱脚没有与石础刚性固定。"
+        ],
+        "u": [
+          "如果将柱脚固定牢固，它的表现会改变吗？"
+        ],
+        "v": [
+          "会。",
+          "它摇摆或滑动的自由度会减小。"
+        ]
+      }
+    },
+    {
+      "num": "R20",
+      "t": "中国传统木结构概论",
+      "kind": "应用自拟题",
+      "refs": [
+        "01-058"
+      ],
+      "code": "应用 20",
+      "z": "拆掉填充墙的影响",
+      "q": "Can removing an infill wall change how a timber frame moves?",
+      "a": "Yes. Infill walls can resist side loads. The frame may move more without them.",
+      "u": "What if we remove walls on only one side?",
+      "v": "Uneven stiffness may make the building twist.",
+      "related": "Q27",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "infill wall",
+            "填充墙"
+          ],
+          [
+            "side load",
+            "水平荷载"
+          ],
+          [
+            "twisting",
+            "扭转"
+          ]
+        ],
+        "lead": [
+          "Even a wall that carries little weight can …",
+          "即使承受竖向荷载很少的墙也能……"
+        ],
+        "follow": [
+          "If one side is weaker, …",
+          "如果一侧更弱，……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "拆掉填充墙会改变木框架的变形吗？"
+        ],
+        "a": [
+          "会。",
+          "填充墙能抵抗水平荷载。",
+          "拆除后框架可能产生更大位移。"
+        ],
+        "u": [
+          "如果只拆掉一侧的墙呢？"
+        ],
+        "v": [
+          "刚度分布不均可能使建筑发生扭转。"
+        ]
+      }
+    },
+    {
+      "num": "R21",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "看图自拟题",
+      "refs": [
+        "02-047",
+        "02-045"
+      ],
+      "code": "应用 21",
+      "z": "螺钉如何限制木材劈裂",
+      "q": "How do these screws stop a split from opening wider?",
+      "a": "The screws cross the split. Their threads grip the wood on both sides.",
+      "u": "How is that different from filling the gap?",
+      "v": "The screws can carry force across the split.",
+      "related": "Q32",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "self-tapping screw",
+            "自攻螺钉"
+          ],
+          [
+            "thread",
+            "螺纹"
+          ],
+          [
+            "split",
+            "劈裂缝"
+          ]
+        ],
+        "lead": [
+          "The screws hold … together.",
+          "螺钉把……连接在一起。"
+        ],
+        "follow": [
+          "The key difference is how …",
+          "关键区别在于如何……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "图中的螺钉如何限制木材劈裂缝继续张开？"
+        ],
+        "a": [
+          "螺钉横跨裂缝。",
+          "螺纹咬住裂缝两侧的木材。"
+        ],
+        "u": [
+          "这与填补缝隙有什么区别？"
+        ],
+        "v": [
+          "螺钉能跨缝传力。"
+        ]
+      }
+    },
+    {
+      "num": "R22",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "应用自拟题",
+      "refs": [
+        "02-038",
+        "02-018"
+      ],
+      "code": "应用 22",
+      "z": "木梁上的虫孔",
+      "q": "Do small holes in a timber beam prove insects are still active?",
+      "a": "No. The holes may be old. I’d look for fresh wood dust or new holes.",
+      "u": "Why check inside the beam as well?",
+      "v": "Small holes can hide much larger tunnels.",
+      "related": "Q33",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "insect attack",
+            "虫害"
+          ],
+          [
+            "wood dust",
+            "木屑"
+          ],
+          [
+            "hidden damage",
+            "隐蔽损伤"
+          ]
+        ],
+        "lead": [
+          "These marks may date from …",
+          "这些痕迹可能形成于……"
+        ],
+        "follow": [
+          "The outside may not show …",
+          "外表未必能反映……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "木梁上有小孔，能证明现在还有活虫吗？"
+        ],
+        "a": [
+          "不能。",
+          "这些孔可能是以前留下的。",
+          "我会寻找新鲜木屑或新出现的孔。"
+        ],
+        "u": [
+          "为什么还要检查梁的内部？"
+        ],
+        "v": [
+          "小孔背后可能藏着更大的虫蛀通道。"
+        ]
+      }
+    },
+    {
+      "num": "R23",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "应用自拟题",
+      "refs": [
+        "02-044",
+        "02-042"
+      ],
+      "code": "应用 23",
+      "z": "腐朽木柱能否直接包裹",
+      "q": "Would you wrap a wet, rotten column in FRP straight away?",
+      "a": "No. I’d find the water source and check the decay. A weak surface may not hold the wrap.",
+      "u": "What does the wrap do on sound wood?",
+      "v": "It limits sideways expansion under compression.",
+      "related": "Q32",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "FRP wrap",
+            "纤维复合材料包裹层"
+          ],
+          [
+            "decay",
+            "腐朽"
+          ],
+          [
+            "confinement",
+            "约束"
+          ]
+        ],
+        "lead": [
+          "Before wrapping the column, I’d …",
+          "包裹木柱之前，我会……"
+        ],
+        "follow": [
+          "When the column is compressed, …",
+          "木柱受压时，……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "潮湿腐朽的木柱能直接用 FRP 包裹吗？"
+        ],
+        "a": [
+          "不能直接包裹。",
+          "我会查明水源并检查腐朽程度。",
+          "薄弱的表面可能无法牢固黏结包裹层。"
+        ],
+        "u": [
+          "包裹层对完好的木材有什么作用？"
+        ],
+        "v": [
+          "它限制木材受压时的横向膨胀。"
+        ]
+      }
+    },
+    {
+      "num": "R24",
+      "t": "历史建筑整体移位技术",
+      "kind": "应用自拟题",
+      "refs": [
+        "09-063",
+        "09-028"
+      ],
+      "code": "应用 24",
+      "z": "正式移位前的试移",
+      "q": "Why make a short trial move first?",
+      "a": "It lets us check the supports and the moving system. We can see if both sides move together.",
+      "u": "What if one side moves faster?",
+      "v": "The building may twist and crack.",
+      "related": "Q43",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "trial move",
+            "试移"
+          ],
+          [
+            "support",
+            "支承"
+          ],
+          [
+            "uneven movement",
+            "不均匀移动"
+          ]
+        ],
+        "lead": [
+          "A trial lets us check …",
+          "试验能让我们检查……"
+        ],
+        "follow": [
+          "If the two sides move unevenly, …",
+          "如果两侧移动不均匀，……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "为什么正式移位前要先试移一小段？"
+        ],
+        "a": [
+          "试移能让我们检查支承和行走系统。",
+          "我们能观察两侧是否同步移动。"
+        ],
+        "u": [
+          "如果一侧移动得更快，会怎样？"
+        ],
+        "v": [
+          "建筑可能扭转并开裂。"
+        ]
+      }
+    },
+    {
+      "num": "R25",
+      "t": "历史建筑整体移位技术",
+      "kind": "应用自拟题",
+      "refs": [
+        "09-057",
+        "09-058"
+      ],
+      "code": "应用 25",
+      "z": "顶推和牵拉的反力架",
+      "q": "Where is the reaction frame when we push a building?",
+      "a": "It sits behind the building. The jacks push against it to move the building forward.",
+      "u": "Where does it go in a pulling system?",
+      "v": "In front, so the strands can pull the platform.",
+      "related": "Q41",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "reaction frame",
+            "反力架"
+          ],
+          [
+            "hydraulic jack",
+            "液压千斤顶"
+          ],
+          [
+            "steel strand",
+            "钢绞线"
+          ]
+        ],
+        "lead": [
+          "In the pushing system, …",
+          "在顶推系统中，……"
+        ],
+        "follow": [
+          "For pulling, the position changes to …",
+          "牵拉时，位置改到……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "顶推建筑时，反力架在哪里？"
+        ],
+        "a": [
+          "反力架在建筑后方。",
+          "千斤顶以反力架为支点推动建筑向前。"
+        ],
+        "u": [
+          "改用牵拉系统时，反力架放在哪里？"
+        ],
+        "v": [
+          "在前方，方便钢绞线牵拉平台。"
+        ]
+      }
+    },
+    {
+      "num": "R26",
+      "t": "城市更新理论",
+      "kind": "应用自拟题",
+      "refs": [
+        "12-060",
+        "12-057"
+      ],
+      "code": "应用 26",
+      "z": "老街区保留原有格局",
+      "q": "A historic street needs better drainage and fire protection. Must it be rebuilt?",
+      "a": "No. We can upgrade services and keep the street layout. This is comprehensive improvement.",
+      "u": "What would you try to preserve?",
+      "v": "The street pattern and buildings of historic value.",
+      "related": "Q45",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "drainage",
+            "排水"
+          ],
+          [
+            "fire protection",
+            "消防"
+          ],
+          [
+            "comprehensive improvement",
+            "综合整治"
+          ]
+        ],
+        "lead": [
+          "We can improve … while keeping …",
+          "我们能在保留……的同时改善……"
+        ],
+        "follow": [
+          "I’d try to keep …",
+          "我会尽量保留……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "一条历史街道需要改善排水和消防条件。",
+          "一定要拆除重建吗？"
+        ],
+        "a": [
+          "不一定。",
+          "我们可以改善设施并保留街道格局。",
+          "这属于综合整治。"
+        ],
+        "u": [
+          "你会尽量保留什么？"
+        ],
+        "v": [
+          "街巷格局和有历史价值的建筑。"
+        ]
+      }
+    },
+    {
+      "num": "R27",
+      "t": "城市更新、数字技术与数字孪生",
+      "kind": "应用自拟题",
+      "refs": [
+        "12-087",
+        "12-085"
+      ],
+      "code": "应用 27",
+      "z": "施工监测值超过预测值",
+      "q": "A beam bends more than the model predicts. What would you check?",
+      "a": "I’d check the readings and the load. I’d compare the same stage of construction.",
+      "u": "Why does the stage matter?",
+      "v": "Loads and supports can change during construction.",
+      "related": "Q51",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "deflection",
+            "挠度"
+          ],
+          [
+            "prediction",
+            "预测值"
+          ],
+          [
+            "construction stage",
+            "施工阶段"
+          ]
+        ],
+        "lead": [
+          "The measured value is higher than …",
+          "实测值高于……"
+        ],
+        "follow": [
+          "At this stage, …",
+          "在这一阶段，……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "梁的实际挠度大于模型预测值。",
+          "你会核查什么？"
+        ],
+        "a": [
+          "我会核查读数和荷载。",
+          "我会对比同一施工阶段的数据。"
+        ],
+        "u": [
+          "为什么要注意施工阶段？"
+        ],
+        "v": [
+          "施工过程中荷载和支承条件可能改变。"
+        ]
+      }
+    },
+    {
+      "num": "R28",
+      "t": "城市更新、数字技术与数字孪生",
+      "kind": "应用自拟题",
+      "refs": [
+        "12-080",
+        "07-026"
+      ],
+      "code": "应用 28",
+      "z": "照片识别裂缝的局限",
+      "q": "Can a computer tell why a wall cracked from one photo?",
+      "a": "It can mark the crack and show its shape. One photo rarely tells us the cause.",
+      "u": "How would you check if the crack is growing?",
+      "v": "I’d compare dated photos and width readings at fixed points.",
+      "related": "Q51",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "image recognition",
+            "图像识别"
+          ],
+          [
+            "crack pattern",
+            "裂缝形态"
+          ],
+          [
+            "fixed point",
+            "固定测点"
+          ]
+        ],
+        "lead": [
+          "The image shows …, but it cannot confirm …",
+          "图像显示……，但无法证实……"
+        ],
+        "follow": [
+          "I’d compare records from …",
+          "我会对比来自……的记录。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "计算机能凭一张照片判断墙为什么开裂吗？"
+        ],
+        "a": [
+          "它能标出裂缝并显示其形状。",
+          "仅凭一张照片通常无法确定病因。"
+        ],
+        "u": [
+          "你会怎样检查裂缝是否正在发展？"
+        ],
+        "v": [
+          "我会对比带日期的照片和固定测点的缝宽读数。"
+        ]
+      }
+    },
+    {
+      "num": "R29",
+      "t": "建筑饰面材料保护",
+      "kind": "看图自拟题",
+      "refs": [
+        "10-052"
+      ],
+      "code": "应用 29",
+      "z": "抹灰层脱离基层",
+      "q": "Why does the drawing show support under the loose plaster?",
+      "a": "The plaster has come away from the wall. The support holds it in place during repair.",
+      "u": "What is the grout meant to fill?",
+      "v": "The gap behind the original plaster.",
+      "related": "Q57",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "detached plaster",
+            "脱层抹灰"
+          ],
+          [
+            "temporary support",
+            "临时支承"
+          ],
+          [
+            "grout",
+            "灌浆料"
+          ]
+        ],
+        "lead": [
+          "The drawing shows a gap between …",
+          "图中显示……之间有空隙。"
+        ],
+        "follow": [
+          "The aim is to keep … in place.",
+          "目的是让……保持原位。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "图中为什么要临时托住松动的抹灰层？"
+        ],
+        "a": [
+          "抹灰层已经和墙体分离。",
+          "临时支承让它在修复过程中保持原位。"
+        ],
+        "u": [
+          "图中的浆液要填充什么部位？"
+        ],
+        "v": [
+          "原有抹灰层背后的空隙。"
+        ]
+      }
+    },
+    {
+      "num": "R30",
+      "t": "建筑饰面材料保护",
+      "kind": "应用自拟题",
+      "refs": [
+        "10-075",
+        "10-082"
+      ],
+      "code": "应用 30",
+      "z": "水刷石修补后色差明显",
+      "q": "A patch of Shanghai plaster looks different from the original. Why?",
+      "a": "The stones may differ in size or colour. The binder and washing method also affect the finish.",
+      "u": "How could you check the match before a large repair?",
+      "v": "I’d compare a small trial panel with the original.",
+      "related": "Q59",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "aggregate",
+            "骨料"
+          ],
+          [
+            "binder",
+            "胶凝材料"
+          ],
+          [
+            "trial panel",
+            "试样板"
+          ]
+        ],
+        "lead": [
+          "The difference may come from …",
+          "差异可能来自……"
+        ],
+        "follow": [
+          "I’d test a small sample first.",
+          "我会先做小样试验。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "一块修补后的水刷石与原有饰面看起来不同。",
+          "可能是什么原因？"
+        ],
+        "a": [
+          "石子的粒径或颜色可能不同。",
+          "胶凝材料和水洗工艺也会影响饰面效果。"
+        ],
+        "u": [
+          "大面积修补前如何检查匹配程度？"
+        ],
+        "v": [
+          "我会把小块试样板和原饰面进行比较。"
         ]
       }
     }
