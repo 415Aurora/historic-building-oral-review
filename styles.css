@@ -327,3 +327,41 @@ table.pairs{table-layout:fixed;width:100%;min-width:0;margin:12px 0;overflow-wra
   .quiz .question{margin-bottom:14px}
 }
 @media(max-width:740px){.quiz-picker select:first-child{width:37%}.quiz-picker select{padding:0 7px;text-overflow:ellipsis}}
+
+.basic-start{display:flex;align-items:center;gap:14px;background:#edf4ef;padding:16px 20px;border-radius:12px;margin:0 0 20px;border:1px solid #d8e4dc;color:#264e43}
+.basic-start b{display:block;font-size:17px}
+.basic-start small{display:block;color:#425f55}
+.basic-start .icon{flex-shrink:0}
+.basic-start .basic-link{font-size:14px;font-weight:600;white-space:nowrap}
+.basic-start:hover{border-color:var(--green)}
+.speech-options{margin:12px 0 6px;justify-content:space-between}
+.speech-options .lite,.translation-switch{min-height:34px;padding:4px 9px;border-radius:8px;background:#f3f5f1;color:#365d52;font-size:14px}
+.speech-options .translation-switch[aria-pressed=true]{background:#faeee6;color:#964426}
+.quiz .question{margin-top:8px}
+.speech-pair,.speech-en,.speech-zh{display:block;overflow-wrap:anywhere}
+.speech-pair+.speech-pair{margin-top:14px}
+.speech-en{font:19px/1.5 Georgia,serif}
+.speech-zh{color:#47655b;font:400 15px/1.65 "Segoe UI","Microsoft Yahei","PingFang SC",sans-serif;margin-top:4px;letter-spacing:normal}
+.hide-translation .speech-zh{display:none}
+.question .speech-en,.point-question .speech-en{font:inherit}
+.question .speech-zh,.point-question .speech-zh{font-size:16px;margin-top:6px}
+.question:has(.speech-pair:nth-child(2)) .speech-en{font-size:20px}
+.speech-pair[data-part=u] .speech-en{font-weight:600}
+.quiz details>.speech-pair:first-of-type{margin-top:12px}
+.quiz .speech-pair+.lite{margin:10px 0 4px;min-height:34px;color:var(--green)}
+.quiz .follow-response,.quiz .extend-answer{padding:12px 0 0;margin-top:12px}
+.quiz .extend-answer summary,.quiz .follow-response summary{font-size:14px;color:var(--green)}
+.point-answer .speech-zh{color:#436859}
+.point-answer .speech-en{color:#214d41}
+@media(max-width:740px){
+ .basic-start{gap:7px;padding:12px 14px}
+ .basic-start b{font-size:16px}
+ .basic-start .basic-link{font-size:13px}
+ .basic-start small{font-size:12px}
+ .basic-start>.icon:first-child{display:none}
+ .speech-pair+.speech-pair{margin-top:12px}
+ .speech-en{font-size:18px}
+ .question .speech-zh,.point-question .speech-zh{font-size:15px}
+ .quiz .question{font-size:22px;margin-top:8px}
+ .quiz .question:has(.speech-pair:nth-child(2)) .speech-en{font-size:18px}
+}

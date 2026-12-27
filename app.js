@@ -30,7 +30,8 @@ const nav=[['home','复习首页'],['focus','重点'],['note','知识梳理'],['
 const topics=notes, groups=topics, topicIds=topics.map((_,i)=>i);
 const english=['Conservation principles','Masonry repair and strengthening','Steel and concrete','Protective retrofitting in China','Traditional Chinese timber structures','Timber assessment and strengthening','Building relocation','Urban renewal','Digital tools and digital twins','Conservation of architectural finishes'];
 const symbols=['ScrollText','BrickWall','Factory','Landmark','Trees','ScanLine','Truck','Building2','Layers','Paintbrush'];
-const byKey=Object.fromEntries(P.map(x=>[x.key,x])),byQ=Object.fromEntries(Q.map(x=>[x.num,x]));
+const allQuestions=[...Q,...basics];
+const byKey=Object.fromEntries(P.map(x=>[x.key,x])),byQ=Object.fromEntries(allQuestions.map(x=>[x.num,x]));
 const countPoints=list=>new Set(list.map(q=>q.code)).size;
 const chapter=i=>(i+1)+'　'+topics[i];
 const cards=[vocab[1],vocab[2],vocab[0]],cardnames=['专业术语','缩写与读音','常用表达','口答示范'],keyName='rehab.study.2',lastPageKey='rehab.study.last-page';
@@ -127,8 +128,9 @@ return row('note/'+i,'<div class="ico t'+i+'">'+icon(symbols[i])+'</div>',chapte
 main.innerHTML='<section class="hero">'+$('drawing').innerHTML+'<div class="intro"><div class="eyebrow">英文口试复习　/　ORAL EXAM</div><h1 class="display">历史建筑修复与加固</h1><p class="subtitle">Rehabilitation and Strengthening of Historic Buildings</p><div class="row actions">'+homeActions+'</div>'+readingPosition+'</div></section>'+
 
 `<div class="shortcuts">${Object.keys(tiers).map(t=>link(t+' '+tiers[t]+' · '+countPoints(focusList(t)),'','focus/'+t,'tier tier-'+t)).join('')}${link('待加强 · '+focusList('weak').length,'','focus/weak','tier')}</div>`+
-'<div class="homegrid"><div>'+titleRow('按章复习','<small>'+countPoints(Q)+' 个知识点　·　'+Q.length+' 道口试题</small>')+'<div class="panel">'+topicList+'</div></div>'+
-'<div>'+titleRow('考前重点','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,Q.length)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+progress('已掌握表达',st.known.filter(k=>k.startsWith('2-')).length,cards[2].length)+'<div class="links space">'+link('专业词汇','Layers','word/0-0','lite')+link('速练 10 句','Volume2',startWords(2,'quick'),'lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>' + (N.length-1) + ' 份课件　/　' + P.length + ' 页　/　' + Q.length + ' 道主问题与追问</span></div>';plan(st.plan)}
+`<a class="basic-start" href="#quiz/basic">${icon('Mic')}<span class="grow"><b>基础口试 · ${basics.length} 题</b><small>每章 3 题 · 已练 ${basics.filter(x=>st.done.includes(x.num)).length} 题</small></span><span class="basic-link">开始练习</span>${icon('ChevronRight')}</a>`+
+'<div class="homegrid"><div>'+titleRow('按章复习','<small>'+countPoints(Q)+' 个知识点　·　'+Q.length+' 道分级题</small>')+'<div class="panel">'+topicList+'</div></div>'+
+'<div>'+titleRow('考前重点','', 'Clock3')+'<div id="plan" class="panel quick"></div><div class="panel quick progress">'+titleRow('我的进度',link('收藏 '+st.saved.length,'Bookmark','saved','lite'))+progress('已练口试题',st.done.length,allQuestions.length)+progress('已掌握术语',st.known.filter(k=>k.startsWith('0-')).length,cards[0].length)+progress('已掌握表达',st.known.filter(k=>k.startsWith('2-')).length,cards[2].length)+'<div class="links space">'+link('专业词汇','Layers','word/0-0','lite')+link('速练 10 句','Volume2',startWords(2,'quick'),'lite')+link('查看课件发问','CircleHelp','quiz/asked','lite')+'</div></div></div></div><div class="foot"><span>历史建筑修复课程复习</span><span>' + (N.length-1) + ' 份课件　/　' + P.length + ' 页　/　' + allQuestions.length + ' 道主问题与追问</span></div>';plan(st.plan)}
 function progress(t,n,total){return '<div class="row"><span class="grow">'+t+'</span><b>'+n+' <small>/ '+total+'</small></b></div><div class="track"><i style="width:'+100*n/total+'%"></i></div>'}
 // Focus ratings are self-assessments, independent of completed quizzes.
 const ranked = [...Q].sort((a,b) => a.focus.rank - b.focus.rank);
@@ -277,27 +279,69 @@ function toggleLanguage(){
   }
 }
 
+// The translated sentences follow the same boundaries as the spoken English.
+function splitSpeech(text){
+  return text.replace(/([.?!]) (?=[A-Z])/g,'$1\n').split('\n');
+}
+function pairedText(x,key,from=0,to=undefined){
+  const en=splitSpeech(x[key]),zh=x.zh[key];
+  const question=key==='q', tag=question?'span':'div';
+  return en.map((s,i)=>`<${tag} class="speech-pair" data-part="${key}">
+    <span class="speech-en" lang="en">${esc(s)}</span>
+    <span class="speech-zh" lang="zh-CN">${esc(zh[i])}</span>
+  </${tag}>`).slice(from,to).join('');
+}
+function translationSwitch(){
+  return `<button type="button" class="translation-switch" aria-pressed="${!!st.noTranslation}" onclick="toggleTranslation()">${st.noTranslation?'显示译文':'隐藏译文'}</button>`;
+}
+function toggleTranslation(){
+  st.noTranslation=!st.noTranslation;save();
+  const button=main.querySelector('.translation-switch');
+  button.setAttribute('aria-pressed',String(!!st.noTranslation));
+  button.textContent=st.noTranslation?'显示译文':'隐藏译文';
+  main.classList.toggle('hide-translation',!!st.noTranslation);
+}
+function listenTo(x,key,label){
+  return btn(label,'Volume2',"speak(byQ['"+x.num+"']."+key+")",'lite');
+}
+function followUp(x){
+  return `<details class="follow-question"><summary>考官追问</summary>
+    ${pairedText(x,'u')}
+    ${listenTo(x,'u','听追问')}${languageAid(x,true)}
+    <details class="follow-response"><summary>追问参考回答</summary>
+      ${pairedText(x,'v')}${listenTo(x,'v','听回答')}
+    </details>
+  </details>`;
+}
+function fullAnswer(x){
+  return `<details class="model-response"><summary>示范答案</summary>
+    ${pairedText(x,'a')}${listenTo(x,'a','听主答')}${comparison(x)}
+  </details>`;
+}
+function focusAnswer(x){
+  const length=splitSpeech(x.focus.en).length;
+  return `<div class="point-answer"><div class="bar"><b>口试短答</b>${listenTo(x,'focus.en','听短答')}</div>
+    ${pairedText(x,'a',0,length)}
+    ${x.a===x.focus.en?'':`<details class="extend-answer"><summary>继续看完整回答</summary>
+    ${pairedText(x,'a',length)}${listenTo(x,'a','听完整回答')}</details>`}
+  </div>`;
+}
+
 function focusCard(x,mode,list) {
   const p=x.focus,i=list.indexOf(x);
   const turn=(step,ic,label)=>list[i+step]
     ?link(icon(ic)+'<span>'+label+'</span>','',focusLink(mode,list[i+step]),'lite')
     :'<span></span>';
-  const audio=(field,label)=>btn(label,'Volume2',"speak(byQ['"+x.num+"']."+field+")",'lite');
+
   return `<article class="panel section quiz focus-card">
     <div class="row">${badge(x)}<small>${x.num} · ${x.t} · ${x.kind==='自拟'?'模拟题':x.kind}</small>
     <span class="point-pos">${i+1} / ${list.length}</span></div>
     <h2>${x.code}　${esc(p.name)}</h2>
-    <p class="point-question" lang="en">${esc(x.q)}</p>
+    <div class="row speech-options">${listenTo(x,'q','听题')}${translationSwitch()}</div>
+    <div class="point-question">${pairedText(x,'q')}</div>
     ${/看图/.test(x.kind)?questionImage(x.refs[0]):''}
     ${languageAid(x)}
-    <div class="point-answer"><div class="bar"><b>口试短答</b>${audio('focus.en','听短答')}</div>
-    <p>${esc(p.zh)}</p><p class="en" lang="en">${esc(p.en)}</p></div>
-
-    ${comparison(x)}
-    <details><summary>${x.a===p.en?'练习追问':'展开英文示范与追问'}</summary>
-      ${x.a===p.en?'':`<p lang="en" class="en">${esc(x.a)}</p>${audio('a','听主答')}`}
-      <p class="en" lang="en"><strong>${esc(x.u)}</strong></p>${languageAid(x,true)}<p class="en" lang="en">${esc(x.v)}</p>
-    </details>
+    ${focusAnswer(x)}${comparison(x)}${followUp(x)}
     <div class="point-eval">${btn('待加强','RotateCcw',"ratePoint('weak')")}
       ${btn('能脱稿说','CircleCheck',"ratePoint('ready')",'btn primary')}</div>
     <div class="point-turn">${turn(-1,'ChevronLeft','上一个')}<small>${focusStatus(x)||'自评后自动前进'}</small>${turn(1,'ChevronRight','下一个')}</div>
@@ -317,7 +361,7 @@ function note(i){
   const points=list.map(x=>`<section class="concept">
     <div class="row">${badge(x)}<h3 class="grow">${x.code}　${esc(x.z)}</h3>${bookmark(x.num)}</div>
     ${x.table?comparison(x):`<p>${esc(x.h)}</p><p lang="en" class="en">${esc(x.focus.en)}</p>`}
-    ${x.num==='Q60'?`<p lang="en">${esc(x.q)}</p>`:''}
+    ${x.num==='Q60'?pairedText(x,'q'):''}
     <div class="row">${link('口答练习','Mic','quiz/t'+i+'/'+x.num,'lite')}
     ${link('自测','CircleCheck',focusLink(x.focus.level,x),'lite')}
     <details class="sources"><summary>课件原图 · ${x.refs.length}</summary>${refs(x.refs)}</details></div>
@@ -326,7 +370,7 @@ function note(i){
   main.innerHTML=head('知识梳理','按复习稿编号排列，点开课件原图可查看中英对照。',btn('搜索知识点','Search',"findAll('note')"))+
   `<div class="split">${menu}<article class="panel section"><div class="kicker">CHAPTER ${i+1}　/　${english[i]}</div>
   <h2>${topics[i]}</h2><div class="row space"><small class="grow">${countPoints(list)} 个知识点 · ${list.length} 道题</small>
-  ${link('本章词汇','Layers',startWords(0,String(i+1)),'lite')}${link('练习本章','Play','quiz/t'+i,'btn primary')}</div>${points}
+  ${link('基础 3 题','Mic','quiz/b'+i,'lite')}${link('本章词汇','Layers',startWords(0,String(i+1)),'lite')}${link('练习本章','Play','quiz/t'+i,'btn primary')}</div>${points}
   <div class="foot">${link('下一章 · '+topics[next],'ChevronRight','note/'+next,'lite')}</div></article></div>`;
 }
 function reader(key) {
@@ -497,22 +541,38 @@ function readPageEnglish() {
   const page = byKey[st.page];
   speak([page.extra, ...page.en].filter(Boolean).join(' '));
 }
-const modes={all:'全部 '+Q.length+' 题',fA:'A 必会',fB:'B 理解',fC:'C 了解',f10:'重点 · 10 分钟',f30:'重点 · 30 分钟',f90:'重点 · 90 分钟',asked:'课件发问',saved:'我的收藏',...Object.fromEntries(groups.map((g,i)=>['t'+i,topics[topicIds[i]]]))};
+const modes={all:'全部 '+allQuestions.length+' 题',basic:'基础 30 题',core:'分级 60 题',fA:'A 必会',fB:'B 理解',fC:'C 了解',f10:'重点 · 10 分钟',f30:'重点 · 30 分钟',f90:'重点 · 90 分钟',asked:'课件发问',saved:'我的收藏',...Object.fromEntries(groups.map((g,i)=>['t'+i,'分级 · '+chapter(i)])),...Object.fromEntries(groups.map((g,i)=>['b'+i,'基础 · '+chapter(i)]))};
 function quizList(mode){
 if(mode.startsWith('f'))return focusList(mode.slice(1));
-return Q.filter(x=>mode==='all'||mode==='asked'&&/课|原题/.test(x.kind)||mode==='saved'&&st.saved.includes(x.num)||mode==='t'+groups.indexOf(x.t))}
+if(mode==='all')return allQuestions;
+if(mode==='core')return Q;
+if(mode==='basic')return basics;
+if(mode.startsWith('b'))return basics.filter(x=>mode==='b'+groups.indexOf(x.t));
+if(mode==='saved')return allQuestions.filter(x=>st.saved.includes(x.num));
+return Q.filter(x=>mode==='asked'&&/课|原题/.test(x.kind)||mode==='t'+groups.indexOf(x.t))}
 let activeQ,queue=[],qindex=0;
 function quiz(mode,num){mode=Object.hasOwn(modes,mode)?mode:'all';queue=quizList(mode);qindex=Math.max(0,queue.findIndex(x=>x.num===num));let x=activeQ=queue[qindex];st.mode=mode;
-if(x)st.q=x.num;save();let top=head('模拟口试','先用英文作答，再看提示与示范。追问建议用 20 秒回答。',btn('随机抽题','Shuffle','mixQ()'));
+if(x)st.q=x.num;save();let top=head(x?.related?'基础口试':'模拟口试',x?.related?'用一两句英语回答，再举例。':'先开口回答，再看示范与追问。',btn('随机抽题','Shuffle','mixQ()'));
 let filter='<div class="row quiz-picker"><select aria-label="选择题组" onchange="goto(\'quiz/\'+this.value)">'+Object.entries(modes).map(([k,t])=>option(k,t,mode)).join('')+'</select>'+(x?'<select aria-label="选择英文题" class="grow" onchange="goto(\'quiz/\'+st.mode+\'/\'+this.value)">'+queue.map(y=>option(y.num,y.code+'　'+y.z+' · '+y.q,x.num)).join('')+'</select>':'')+'</div>';
 if(!x){main.innerHTML=top+filter+'<div class="space">'+empty('还没有收藏的题目。点题目右上角的书签即可收藏。',link('浏览全部题目','List','quiz/all'))+'</div>';return}
 let index=topicIds[groups.indexOf(x.t)];rest=st.limit;
-main.innerHTML=top+filter+'<section class="panel section quiz space"><div class="row"><span class="tag">'+x.code+'　'+x.t+'</span>'+link(badge(x),'',focusLink(x.focus.level,x),'tier-link')+'<small>'+x.kind+'</small><span class="grow"></span>'+btn('听题','Volume2','speak(activeQ.q)','lite')+bookmark(x.num)+'</div><h2 lang="en" class="question">'+esc(x.q)+'</h2>'+(/看图/.test(x.kind)?questionImage(x.refs[0]):'')+languageAid(x)+
+const basic=!!x.related;
+const related=basic?byQ[x.related]:null;
+main.innerHTML=top+filter+`<section class="panel section quiz space">
+  <div class="row"><span class="tag">${x.code}　${x.t}</span>
+    ${basic?'':link(badge(x),'',focusLink(x.focus.level,x),'tier-link')}
+    <small>${x.kind}</small></div>
+  <div class="row speech-options">${listenTo(x,'q','听题')}${translationSwitch()}<span class="grow"></span>${bookmark(x.num)}</div>
+  <h2 class="question">${pairedText(x,'q')}</h2>
+  ${/看图/.test(x.kind)?questionImage(x.refs[0]):''}${languageAid(x)}`+
 '<div class="row"><span id="clock" class="timer"></span><select aria-label="设定时间" onchange="st.limit=+this.value;save();resetClock()">'+[20,30,45,60,90].map(n=>option(n,n+' 秒',st.limit)).join('')+'</select>'+btn('开始计时','Play','timer()','btn primary start')+square('RotateCcw','重置计时','resetClock()')+'<small id="timeTip"></small></div><div class="track"><i id="gauge"></i></div><div class="space">'+
-'<details><summary>中文题意与提示</summary><div class="hint"><b>'+x.z+'</b><p>'+x.h+'</p></div></details>'+
-'<details><summary>考官追问</summary><p lang="en" class="en">'+esc(x.u)+'</p>'+btn('朗读追问','Volume2','speak(activeQ.u)','lite')+languageAid(x,true)+'</details>'+
-'<details><summary>英文示范与追问参考</summary><div class="hint"><div class="row"><b class="grow">Sample answer</b>'+btn('听主答','Volume2','speak(activeQ.a)','lite')+'</div><p class="en" lang="en">'+esc(x.a)+'</p>'+comparison(x)+'<b>'+esc(x.u)+'</b><p class="en" lang="en">'+esc(x.v)+'</p><small>练习用示范，非教师标准答案。自查有没有讲出机制、证据和局限。</small></div></details></div>'+
-'<div class="foot">'+btn('上一题','ChevronLeft','nextQ(-1)')+'<small>'+(qindex+1)+' / '+queue.length+'</small><span class="grow"></span><span id="donebutton"></span>'+btn('下一题','ChevronRight','nextQ(1)','btn primary')+'</div></section><div class="panel pad space">'+titleRow('回看依据',link('章节笔记','BookOpen','note/'+index,'lite'))+refs(x.refs)+'</div>';paintClock();donebutton()}
+  (basic?'':'<details><summary>答题要点</summary><div class="hint"><b>'+esc(x.z)+'</b><p>'+esc(x.h)+'</p></div></details>')+
+  fullAnswer(x)+followUp(x)+
+  `<small>自拟示范答案，供口试练习使用。</small></div>
+  <div class="foot">${btn('上一题','ChevronLeft','nextQ(-1)')}<small>${qindex+1} / ${queue.length}</small><span class="grow"></span><span id="donebutton"></span>${btn('下一题','ChevronRight','nextQ(1)','btn primary')}</div></section>
+  <div class="panel pad space">${titleRow(basic?'关联复习':'回看依据',link('章节笔记','BookOpen','note/'+index,'lite'))}
+  ${basic?link('进阶练习 · '+related.z,'ChevronRight','quiz/core/'+related.num,'lite'):''}${refs(x.refs)}</div>`;
+paintClock();donebutton()}
 function donebutton(){$('donebutton').innerHTML=btn(st.done.includes(st.q)?'已练习':'标记已练','CircleCheck','toggle(st.done,st.q);donebutton()',st.done.includes(st.q)?'btn good':'btn')}
 function nextQ(n){goto('quiz/'+st.mode+'/'+queue[(qindex+n+queue.length)%queue.length].num)}
 function mixQ(){if(queue.length<2){toast('此题组没有其他题目');return}nextQ(1+Math.floor(Math.random()*(queue.length-1)))}
@@ -606,17 +666,17 @@ function sayWord(example=false){
 const searchable=[];
 
 topics.forEach((t,i)=>searchable.push(['note/'+i,'第 '+(i+1)+' 章',t,Q.filter(x=>x.t===t).map(x=>[x.code,x.z,x.h,x.focus.en,x.table?.flat().join(' ')].join(' ')).join(' ')]));
-for(let x of Q)searchable.push(['quiz/all/'+x.num,x.num,x.q,[x.code,x.t,x.z,x.h,x.a,x.u,x.v,x.table?.flat().join(' '),x.language.terms.flat().join(' '),...x.language.lead,...x.language.follow].join(' ')]);
+for(let x of allQuestions)searchable.push([(x.related?'quiz/basic/':'quiz/all/')+x.num,x.num,x.q,[x.code,x.t,x.z,x.h,x.a,x.u,x.v,...Object.values(x.zh).flat(),x.table?.flat().join(' '),x.language.terms.flat().join(' '),...x.language.lead,...x.language.follow].join(' ')]);
 cards.forEach((a,g)=>a.forEach((r,i)=>searchable.push(['word/'+g+'-'+i,'闪卡',r[0]+' · '+r[1],[r[2],r[3],g===2?situations[r[4]-1]:g===0?topics[r[4]-1]:''].join(' ')])));
 reindexPages();
 function findAll(scope='all'){
 dlg.className='';dlg.innerHTML='<div class="row pad">'+icon('Search')+'<input type="search" id="global" aria-label="搜索所有资料" placeholder="搜索中英文、题号或页码" class="input grow" oninput="updateSearch()">'+square('X','关闭','dlg.close()')+'</div><div class="row" style="padding:10px 16px"><select id="scope" aria-label="搜索范围" onchange="updateSearch()">'+[['all','全部资料'],['note','章节笔记'],['quiz','口试题'],['page','课件页'],['word','闪卡']].map(([k,t])=>option(k,t,scope)).join('')+'</select><small id="hits"></small></div><div class="results" id="matches"></div>';dlg.showModal();$('global').focus();updateSearch()}
 function updateSearch(){let text=$('global').value.trim().toLowerCase(),type=$('scope').value;let arr=searchable.filter(a=>(type==='all'||a[0].startsWith(type+'/'))&&a.slice(1).join(' ').toLowerCase().includes(text));if(text)arr.sort((a,b)=>rank(b)-rank(a));function rank(a){return (a[1].toLowerCase()===text?5:0)+(a[2].toLowerCase().includes(text)?2:0)}
 $('hits').textContent=arr.length+' 条结果';$('matches').innerHTML=arr.map(([to,id,t,sub])=>{let i=Math.max(0,sub.toLowerCase().indexOf(text)-16);return '<a class="item tight" href="#'+to+'" onclick="dlg.close()"><span class="tag soft">'+id+'</span><div class="grow"><strong>'+esc(t)+'</strong><small>'+esc(sub.slice(i,i+67))+'</small></div>'+icon('ChevronRight')+'</a>'}).join('')||empty('没有找到，试试更短的关键词。');$('matches').scrollTop=0}
-function saved(){let qs=Q.filter(x=>st.saved.includes(x.num));main.innerHTML=head('我的收藏','收藏的课件、问题和闪卡保存在当前浏览器中。',qs.length?link('练习收藏题','Mic','quiz/saved','btn primary'):'')+(st.saved.length?'<div class="panel">'+st.saved.slice().reverse().map(id=>{
+function saved(){let qs=allQuestions.filter(x=>st.saved.includes(x.num));main.innerHTML=head('我的收藏','收藏的课件、问题和闪卡保存在当前浏览器中。',qs.length?link('练习收藏题','Mic','quiz/saved','btn primary'):'')+(st.saved.length?'<div class="panel">'+st.saved.slice().reverse().map(id=>{
 let x=byQ[id],p=byKey[id],card=cards[id[1]]?.[+id.slice(3)];
 return '<div class="item tight">'+bookmark(id)+'<div class="grow">'+(x?qlink(x,'saved',x.q):p?tiny('page/'+id,id,N[p.i]+' · '+p.title):card?tiny('word/'+id.slice(1),'闪卡',card[0]+'　'+card[1]):'')+'</div></div>'}).join('')+'</div>':empty('还没有收藏。使用题目、课件或闪卡右上角的书签，留待考前复习。',link('开始口试练习','Mic','quiz','btn primary')))}
-function render(){halt();if(dlg.open)dlg.close();let [tab,a,b]=location.hash.slice(1).split('/');tab=tab||'home';const previousRoute=route;if(tab==='page'&&previousRoute!=='page')pageOrigin=route==='focus'?currentFocusRoute():route==='quiz'?'quiz/'+st.mode+'/'+st.q:route==='note'?'note/'+st.note:'';route=tab;
+function render(){halt();main.classList.toggle('hide-translation',!!st.noTranslation);if(dlg.open)dlg.close();let [tab,a,b]=location.hash.slice(1).split('/');tab=tab||'home';const previousRoute=route;if(tab==='page'&&previousRoute!=='page')pageOrigin=route==='focus'?currentFocusRoute():route==='quiz'?'quiz/'+st.mode+'/'+st.q:route==='note'?'note/'+st.note:'';route=tab;
 $('nav').innerHTML=nav.map(([k,t])=>link(t,'',k,'navlink '+(k===tab?'active':''))).join('');document.querySelector('.tools .square').classList.toggle('active',tab==='saved');
 if(tab==='focus'){
   focusReview(a,b);

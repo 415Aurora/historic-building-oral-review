@@ -1,4 +1,4 @@
-const { Q, P, N, notes, vocab, more } = {
+const { Q, P, N, notes, vocab, more, basics } = {
   "Q": [
     {
       "num": "Q01",
@@ -47,6 +47,22 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "In the case of a window, I would first check which parts are sound.",
           "以窗户为例，我会先检查哪些部分完好。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "遗产保护应遵循哪四项原则？"
+        ],
+        "a": [
+          "尽量少干预，最大限度地保留历史价值。",
+          "新增部分应能与原物区分，并尽可能做到可逆。",
+          "以受损的窗户为例，我会保留完好的窗框，记录修复过程，并在更换的部件上做不显眼的标记。"
+        ],
+        "u": [
+          "你会怎样把这些原则用于一扇受损的窗户？"
+        ],
+        "v": [
+          "我会保留完好的窗框，修补受损部位，并记录新增的部件。"
         ]
       }
     },
@@ -101,6 +117,22 @@ const { Q, P, N, notes, vocab, more } = {
           "By anastylosis, I mean reassembling the surviving original pieces.",
           "我说的原构件归安，是将留存的原构件重新组装。"
         ]
+      },
+      "zh": {
+        "q": [
+          "《威尼斯宪章》要求我们尊重哪些历史证据？"
+        ],
+        "a": [
+          "要尊重原有实物、档案记录和后期形成的有价值的历史层次。",
+          "补配部分应与整体协调，同时能够辨认。",
+          "在考古遗址中，原构件归安是把留存下来的原构件重新组装起来。"
+        ],
+        "u": [
+          "什么是原构件归安？"
+        ],
+        "v": [
+          "指把留存的原构件重新组装起来。"
+        ]
       }
     },
     {
@@ -146,6 +178,22 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "In the limiting case, we could neglect its contribution.",
           "在极限情况下，可以忽略它的贡献。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "新旧构件的峰值承载力可以直接相加吗？"
+        ],
+        "a": [
+          "原构件可能已经承受了一部分荷载。",
+          "要核查连接部位怎样传力，以及新旧两部分能否同时达到各自的极限。"
+        ],
+        "u": [
+          "如果原构件剩余的承载力很小，怎么办？"
+        ],
+        "v": [
+          "课件讨论了一种极限情况，即忽略原构件对总承载力的贡献。",
+          "另一个极端是原构件单独就几乎能满足承载力需求。"
         ]
       }
     },
@@ -196,6 +244,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "I need to check whether conditions have changed since the last survey.",
           "我需要确认上次调查后情况是否发生了变化。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "你会怎样组织一项修复工程？"
+        ],
+        "a": [
+          "我会先审阅鉴定报告并到现场核实，再设计、实施干预措施，最后检查实际效果。"
+        ],
+        "u": [
+          "为什么读完报告还要去现场？"
+        ],
+        "v": [
+          "我需要核实报告记录的情况是否仍与建筑现状相符。"
         ]
       }
     },
@@ -249,6 +311,25 @@ const { Q, P, N, notes, vocab, more } = {
           "To test the scour hypothesis, I would compare riverbed surveys over time.",
           "为验证冲刷假设，我会比较不同时期的河床测量结果。"
         ]
+      },
+      "zh": {
+        "q": [
+          "你会如何加固这座廊桥？"
+        ],
+        "a": [
+          "我能看到拱圈和墙体上都有裂缝。",
+          "在决定怎样修补砌体之前，我会先检查是否存在位移和冲刷。",
+          "我会对比桥的两侧，测量桥墩，并监测裂缝宽度。",
+          "如果支承部位仍在移动，我会先将其稳定下来。",
+          "之后可以用相容的砂浆重新勾填开口的灰缝，并监测修复效果。"
+        ],
+        "u": [
+          "这张照片能证明裂缝是冲刷造成的吗？"
+        ],
+        "v": [
+          "不能。",
+          "我会对比不同时期的河床测量结果、桥墩标高和裂缝监测读数。"
+        ]
       }
     },
     {
@@ -300,6 +381,22 @@ const { Q, P, N, notes, vocab, more } = {
           "Settlement is one possibility. I would also check the loading history.",
           "沉降是一种可能，我还会核查以往的荷载情况。"
         ]
+      },
+      "zh": {
+        "q": [
+          "检查砌体墙时，你会留意哪些病害？"
+        ],
+        "a": [
+          "我会留意受潮、霉变、剥落、砂浆劣化、泛盐和开裂。",
+          "水分蒸发时，盐分会结晶析出。"
+        ],
+        "u": [
+          "斜裂缝有可能是沉降造成的吗？"
+        ],
+        "v": [
+          "有可能。",
+          "除了考虑地震作用，我还会核查各处的标高差和以往的位移记录。"
+        ]
       }
     },
     {
@@ -349,6 +446,21 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "A shaking table can reproduce ground motion.",
           "振动台可以模拟地面运动。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "砌体常用哪些室内试验？"
+        ],
+        "a": [
+          "抗压、抗剪和抗弯试验分别测定相应的抵抗能力。",
+          "拟静力循环试验反映反复加载下的表现，振动台试验反映动力响应。"
+        ],
+        "u": [
+          "哪种试验可以模拟地面运动？"
+        ],
+        "v": [
+          "振动台试验。"
         ]
       }
     },
@@ -420,6 +532,25 @@ const { Q, P, N, notes, vocab, more } = {
           "A rebound reading is indirect, so local calibration is essential.",
           "回弹读数属于间接测量，所以需要针对当地材料进行校准。"
         ]
+      },
+      "zh": {
+        "q": [
+          "你会如何选择砌体原位检测方法？"
+        ],
+        "a": [
+          "要根据需要测定的性能选择试验方法。",
+          "回弹读数需要校准，砂浆可用贯入法，受压性能可用扁千斤顶法，抗剪性能可用对角斜压法。",
+          "例如，我会用现场取样的试验结果核对回弹法估算的强度。",
+          "我还会记录含水情况，并选取多个有代表性的测点。"
+        ],
+        "u": [
+          "能根据回弹读数直接得出整面墙的强度吗？"
+        ],
+        "v": [
+          "不能。",
+          "回弹法是对表层性能的间接测量。",
+          "墙体强度还受砂浆、砌体咬合情况和组砌方式的影响。"
+        ]
       }
     },
     {
@@ -471,6 +602,23 @@ const { Q, P, N, notes, vocab, more } = {
           "The same ground motion acts differently on walls with different orientations.",
           "同一地震动对不同朝向的墙作用不同。"
         ]
+      },
+      "zh": {
+        "q": [
+          "地震振动的方向会怎样影响砌体的破坏形式？"
+        ],
+        "a": [
+          "平行于墙面的振动可能引起面内剪切裂缝。",
+          "垂直于墙面的振动会使墙体发生面外弯曲，甚至倾覆。",
+          "面内破坏可能留下斜裂缝或阶梯形裂缝。",
+          "评估面外稳定性时，我会检查与该墙相交的横向墙段以及楼盖与墙体之间的拉结。"
+        ],
+        "u": [
+          "为什么同一次地震中两面墙的破坏形式可能不同？"
+        ],
+        "v": [
+          "两面墙的朝向和约束条件不同，所以同一地震动对它们产生的作用也不同。"
+        ]
       }
     },
     {
@@ -521,6 +669,22 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "The deposits may return if water keeps carrying salts to the surface.",
           "如果水持续将盐分带到表面，泛盐就可能复发。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "你会如何处理历史砌体的盐害和裂缝？"
+        ],
+        "a": [
+          "先控制水分来源，在局部试验清洗方法。",
+          "敷贴可以吸出盐分。",
+          "在选择填缝、灌浆、外贴网或局部置换之前，应先检查裂缝是否仍在发展。"
+        ],
+        "u": [
+          "白色沉积物为什么会再次出现？"
+        ],
+        "v": [
+          "水分可能把更多可溶盐带到表面。"
         ]
       }
     },
@@ -575,6 +739,23 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "A weak substrate can limit how much force the fibres carry.",
           "基材薄弱会限制纤维所能承担的力。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "如何根据砌体的破坏形式选择加固方法？"
+        ],
+        "a": [
+          "我会根据墙体受力需求选择加固面层或纤维增强复合材料，用型钢加固新开洞口，并通过拉结件或圈梁加强建筑的整体连接。",
+          "钢筋混凝土面层可提高抗压和抗剪能力。",
+          "配筋网砂浆面层可用于抗剪。",
+          "采用纤维增强复合材料抗剪或抗弯时，我会检查锚固情况和脱黏风险。"
+        ],
+        "u": [
+          "哪些因素可能限制纤维增强复合材料的加固效果？"
+        ],
+        "v": [
+          "基材薄弱或锚固不良可能导致纤维尚未充分发挥强度就发生脱黏。"
         ]
       }
     },
@@ -632,6 +813,23 @@ const { Q, P, N, notes, vocab, more } = {
           "Changing the floor changes both mass and stiffness.",
           "更换楼盖会同时改变质量和刚度。"
         ]
+      },
+      "zh": {
+        "q": [
+          "西南一楼的这些加固构造分别起什么作用？"
+        ],
+        "a": [
+          "角钢能让荷载绕过洞口传递。",
+          "配筋砂浆面层能提高墙体抗剪能力，拉结件和转角构造柱有助于建筑各部分共同受力。",
+          "我还会检查独立墙的侧向约束、叠合楼板在砌体上的支承情况，以及加宽后的基础如何承接墙体荷载。"
+        ],
+        "u": [
+          "把木楼盖换成混凝土楼板会带来什么变化？"
+        ],
+        "v": [
+          "质量和刚度都会改变。",
+          "我会重新评估支承和连接部位。"
+        ]
       }
     },
     {
@@ -682,6 +880,22 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "If access is limited, I would consider a self-balancing test.",
           "若操作空间受限，我会考虑自平衡试验。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "如何在楼板与墙体交界处，原位测定垂直于水平灰缝方向的弯拉强度？"
+        ],
+        "a": [
+          "我会利用扳手法测得的破坏弯矩，结合有效截面估算垂直于水平灰缝方向的弯拉强度。",
+          "我会分离出一块有代表性的砌块，在已知力臂处施加可测量的力，并记录破坏位置。",
+          "我会在多处重复试验，并报告结果的离散程度。"
+        ],
+        "u": [
+          "如果楼板的约束使扳手无法使用，怎么办？"
+        ],
+        "v": [
+          "我会考虑采用能反映实际约束条件的自平衡侧向加载装置。"
         ]
       }
     },
@@ -735,6 +949,22 @@ const { Q, P, N, notes, vocab, more } = {
           "A good example is the added tie column at the corner.",
           "一个典型例子是转角处增设的构造柱。"
         ]
+      },
+      "zh": {
+        "q": [
+          "怎样改善纵墙与横墙之间的连接？"
+        ],
+        "a": [
+          "我会检查墙角的咬槎情况，将拉结件锚入完好的砌体，使两面墙共同受力。",
+          "如果原有咬合较差，可以用圈梁连接构造柱来改善整体连接。",
+          "我会核查锚固情况，并评估对历史原物的影响。"
+        ],
+        "u": [
+          "现场哪个构造可以说明这种做法？"
+        ],
+        "v": [
+          "西南一楼在转角增设的构造柱有助于拉结两面相交的墙。"
+        ]
       }
     },
     {
@@ -787,6 +1017,23 @@ const { Q, P, N, notes, vocab, more } = {
           "Even strong anchors need a continuous load path through the floor.",
           "即使锚固很牢，楼盖内也需要连续的传力路径。"
         ]
+      },
+      "zh": {
+        "q": [
+          "怎样改善楼板与支承墙之间的连接？"
+        ],
+        "a": [
+          "我会检查支承长度和锚固情况。",
+          "楼盖必须能传递水平力，并约束墙体的面外位移。",
+          "我会沿楼板及其连接部位追踪传力路径。",
+          "必要时我会增设可靠锚固的拉结件，并检查滑移和砌体局部破坏的风险。"
+        ],
+        "u": [
+          "为什么还要检查楼盖本身？"
+        ],
+        "v": [
+          "即使局部锚固很牢，楼盖的水平传力能力不足仍可能使传力路径中断。"
+        ]
       }
     },
     {
@@ -837,6 +1084,21 @@ const { Q, P, N, notes, vocab, more } = {
           "For example, inadequate cover leaves the steel more exposed.",
           "例如，保护层不足会使钢筋更容易受到外界侵蚀。"
         ]
+      },
+      "zh": {
+        "q": [
+          "哪些因素决定混凝土的耐久性？"
+        ],
+        "a": [
+          "耐久性取决于材料、构造细节和暴露环境。",
+          "主要风险有碳化、氯离子诱发的锈蚀、碱骨料反应、冻融损伤和硫酸盐侵蚀。"
+        ],
+        "u": [
+          "能举一个构造不当的例子吗？"
+        ],
+        "v": [
+          "保护层厚度不足会使钢筋更靠近暴露在外的混凝土表面。"
+        ]
       }
     },
     {
@@ -886,6 +1148,23 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "I would compare the carbonation depth with the depth of the steel.",
           "我会比较碳化深度和钢筋埋深。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "碳化和氯盐如何导致钢筋锈蚀？"
+        ],
+        "a": [
+          "碳化会降低混凝土的 pH 值，氯离子则可能局部破坏钝化膜。",
+          "锈蚀产物膨胀会导致保护层开裂、剥落。",
+          "钢筋一旦失去保护，水分和氧气就能使锈蚀持续发展。",
+          "截面损失会削弱钢筋，周围混凝土受损还会降低钢筋与混凝土之间的黏结性能。"
+        ],
+        "u": [
+          "如何判断是哪种机理在起作用？"
+        ],
+        "v": [
+          "将碳化深度和氯离子浓度沿深度的分布，与实测钢筋埋深进行对照。"
         ]
       }
     },
@@ -939,6 +1218,21 @@ const { Q, P, N, notes, vocab, more } = {
           "Sound areas give us a reference for comparison.",
           "完好区域可以提供对照基准。"
         ]
+      },
+      "zh": {
+        "q": [
+          "你会怎样结合现场调查、检测和监测？"
+        ],
+        "a": [
+          "我会绘制病害分布图，用无损检测对混凝土进行筛查，再取样验证结果。",
+          "持续监测可以判断位移是否仍在发展。"
+        ],
+        "u": [
+          "为什么看起来完好的区域也要取样？"
+        ],
+        "v": [
+          "这些样本能作为对照，帮助解释可疑区域的检测结果。"
+        ]
       }
     },
     {
@@ -991,6 +1285,22 @@ const { Q, P, N, notes, vocab, more } = {
           "The patch may fail again if the source of corrosion remains.",
           "如果腐蚀源仍在，修补区域可能再次损坏。"
         ]
+      },
+      "zh": {
+        "q": [
+          "如何修复因钢筋锈蚀而受损的混凝土？"
+        ],
+        "a": [
+          "先控制病害来源，清除疏松混凝土，评估并处理钢筋，再用相容材料恢复保护层。",
+          "制定局部修补方案前，我会检查污染范围，并测量钢筋截面损失。",
+          "修复后，我会监测是否再次开裂。"
+        ],
+        "u": [
+          "为什么修补部位可能再次失效？"
+        ],
+        "v": [
+          "水分或氯离子可能仍能到达钢筋表面，使锈蚀继续发展。"
+        ]
       }
     },
     {
@@ -1041,6 +1351,23 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "Width alone cannot tell us how the crack affects load transfer.",
           "仅凭宽度无法判断裂缝对传力的影响。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "如何判断开裂构件应采用封缝、注浆还是加固？"
+        ],
+        "a": [
+          "我会分别判断裂缝是否仍在发展，以及它对结构受力有多大影响。",
+          "稳定的表面裂缝可能只需要封闭。",
+          "对于结构性裂缝，应先评估，再决定是否注浆或加固。"
+        ],
+        "u": [
+          "仅凭裂缝宽度就能选择修复方法吗？"
+        ],
+        "v": [
+          "不能。",
+          "我还需要了解开裂的原因、裂缝发展过程及其对传力的影响。"
         ]
       }
     },
@@ -1093,6 +1420,22 @@ const { Q, P, N, notes, vocab, more } = {
           "The shape may remain even after much of the metal has been lost.",
           "即使金属已大量流失，外形仍可能保持。"
         ]
+      },
+      "zh": {
+        "q": [
+          "历史建筑中的铁件和钢构件会发生哪些类型的腐蚀？"
+        ],
+        "a": [
+          "潮湿环境有利于电化学腐蚀。",
+          "不同金属接触可形成电偶，缝隙中也容易积水。",
+          "铸铁发生石墨化腐蚀后，外观看起来可能仍然完好。"
+        ],
+        "u": [
+          "为什么判断石墨化腐蚀时，外观可能有误导性？"
+        ],
+        "v": [
+          "即使完好的金属已经流失，残留的石墨也可能维持原来的轮廓。"
+        ]
       }
     },
     {
@@ -1144,6 +1487,21 @@ const { Q, P, N, notes, vocab, more } = {
           "I would also check compatibility with the existing paint.",
           "我还会检查与原有涂层的相容性。"
         ]
+      },
+      "zh": {
+        "q": [
+          "防护涂层的各层分别起什么作用？"
+        ],
+        "a": [
+          "先做好表面处理。",
+          "底漆负责附着在金属上，中间漆形成屏障，面漆提供耐候性和颜色。"
+        ],
+        "u": [
+          "处理历史钢构件时，还要考虑什么？"
+        ],
+        "v": [
+          "应检查与留存旧漆的相容性、外观效果，以及日后去除涂层是否会损伤原材料。"
+        ]
       }
     },
     {
@@ -1194,6 +1552,20 @@ const { Q, P, N, notes, vocab, more } = {
           "Earlier repairs may have changed the load path.",
           "早期修缮可能改变了传力路径。"
         ]
+      },
+      "zh": {
+        "q": [
+          "历史建筑为什么可能需要改造加固？"
+        ],
+        "a": [
+          "我会考虑原有设计和施工质量、抗震设防不足、材料强度低、长期劣化和以往的干预措施。"
+        ],
+        "u": [
+          "为什么需要调查早期修缮情况？"
+        ],
+        "v": [
+          "早期修缮可能改变了结构刚度、连接方式或传力路径。"
+        ]
       }
     },
     {
@@ -1243,6 +1615,23 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "A material test alone cannot predict how the building will respond.",
           "仅靠材料试验无法预测整栋建筑的反应。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "你会从哪些层面评估保护性加固方案？"
+        ],
+        "a": [
+          "我会从材料、单个构件和整体结构三个层面评估。",
+          "对于强度低且已经受损的构件，我会考虑可恢复式加固。",
+          "我会先测试材料相容性和黏结性能，再检查构件承载力与变形，最后追踪水平荷载的传力路径。",
+          "我还会考虑日后再次修缮时，如何恢复原有构件的状态。"
+        ],
+        "u": [
+          "为什么材料试验成功还不够？"
+        ],
+        "v": [
+          "材料试验无法说明构件将如何破坏，也无法说明建筑中的连接部位会如何重新分配荷载。"
         ]
       }
     },
@@ -1312,6 +1701,22 @@ const { Q, P, N, notes, vocab, more } = {
           "The steel example deals with fatigue under repeated loading.",
           "钢构件的例子针对反复荷载下的疲劳问题。"
         ]
+      },
+      "zh": {
+        "q": [
+          "你能为每类构件各举一种加固方法吗？"
+        ],
+        "a": [
+          "例如，混凝土构件可用 FRP 包裹，砌体可加设配筋砂浆面层，胶合木可加强螺栓节点，容易发生疲劳的钢构件可用 CFRP 加固。",
+          "砌体还可以用工程水泥基复合材料或 FRP 加固。",
+          "具体选择取决于破坏模式，以及加固材料与原材料的相容性。"
+        ],
+        "u": [
+          "哪个例子针对反复荷载的作用？"
+        ],
+        "v": [
+          "钢构件的例子利用碳纤维增强材料改善疲劳性能。"
+        ]
       }
     },
     {
@@ -1361,6 +1766,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "An overly stiff patch can concentrate stress in the weaker material.",
           "过硬的修补层会使应力集中在较弱的材料中。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "怎样检查材料的相容性？"
+        ],
+        "a": [
+          "将修补材料的刚度、吸水性和组成与原材料比较，分别检查力学、物理和化学相容性。"
+        ],
+        "u": [
+          "为什么刚度很大的修补材料可能不合适？"
+        ],
+        "v": [
+          "它可能使应力集中在较弱的原材料中。"
         ]
       }
     },
@@ -1414,6 +1833,22 @@ const { Q, P, N, notes, vocab, more } = {
           "Friction depends partly on how firmly the surfaces are pressed together.",
           "摩擦力部分取决于接触面被压紧的程度。"
         ]
+      },
+      "zh": {
+        "q": [
+          "中国传统木结构建筑如何抵抗地震作用？"
+        ],
+        "a": [
+          "柱脚可以摇摆和滑移。",
+          "斗拱中的摩擦可以耗散能量。",
+          "填充墙板能增强抗侧和抗扭能力。"
+        ],
+        "u": [
+          "哪些因素会影响斗拱中的摩擦？"
+        ],
+        "v": [
+          "压紧力和接触面的状况会影响滑动阻力。"
+        ]
       }
     },
     {
@@ -1455,6 +1890,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "The technical term for twisting is torsional deformation.",
           "扭转的专业说法是扭转变形。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "应县木塔面临的主要风险是什么？"
+        ],
+        "a": [
+          "主要风险是整体倾斜和扭转变形。"
+        ],
+        "u": [
+          "哪个术语表示构件或结构发生扭转？"
+        ],
+        "v": [
+          "扭转变形。"
         ]
       }
     },
@@ -1507,6 +1956,21 @@ const { Q, P, N, notes, vocab, more } = {
           "Wider spacing leaves more room for an open hall.",
           "较大的柱距能为开敞大厅留出更多空间。"
         ]
+      },
+      "zh": {
+        "q": [
+          "怎样区分抬梁式和穿斗式构架？"
+        ],
+        "a": [
+          "抬梁式构架的柱子粗壮，柱距较大。",
+          "穿斗式构架的柱子细密，用水平穿枋串联起来。"
+        ],
+        "u": [
+          "哪一种更适合大型开敞厅堂？"
+        ],
+        "v": [
+          "抬梁式构架的柱距较大，能留出更开敞的空间。"
+        ]
       }
     },
     {
@@ -1556,6 +2020,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "The new use may impose different loads on the structure.",
           "新用途可能使结构承受不同的荷载。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么情况下需要重新鉴定既有木结构建筑？"
+        ],
+        "a": [
+          "出现明显损伤或腐朽、邻近施工、用途改变、开展保护工程、延长服役期或灾后受损时，都可能需要重新鉴定。"
+        ],
+        "u": [
+          "为什么用途改变后需要重新鉴定？"
+        ],
+        "v": [
+          "新的用途可能改变荷载或建筑所处的环境条件。"
         ]
       }
     },
@@ -1607,6 +2085,21 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "Before filling it, I would check whether the split is widening.",
           "填补之前，我会检查裂缝是否在变宽。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么时候应更换木材，什么时候可以填补裂缝？"
+        ],
+        "a": [
+          "更换腐朽木材之前，我会先控制水分和虫害。",
+          "填补劈裂缝可以改善外观，但未必能恢复传力能力。"
+        ],
+        "u": [
+          "填补劈裂缝之前应该检查什么？"
+        ],
+        "v": [
+          "要检查裂缝是否仍在发展，以及是否截断了传力路径。"
         ]
       }
     },
@@ -1663,6 +2156,26 @@ const { Q, P, N, notes, vocab, more } = {
           "Full recovery was observed only under specific test conditions.",
           "完全恢复承载力只在特定试验条件下得到验证。"
         ]
+      },
+      "zh": {
+        "q": [
+          "自攻螺钉与 FRP 包裹加固木构件的机理有何不同？"
+        ],
+        "a": [
+          "自攻螺钉跨越裂缝，通过螺纹传力。",
+          "FRP 包裹能约束木柱，但黏结质量很重要。",
+          "在新建部分，可用植入胶合杆连接构件。",
+          "后张预应力有助于节点复位。",
+          "根据处理方式的不同，涂层或浸渍处理可起到防潮、防腐或防火的作用。"
+        ],
+        "u": [
+          "使用螺钉总能完全恢复承载力吗？"
+        ],
+        "v": [
+          "不能。",
+          "只在特定试验中观察到了完全恢复的情况。",
+          "能否恢复取决于损伤情况、螺钉布置和传力路径。"
+        ]
       }
     },
     {
@@ -1716,6 +2229,20 @@ const { Q, P, N, notes, vocab, more } = {
           "I would pay particular attention to places where water collects.",
           "我会特别留意容易积水的部位。"
         ]
+      },
+      "zh": {
+        "q": [
+          "检查木结构时，你会留意哪些损伤？"
+        ],
+        "a": [
+          "我会检查真菌腐朽、虫蛀、劈裂和干缩裂缝、节点失效、挠度过大以及倾斜。"
+        ],
+        "u": [
+          "哪些地方容易因潮湿而发生腐朽？"
+        ],
+        "v": [
+          "我会检查柱脚和其他容易积水的地方。"
+        ]
       }
     },
     {
@@ -1761,6 +2288,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "It measures resistance along the drill path.",
           "它测量沿钻进路径的阻力。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "阻力微钻仪有什么用途？"
+        ],
+        "a": [
+          "阻力微钻仪通过记录钻进阻力，帮助定位木材内部的腐朽或空洞。"
+        ],
+        "u": [
+          "它测量的是什么？"
+        ],
+        "v": [
+          "钻头沿钻进路径受到的阻力。"
         ]
       }
     },
@@ -1812,6 +2353,20 @@ const { Q, P, N, notes, vocab, more } = {
           "Some members contribute more to overall reliability than others.",
           "不同构件对整体可靠性的贡献有差别。"
         ]
+      },
+      "zh": {
+        "q": [
+          "层次分析法在结构鉴定中有什么作用？"
+        ],
+        "a": [
+          "层次分析法给不同构件赋予权重，帮助评估结构的整体可靠性。"
+        ],
+        "u": [
+          "为什么要赋予权重？"
+        ],
+        "v": [
+          "不同构件对整个结构体系的重要程度不同。"
+        ]
       }
     },
     {
@@ -1862,6 +2417,20 @@ const { Q, P, N, notes, vocab, more } = {
           "This allows the original connections to remain in place.",
           "这样可以保留原有连接。"
         ]
+      },
+      "zh": {
+        "q": [
+          "建筑迁移有哪两种方式？"
+        ],
+        "a": [
+          "可以先拆解再重组，也可以保持建筑整体，通过平移、旋转或两者结合进行迁移。"
+        ],
+        "u": [
+          "整体移位可以保留什么？"
+        ],
+        "v": [
+          "许多原有连接和构件之间的相对关系都能保留下来。"
+        ]
       }
     },
     {
@@ -1907,6 +2476,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "In that case, the aim is to protect the building itself.",
           "在这种情况下，目的是保护建筑本体。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "为什么可能需要迁移一座建筑？"
+        ],
+        "a": [
+          "可能的原因包括城市更新、权属变更，以及原址受到威胁时的遗产保护。"
+        ],
+        "u": [
+          "哪个原因与遗产保护直接相关？"
+        ],
+        "v": [
+          "保护在原址面临威胁的建筑。"
         ]
       }
     },
@@ -1959,6 +2542,20 @@ const { Q, P, N, notes, vocab, more } = {
           "Uneven movement can distort the structure and cause cracking.",
           "不均匀位移会使结构变形并引起开裂。"
         ]
+      },
+      "zh": {
+        "q": [
+          "建筑移位前需要调查哪些情况？"
+        ],
+        "a": [
+          "我会查阅档案、测量沉降和倾斜、绘制裂缝分布图、评估构件，并检查移位沿线的地基条件。"
+        ],
+        "u": [
+          "为什么要特别关注差异沉降？"
+        ],
+        "v": [
+          "不均匀的位移可能导致建筑变形和开裂。"
+        ]
       }
     },
     {
@@ -2008,6 +2605,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "The shared aim is to maintain integrity as the supports change.",
           "共同目标是在支承条件变化时维持整体性。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "不同材料的构件在移位前如何预加固？"
+        ],
+        "a": [
+          "混凝土构件可增大截面或粘贴钢板，木构件可夹固或局部托换，砌体可灌浆或增设钢框架。"
+        ],
+        "u": [
+          "这些措施的共同目标是什么？"
+        ],
+        "v": [
+          "在支承条件变化时保持结构的整体性。"
         ]
       }
     },
@@ -2059,6 +2670,23 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "Low speed alone cannot justify neglecting seismic action.",
           "仅凭移动速度低，无法说明可以忽略地震作用。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "课件怎样区分永久工况和临时工况下的荷载？"
+        ],
+        "a": [
+          "课件区分了永久构件和仅在移位期间使用的支承。",
+          "示例中的临时工况采用十年一遇风荷载，并忽略地震作用。"
+        ],
+        "u": [
+          "仅凭移动速度慢，就能忽略地震作用吗？"
+        ],
+        "v": [
+          "不能。",
+          "速度低涉及的是移位操作本身引起的加速度。",
+          "忽略地震作用是课件特定工况下的假设。"
         ]
       }
     },
@@ -2114,6 +2742,21 @@ const { Q, P, N, notes, vocab, more } = {
           "SPMT stands for self-propelled modular transporter.",
           "SPMT 是自行式模块运输车的缩写。"
         ]
+      },
+      "zh": {
+        "q": [
+          "三种移位运输系统有什么不同？"
+        ],
+        "a": [
+          "滚轴可以减小阻力，滑动方式移动平稳但摩擦较大，轮式运输适合较长的路线。",
+          "驱动方式可以是顶推，也可以是牵拉。"
+        ],
+        "u": [
+          "SPMT 的英文全称是什么？"
+        ],
+        "v": [
+          "自行式模块运输车。"
+        ]
       }
     },
     {
@@ -2164,6 +2807,22 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "The load passes from the walls through the platform to the rollers.",
           "荷载从墙体经平台传到滚轴。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "建筑移位时，托换平台必须发挥什么作用？"
+        ],
+        "a": [
+          "平台必须与原有墙柱可靠连接，传递竖向力和水平力，并以足够的刚度和强度控制变形。",
+          "我会从墙体开始，沿平台、行走支承和轨道追踪重力荷载的传递过程。",
+          "我还会检查驱动力如何传入建筑，并监测不同部位之间的相对位移。"
+        ],
+        "u": [
+          "你能说明滚轴移位时竖向荷载的传力路径吗？"
+        ],
+        "v": [
+          "墙或柱把荷载传给平台，再经滚轴、轨道和支承梁传至地基。"
         ]
       }
     },
@@ -2216,6 +2875,21 @@ const { Q, P, N, notes, vocab, more } = {
           "I would track changes in tilt, settlement and crack width throughout the move.",
           "我会在移位全程跟踪倾斜、沉降和裂缝宽度的变化。"
         ]
+      },
+      "zh": {
+        "q": [
+          "建筑整体移位的作业顺序是什么？"
+        ],
+        "a": [
+          "先勘察和加固建筑，安装平台、轨道及液压系统，试移后正式移位，与新基础连接，最后拆除临时设施。",
+          "在此过程中要监测倾斜、差异沉降和裂缝扩展。"
+        ],
+        "u": [
+          "你会监测哪些指标？"
+        ],
+        "v": [
+          "倾斜、差异沉降，以及已有裂缝的变化。"
+        ]
       }
     },
     {
@@ -2266,6 +2940,21 @@ const { Q, P, N, notes, vocab, more } = {
           "The actual savings depend on the specific project.",
           "实际节省多少取决于具体项目。"
         ]
+      },
+      "zh": {
+        "q": [
+          "与重建相比，移位可能有哪些优势？"
+        ],
+        "a": [
+          "移位可以节约工期和费用，同时减少建筑垃圾、扬尘和噪声。"
+        ],
+        "u": [
+          "课件提到的节约幅度一定能达到吗？"
+        ],
+        "v": [
+          "不一定。",
+          "实际节约幅度取决于具体项目。"
+        ]
       }
     },
     {
@@ -2313,6 +3002,22 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "I would adapt selected buildings while retaining the street’s character.",
           "我会改造部分建筑，同时保留街道特色。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "城市更新有哪三种实施模式？"
+        ],
+        "a": [
+          "拆除重建可以重新组织场地布局。",
+          "有机更新在延续历史和适应变化之间求得平衡。",
+          "综合整治则在既有格局内提升设施和服务。"
+        ],
+        "u": [
+          "你会怎样对一条历史街道实施有机更新？"
+        ],
+        "v": [
+          "我会选择部分建筑进行适应性改造，同时保留有价值的特色和社区原有的使用功能。"
         ]
       }
     },
@@ -2364,6 +3069,21 @@ const { Q, P, N, notes, vocab, more } = {
           "We need to account for emissions at every stage of the building’s life.",
           "我们需要考虑建筑生命周期各阶段的排放。"
         ]
+      },
+      "zh": {
+        "q": [
+          "城市更新的优先顺序发生了什么变化？"
+        ],
+        "a": [
+          "现在优先考虑保留和改造建筑，之后再考虑拆除。",
+          "比较方案时应考虑整个生命周期的碳排放。"
+        ],
+        "u": [
+          "为什么要考察整个生命周期？"
+        ],
+        "v": [
+          "建造、运营和最终拆除各阶段都会产生碳排放。"
+        ]
       }
     },
     {
@@ -2411,6 +3131,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "Digital records help us compare resource use over time.",
           "数字档案有助于比较不同时期的资源使用情况。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "推动城市更新的三大宏观需求是什么？"
+        ],
+        "a": [
+          "三项重点是可持续发展、绿色低碳发展和数字化转型。"
+        ],
+        "u": [
+          "数字信息如何支持可持续发展？"
+        ],
+        "v": [
+          "它有助于比较不同时期的资源使用情况和维护需求。"
         ]
       }
     },
@@ -2462,6 +3196,20 @@ const { Q, P, N, notes, vocab, more } = {
           "Two practical examples are safer structures and lower material consumption.",
           "两个具体例子是结构更安全、材料消耗更低。"
         ]
+      },
+      "zh": {
+        "q": [
+          "在具体项目层面，城市更新可以改善哪些方面？"
+        ],
+        "a": [
+          "更新项目涉及历史文脉延续、结构安全、建筑品质、城市功能、资源利用效率和产业升级。"
+        ],
+        "u": [
+          "请举两个例子。"
+        ],
+        "v": [
+          "结构更安全，资源利用更高效。"
+        ]
       }
     },
     {
@@ -2512,6 +3260,21 @@ const { Q, P, N, notes, vocab, more } = {
           "Coordination helps us resolve conflicts between different disciplines.",
           "协同有助于解决不同专业之间的冲突。"
         ]
+      },
+      "zh": {
+        "q": [
+          "城市更新有哪些阶段？"
+        ],
+        "a": [
+          "策划之后依次是检测鉴定、多专业协同设计、施工和运营维护。",
+          "运维反馈为下一轮更新提供依据。"
+        ],
+        "u": [
+          "为什么需要不同专业共同参与？"
+        ],
+        "v": [
+          "结构、建筑、遗产保护和设备系统等方面的要求可能相互冲突。"
+        ]
       }
     },
     {
@@ -2561,6 +3324,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "I would compare the drawings with site measurements and investigate any discrepancies.",
           "我会把图纸与实测结果对照，查明不一致的原因。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "城市更新有哪些技术难点？"
+        ],
+        "a": [
+          "档案可能不完整，遗产保护要求和场地限制可能相互叠加，而且复杂施工期间建筑可能还要继续使用。"
+        ],
+        "u": [
+          "如果图纸不可靠，你会怎么办？"
+        ],
+        "v": [
+          "我会把图纸与现场实测结果进行比较，并查明不一致的原因。"
         ]
       }
     },
@@ -2643,6 +3420,25 @@ const { Q, P, N, notes, vocab, more } = {
           "A thermal anomaly tells me where to inspect more closely.",
           "热异常能提示我需要重点检查哪里。"
         ]
+      },
+      "zh": {
+        "q": [
+          "在更新的不同阶段，你会采用哪些数字技术？"
+        ],
+        "a": [
+          "我会测绘几何形态、标记病害分布、检测材料、模拟施工、监测结构响应，并借助 BIM 开展多专业协同。",
+          "无人机影像和激光扫描可以记录几何形态。",
+          "红外热像和图像识别可以筛查疑似缺陷。",
+          "显微观察有助于了解材料特性。",
+          "我会将传感器读数与有限元预测结果比较，并用 BIM 进行碰撞检查。"
+        ],
+        "u": [
+          "一张热像图能证明抹灰层已经脱层吗？"
+        ],
+        "v": [
+          "不能。",
+          "热异常只能圈出需要到现场核查的可疑区域。"
+        ]
       }
     },
     {
@@ -2695,6 +3491,20 @@ const { Q, P, N, notes, vocab, more } = {
           "Grand Gateway Plaza stayed open during the work.",
           "港汇恒隆在施工期间保持营业。"
         ]
+      },
+      "zh": {
+        "q": [
+          "请举例说明数字技术如何用于改造项目。"
+        ],
+        "a": [
+          "玉佛寺项目跟踪移位过程中的位移，商场项目利用客流统计规划施工分区，音乐厅项目把屋盖监测与数字孪生模型关联起来。"
+        ],
+        "u": [
+          "哪个案例涉及不停业改造的商场？"
+        ],
+        "v": [
+          "港汇恒隆广场。"
+        ]
       }
     },
     {
@@ -2744,6 +3554,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "The mechanistic twin comes immediately after synchronisation.",
           "同步之后紧接着是机理孪生阶段。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "课件介绍了数字孪生的哪六个演进阶段？"
+        ],
+        "a": [
+          "实体孪生、虚实同步、机理孪生、智能预测、自主学习和自动优化。"
+        ],
+        "u": [
+          "虚实同步之后是哪个阶段？"
+        ],
+        "v": [
+          "机理孪生阶段。"
         ]
       }
     },
@@ -2797,6 +3621,25 @@ const { Q, P, N, notes, vocab, more } = {
           "A static model captures one state, whereas a twin changes with new data.",
           "静态模型记录某一状态，数字孪生则随新数据更新。"
         ]
+      },
+      "zh": {
+        "q": [
+          "数字孪生如何辅助遗产保护？"
+        ],
+        "a": [
+          "数字孪生将档案和模型与持续更新的实测数据关联起来。",
+          "跟踪变化趋势有助于确定检查和预防性维护的优先顺序。",
+          "例如，我会将屋盖挠度与具体构件关联，并将变化趋势与预期表现进行对比。",
+          "如果发现异常趋势，我就会安排现场核查。",
+          "核查结果会纳入维护记录。"
+        ],
+        "u": [
+          "这与静态模型有什么区别？"
+        ],
+        "v": [
+          "静态模型呈现某一次记录下来的状态。",
+          "数字孪生则利用新观测数据重新评估实体建筑。"
+        ]
       }
     },
     {
@@ -2849,6 +3692,22 @@ const { Q, P, N, notes, vocab, more } = {
           "For example, keeping drains clear helps prevent moisture damage.",
           "例如，保持排水通畅有助于预防潮害。"
         ]
+      },
+      "zh": {
+        "q": [
+          "建筑饰面保护应遵循哪些原则？"
+        ],
+        "a": [
+          "尊重真实性，尽量减少干预，预防进一步损伤，选择相容材料，并让新增部分可辨认、尽可能可逆。",
+          "修补受损饰面之前，我会先阻止水分渗入。",
+          "制作试样板有助于将修补材料的附着力、水分迁移特性、质感和颜色与原饰面进行对照。"
+        ],
+        "u": [
+          "请举一个预防性保护的例子。"
+        ],
+        "v": [
+          "保持排水设施畅通，可以在饰面劣化前减少水分对它的影响。"
+        ]
       }
     },
     {
@@ -2899,6 +3758,21 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "The method statement should specify materials, procedures and acceptance criteria.",
           "施工方案应明确材料、工序和验收标准。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "修复历史建筑饰面之前和之后分别要做哪些工作？"
+        ],
+        "a": [
+          "我会核实保护身份、绘制病害分布图、分析样品、编制修复施工方案，并取得必要的许可。",
+          "施工完成后，我会持续监测修复效果。"
+        ],
+        "u": [
+          "施工方案应包括哪些内容？"
+        ],
+        "v": [
+          "拟用材料、试验区域、施工工序和验收检查项目。"
         ]
       }
     },
@@ -2952,6 +3826,21 @@ const { Q, P, N, notes, vocab, more } = {
           "I would classify the work by its purpose and the part it affects.",
           "我会根据干预目的和作用部位来分类。"
         ]
+      },
+      "zh": {
+        "q": [
+          "结构性干预和非结构性干预有什么区别？"
+        ],
+        "a": [
+          "结构性措施用于稳定支承构件或恢复连接。",
+          "表面处理则包括清洗、清除生物附着物、局部修补和重新勾缝。"
+        ],
+        "u": [
+          "依据什么判断干预类型？"
+        ],
+        "v": [
+          "干预的目的和受影响的建筑部位。"
+        ]
       }
     },
     {
@@ -3001,6 +3890,20 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "This exposes the aggregate beneath the paste.",
           "这样就露出了浆体下的骨料。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么是水刷石？"
+        ],
+        "a": [
+          "水刷石是一种露骨料饰面，在胶凝材料凝结前洗去表层浆体制成。"
+        ],
+        "u": [
+          "洗去浆体后能看到什么？"
+        ],
+        "v": [
+          "骨料。"
         ]
       }
     },
@@ -3052,6 +3955,20 @@ const { Q, P, N, notes, vocab, more } = {
           "A strong water jet could wash away the weakened binder.",
           "强水流可能冲掉已经弱化的胶凝材料。"
         ]
+      },
+      "zh": {
+        "q": [
+          "领事馆案例中优先考虑的是什么？"
+        ],
+        "a": [
+          "方案优先采用局部修补，避免整体更换、使用不透明涂层和高压水洗。"
+        ],
+        "u": [
+          "为什么要避免用强力水流冲洗？"
+        ],
+        "v": [
+          "强水流可能冲掉已经弱化的胶凝材料，损伤历史表面。"
+        ]
       }
     },
     {
@@ -3101,6 +4018,28 @@ const { Q, P, N, notes, vocab, more } = {
         "follow": [
           "The photograph alone cannot confirm the material. I would check it on site.",
           "仅凭照片无法确认材料，我会到现场核实。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "这座校门是否受保护？",
+          "采用了什么饰面材料？",
+          "你能看到哪些病害？",
+          "修复施工方案应包括哪些内容？",
+          "需要取得哪些许可？"
+        ],
+        "a": [
+          "我会核实校门的保护身份，辨认饰面材料，绘制病害分布图，编制修复施工方案，并核查所需许可。",
+          "仅凭照片无法确认法定保护身份或确切的材料种类。",
+          "我会查阅保护名录、观察骨料，并检测疑似松动的部位。",
+          "我会明确局部修补方法、试样板和监测要求，并在施工前确认审批手续已经办妥。"
+        ],
+        "u": [
+          "仅凭照片就能确认饰面是水刷石吗？"
+        ],
+        "v": [
+          "不能。",
+          "我会检查外露骨料、胶凝材料和各构造层，并查阅以往的修复记录。"
         ]
       }
     }
@@ -5595,5 +6534,1641 @@ const { Q, P, N, notes, vocab, more } = {
   "more": [
     "\u003cp>\u003cstrong>示范如何扩展同一个答案\u003c/strong>\u003c/p>\n\u003cul>\n\u003cli>10 秒　\u003cem>I would check whether the floor is still tied to the wall. Poor restraint can allow the wall to fall outwards.\u003c/em>\u003c/li>\n\u003cli>30 秒加上　\u003cem>During shaking, the floor should transfer horizontal forces and restrain the wall. I would inspect the anchors, bearing length and any signs of sliding. If those details are weak, local wall repair alone may leave the original failure mechanism in place.\u003c/em>\u003c/li>\n\u003cli>60 秒再加　\u003cem>At Southwest Dormitory No. 1, the examples include steel cables in a timber floor and a replacement concrete slab. They change the way the floor works. Before selecting either option, I would check the additional mass, the condition of the receiving walls and the actual connection detail. I would then inspect the completed anchors and record a baseline for later monitoring.\u003c/em>\u003c/li>\n\u003c/ul>\n",
     "\u003col>\n\u003cli>用 1 分钟不看稿解释 repair 和 strengthening，各举一例。\u003c/li>\n\u003cli>用 2 分钟画墙与楼板，分别解释面内、面外、连接问题。\u003c/li>\n\u003cli>用 2 分钟任选一张原图，先只描述可见现象，再说两个假设和验证方法。\u003c/li>\n\u003cli>用 2 分钟请同学连续追问 \u003cem>Why? What evidence do you have? What could go wrong?\u003c/em>\u003c/li>\n\u003cli>用 1 分钟把卡住的一题重答一遍，去掉多余开场，保留一个实例和一句局限。\u003c/li>\n\u003c/ol>\n"
+  ],
+  "basics": [
+    {
+      "num": "B01",
+      "t": "遗产保护通用理论",
+      "kind": "基础自拟题",
+      "refs": [
+        "11-024"
+      ],
+      "code": "基础 01",
+      "z": "修复与加固",
+      "q": "What is the difference between repair and strengthening?",
+      "a": "Repair fixes damage. Strengthening increases the load a structure can carry.",
+      "u": "Can you give one example of each?",
+      "v": "I can repair a damaged joint or strengthen a beam with a steel plate.",
+      "related": "Q04",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "repair",
+            "修复"
+          ],
+          [
+            "strengthening",
+            "加固"
+          ],
+          [
+            "load",
+            "荷载"
+          ]
+        ],
+        "lead": [
+          "The main difference is the purpose.",
+          "主要区别在于目的。"
+        ],
+        "follow": [
+          "One example of each would be …",
+          "这两种做法的例子分别是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "修复和加固有什么区别？"
+        ],
+        "a": [
+          "修复是修补已有损伤。",
+          "加固是提高结构能够承受的荷载。"
+        ],
+        "u": [
+          "两者能各举一个例子吗？"
+        ],
+        "v": [
+          "我可以修补受损的接缝，也可以用钢板加固梁。"
+        ]
+      }
+    },
+    {
+      "num": "B02",
+      "t": "遗产保护通用理论",
+      "kind": "基础自拟题",
+      "refs": [
+        "11-005"
+      ],
+      "code": "基础 02",
+      "z": "为什么保护老建筑",
+      "q": "Why do we keep historic buildings?",
+      "a": "They tell us how people lived and built in the past. They also give a place its character.",
+      "u": "What might an old window tell us?",
+      "v": "It can show us the materials and skills used at the time.",
+      "related": "Q01",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "historic building",
+            "历史建筑"
+          ],
+          [
+            "local character",
+            "地方特色"
+          ],
+          [
+            "craftsmanship",
+            "工艺"
+          ]
+        ],
+        "lead": [
+          "One reason is that …",
+          "一个原因是……"
+        ],
+        "follow": [
+          "It gives us clues about …",
+          "它能提供关于……的线索。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "我们为什么要保留历史建筑？"
+        ],
+        "a": [
+          "它们能让我们了解过去人们怎样生活和建造房屋。",
+          "它们也塑造了地方特色。"
+        ],
+        "u": [
+          "一扇老窗户能告诉我们什么？"
+        ],
+        "v": [
+          "它能让我们看到当时使用的材料和工艺。"
+        ]
+      }
+    },
+    {
+      "num": "B03",
+      "t": "遗产保护通用理论",
+      "kind": "基础自拟题",
+      "refs": [
+        "11-023"
+      ],
+      "code": "基础 03",
+      "z": "什么是承重墙",
+      "q": "What is a load-bearing wall?",
+      "a": "It carries loads from other parts of a building and transfers them down to the foundation.",
+      "u": "Why should we check before making an opening?",
+      "v": "An opening can interrupt the load path.",
+      "related": "Q03",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "load-bearing wall",
+            "承重墙"
+          ],
+          [
+            "foundation",
+            "基础"
+          ],
+          [
+            "load path",
+            "传力路径"
+          ]
+        ],
+        "lead": [
+          "Its main job is to …",
+          "它的主要作用是……"
+        ],
+        "follow": [
+          "This could affect the way …",
+          "这可能影响……的方式。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么是承重墙？"
+        ],
+        "a": [
+          "它承受来自建筑其他部分的荷载，并向下传到基础。"
+        ],
+        "u": [
+          "为什么开洞前要先检查？"
+        ],
+        "v": [
+          "开洞可能切断原有的传力路径。"
+        ]
+      }
+    },
+    {
+      "num": "B04",
+      "t": "砌体结构修复与加固",
+      "kind": "基础自拟题",
+      "refs": [
+        "04-002"
+      ],
+      "code": "基础 04",
+      "z": "砌体是什么",
+      "q": "What is masonry made of?",
+      "a": "It is made of units such as bricks or stones, usually held together by mortar.",
+      "u": "What is the gap filled with mortar called?",
+      "v": "It is called a mortar joint.",
+      "related": "Q07",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "masonry",
+            "砌体"
+          ],
+          [
+            "brick",
+            "砖"
+          ],
+          [
+            "mortar",
+            "砂浆"
+          ]
+        ],
+        "lead": [
+          "It is made of …",
+          "它由……组成。"
+        ],
+        "follow": [
+          "The usual term is …",
+          "常用术语是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "砌体是由什么组成的？"
+        ],
+        "a": [
+          "它由砖或石块等块材组成，通常用砂浆砌筑在一起。"
+        ],
+        "u": [
+          "填入砂浆的接缝叫什么？"
+        ],
+        "v": [
+          "它叫灰缝。"
+        ]
+      }
+    },
+    {
+      "num": "B05",
+      "t": "砌体结构修复与加固",
+      "kind": "基础自拟题",
+      "refs": [
+        "03-004"
+      ],
+      "code": "基础 05",
+      "z": "砖墙为什么泛白",
+      "q": "Why do white salts appear on a brick wall?",
+      "a": "Water carries dissolved salts to the surface. As the water dries, the salts are left behind.",
+      "u": "What is this called in English?",
+      "v": "It is called efflorescence.",
+      "related": "Q06",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "dissolved salts",
+            "溶解的盐分"
+          ],
+          [
+            "evaporation",
+            "蒸发"
+          ],
+          [
+            "efflorescence",
+            "泛盐"
+          ]
+        ],
+        "lead": [
+          "This happens when …",
+          "当……时就会发生这种现象。"
+        ],
+        "follow": [
+          "We call this …",
+          "我们称之为……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "砖墙表面为什么会出现白色盐渍？"
+        ],
+        "a": [
+          "水将溶解的盐分带到墙面。",
+          "水分蒸发后，盐分就留在了表面。"
+        ],
+        "u": [
+          "这种现象用英语怎么说？"
+        ],
+        "v": [
+          "它叫泛盐，英文是 efflorescence。"
+        ]
+      }
+    },
+    {
+      "num": "B06",
+      "t": "砌体结构修复与加固",
+      "kind": "基础自拟题",
+      "refs": [
+        "06-003"
+      ],
+      "code": "基础 06",
+      "z": "门窗洞口上方的过梁",
+      "q": "What does a lintel do above a door or window?",
+      "a": "It carries the wall above the opening and transfers the load to both sides.",
+      "u": "Where would you look for cracks?",
+      "v": "I would check the ends of the lintel and the corners of the opening.",
+      "related": "Q12",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "lintel",
+            "过梁"
+          ],
+          [
+            "opening",
+            "洞口"
+          ],
+          [
+            "support",
+            "支承"
+          ]
+        ],
+        "lead": [
+          "It carries the weight of …",
+          "它承受……的重量。"
+        ],
+        "follow": [
+          "I would look closely at …",
+          "我会仔细查看……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "门窗洞口上方的过梁有什么用？"
+        ],
+        "a": [
+          "它支承洞口上方的墙体，并把荷载传到洞口两侧。"
+        ],
+        "u": [
+          "你会在哪些位置查看裂缝？"
+        ],
+        "v": [
+          "我会检查过梁两端和洞口角部。"
+        ]
+      }
+    },
+    {
+      "num": "B07",
+      "t": "钢与混凝土",
+      "kind": "基础自拟题",
+      "refs": [
+        "07-022"
+      ],
+      "code": "基础 07",
+      "z": "混凝土为什么配钢筋",
+      "q": "Why do we put steel bars in concrete?",
+      "a": "Concrete is strong in compression but weak in tension. Steel bars help carry the tensile forces.",
+      "u": "What is this combination called?",
+      "v": "It is called reinforced concrete, or RC.",
+      "related": "Q17",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "compression",
+            "受压"
+          ],
+          [
+            "tension",
+            "受拉"
+          ],
+          [
+            "steel bar",
+            "钢筋"
+          ]
+        ],
+        "lead": [
+          "The two materials work together.",
+          "这两种材料共同受力。"
+        ],
+        "follow": [
+          "The short form is …",
+          "它的简称是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "混凝土中为什么要放钢筋？"
+        ],
+        "a": [
+          "混凝土抗压强，但抗拉弱。",
+          "钢筋可以帮助承受拉力。"
+        ],
+        "u": [
+          "这种组合材料叫什么？"
+        ],
+        "v": [
+          "它叫钢筋混凝土，简称 RC。"
+        ]
+      }
+    },
+    {
+      "num": "B08",
+      "t": "钢与混凝土",
+      "kind": "基础自拟题",
+      "refs": [
+        "07-022"
+      ],
+      "code": "基础 08",
+      "z": "钢筋保护层的作用",
+      "q": "What is concrete cover?",
+      "a": "It is the layer of concrete between the steel and the outside surface.",
+      "u": "Why is it important?",
+      "v": "It slows down the entry of harmful substances such as chlorides.",
+      "related": "Q17",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "concrete cover",
+            "混凝土保护层"
+          ],
+          [
+            "surface",
+            "表面"
+          ],
+          [
+            "chlorides",
+            "氯盐"
+          ]
+        ],
+        "lead": [
+          "It is the layer between … and …",
+          "它是……和……之间的一层。"
+        ],
+        "follow": [
+          "It helps protect … from …",
+          "它有助于保护……免受……影响。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么是混凝土保护层？"
+        ],
+        "a": [
+          "它是钢筋与构件外表面之间的那层混凝土。"
+        ],
+        "u": [
+          "它为什么重要？"
+        ],
+        "v": [
+          "它能减缓氯盐等有害物质的侵入。"
+        ]
+      }
+    },
+    {
+      "num": "B09",
+      "t": "钢与混凝土",
+      "kind": "基础自拟题",
+      "refs": [
+        "07-026"
+      ],
+      "code": "基础 09",
+      "z": "裂缝是否都危险",
+      "q": "Is every concrete crack dangerous?",
+      "a": "No. I would check its cause, location and whether it is growing.",
+      "u": "How can you tell if it is growing?",
+      "v": "I would measure its width at the same point over time.",
+      "related": "Q20",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "crack",
+            "裂缝"
+          ],
+          [
+            "location",
+            "位置"
+          ],
+          [
+            "crack width",
+            "裂缝宽度"
+          ]
+        ],
+        "lead": [
+          "It depends on …",
+          "这取决于……"
+        ],
+        "follow": [
+          "I would compare readings taken at …",
+          "我会比较在……测得的读数。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "混凝土裂缝都危险吗？"
+        ],
+        "a": [
+          "不一定。",
+          "我会检查它的成因、位置以及是否仍在发展。"
+        ],
+        "u": [
+          "怎样判断裂缝是否在发展？"
+        ],
+        "v": [
+          "我会定期在同一个位置测量缝宽。"
+        ]
+      }
+    },
+    {
+      "num": "B10",
+      "t": "中国历史建筑保护性加固",
+      "kind": "基础自拟题",
+      "refs": [
+        "14-008"
+      ],
+      "code": "基础 10",
+      "z": "梁和柱的区别",
+      "q": "What is the difference between a beam and a column?",
+      "a": "A beam usually spans between supports and carries loads mainly by bending. A column is usually vertical and mainly carries compression.",
+      "u": "Where does a column send the load?",
+      "v": "It passes the load to the structure below or to the foundation.",
+      "related": "Q24",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "beam",
+            "梁"
+          ],
+          [
+            "column",
+            "柱"
+          ],
+          [
+            "bending",
+            "受弯"
+          ]
+        ],
+        "lead": [
+          "A beam usually …, while a column …",
+          "梁通常……，而柱……"
+        ],
+        "follow": [
+          "The load goes down to …",
+          "荷载向下传到……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "梁和柱有什么区别？"
+        ],
+        "a": [
+          "梁通常横跨在支座之间，主要通过受弯来承载。",
+          "柱通常竖直布置，主要承受压力。"
+        ],
+        "u": [
+          "柱把荷载传到哪里？"
+        ],
+        "v": [
+          "它将荷载传给下部结构或基础。"
+        ]
+      }
+    },
+    {
+      "num": "B11",
+      "t": "中国历史建筑保护性加固",
+      "kind": "基础自拟题",
+      "refs": [
+        "14-016"
+      ],
+      "code": "基础 11",
+      "z": "修补材料越强越好吗",
+      "q": "Is a stronger repair material always better?",
+      "a": "No. It must also work well with the original material.",
+      "u": "What could go wrong with very stiff mortar?",
+      "v": "It can concentrate stress in the weaker original bricks.",
+      "related": "Q26",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "compatibility",
+            "相容性"
+          ],
+          [
+            "stiffness",
+            "刚度"
+          ],
+          [
+            "original brick",
+            "原砖"
+          ]
+        ],
+        "lead": [
+          "Strength is only one factor.",
+          "强度只是其中一个因素。"
+        ],
+        "follow": [
+          "One possible problem is …",
+          "一个可能的问题是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "修补材料强度越高越好吗？"
+        ],
+        "a": [
+          "不一定。",
+          "它还必须与原材料相容。"
+        ],
+        "u": [
+          "砂浆刚度太大可能有什么问题？"
+        ],
+        "v": [
+          "它可能使应力集中在较弱的原砖上。"
+        ]
+      }
+    },
+    {
+      "num": "B12",
+      "t": "中国历史建筑保护性加固",
+      "kind": "基础自拟题",
+      "refs": [
+        "14-008"
+      ],
+      "code": "基础 12",
+      "z": "强度与刚度",
+      "q": "Are strength and stiffness the same thing?",
+      "a": "Strength tells us how much stress a material can take before failure. Stiffness tells us how much it resists deformation.",
+      "u": "Which beam is stiffer under the same load and support conditions?",
+      "v": "For the same span, the one that bends less is stiffer.",
+      "related": "Q24",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "strength",
+            "强度"
+          ],
+          [
+            "stiffness",
+            "刚度"
+          ],
+          [
+            "deformation",
+            "变形"
+          ]
+        ],
+        "lead": [
+          "They describe different properties.",
+          "它们描述的是不同的性能。"
+        ],
+        "follow": [
+          "Under the same conditions, …",
+          "在相同条件下……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "强度和刚度是一回事吗？"
+        ],
+        "a": [
+          "强度反映材料在破坏前能承受多大的应力。",
+          "刚度反映抵抗变形的能力。"
+        ],
+        "u": [
+          "在荷载和支承条件相同时，哪根梁的刚度更大？"
+        ],
+        "v": [
+          "跨度相同时，弯曲变形较小的梁刚度更大。"
+        ]
+      }
+    },
+    {
+      "num": "B13",
+      "t": "中国传统木结构概论",
+      "kind": "基础自拟题",
+      "refs": [
+        "01-056"
+      ],
+      "code": "基础 13",
+      "z": "什么是斗拱",
+      "q": "What is a dougong bracket set?",
+      "a": "It is a group of interlocking timber blocks and arms that helps support the roof.",
+      "u": "Where can you usually see it?",
+      "v": "You can often see it above columns and under the eaves.",
+      "related": "Q27",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "bracket set",
+            "斗拱组"
+          ],
+          [
+            "eaves",
+            "屋檐"
+          ],
+          [
+            "roof",
+            "屋顶"
+          ]
+        ],
+        "lead": [
+          "It is a group of …",
+          "它是由一组……组成的。"
+        ],
+        "follow": [
+          "You can often find it …",
+          "通常能在……找到它。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么是斗拱？"
+        ],
+        "a": [
+          "它是由斗形木块与伸出的拱相互咬合、共同承托屋顶的一组木构件。"
+        ],
+        "u": [
+          "通常在哪里能看到它？"
+        ],
+        "v": [
+          "常常可以在柱头和屋檐下看到它。"
+        ]
+      }
+    },
+    {
+      "num": "B14",
+      "t": "中国传统木结构概论",
+      "kind": "基础自拟题",
+      "refs": [
+        "01-056"
+      ],
+      "code": "基础 14",
+      "z": "什么是榫卯",
+      "q": "What is a mortise-and-tenon joint?",
+      "a": "A projecting piece of wood fits into a matching hole in another member.",
+      "u": "Which part is the tenon?",
+      "v": "The tenon is the projecting part.",
+      "related": "Q27",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "mortise",
+            "卯眼"
+          ],
+          [
+            "tenon",
+            "榫头"
+          ],
+          [
+            "joint",
+            "节点"
+          ]
+        ],
+        "lead": [
+          "One part fits into the other.",
+          "一个部分嵌入另一个部分。"
+        ],
+        "follow": [
+          "The projecting part is called …",
+          "凸出的部分叫作……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么是榫卯节点？"
+        ],
+        "a": [
+          "一根木构件上的凸出部分插入另一根构件上与之匹配的孔槽。"
+        ],
+        "u": [
+          "哪一部分是榫头？"
+        ],
+        "v": [
+          "榫头就是凸出的部分。"
+        ]
+      }
+    },
+    {
+      "num": "B15",
+      "t": "中国传统木结构概论",
+      "kind": "基础自拟题",
+      "refs": [
+        "01-025"
+      ],
+      "code": "基础 15",
+      "z": "看图辨认木构架",
+      "q": "What would you look at first in a photo of a timber frame?",
+      "a": "I would look at the columns, the beams and how they are connected.",
+      "u": "What does column spacing mean?",
+      "v": "It is the distance between the centre lines of adjacent columns.",
+      "related": "Q29",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "timber frame",
+            "木构架"
+          ],
+          [
+            "column spacing",
+            "柱距"
+          ],
+          [
+            "connection",
+            "连接"
+          ]
+        ],
+        "lead": [
+          "The first thing I notice is …",
+          "我首先注意到的是……"
+        ],
+        "follow": [
+          "It is the distance between …",
+          "它指……之间的距离。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "看到木构架照片时，你会先看什么？"
+        ],
+        "a": [
+          "我会先看柱、梁以及它们怎样连接。"
+        ],
+        "u": [
+          "柱距是什么意思？"
+        ],
+        "v": [
+          "它指相邻两根柱子中心线之间的距离。"
+        ]
+      }
+    },
+    {
+      "num": "B16",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "基础自拟题",
+      "refs": [
+        "02-037"
+      ],
+      "code": "基础 16",
+      "z": "木材为什么怕潮",
+      "q": "Why is dampness a problem for timber?",
+      "a": "If timber stays wet, fungi can grow and the wood can lose strength.",
+      "u": "Where would you check first?",
+      "v": "I would start at column bases and beam ends near damp walls.",
+      "related": "Q33",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "dampness",
+            "潮湿"
+          ],
+          [
+            "fungi",
+            "真菌"
+          ],
+          [
+            "decay",
+            "腐朽"
+          ]
+        ],
+        "lead": [
+          "If the timber stays wet, …",
+          "如果木材持续潮湿，……"
+        ],
+        "follow": [
+          "I would start at …",
+          "我会从……开始检查。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "潮湿为什么会损害木材？"
+        ],
+        "a": [
+          "如果木材长期潮湿，真菌可能滋生，木材强度也会下降。"
+        ],
+        "u": [
+          "你会先检查哪里？"
+        ],
+        "v": [
+          "我会先检查柱脚和靠近潮湿墙体的梁端。"
+        ]
+      }
+    },
+    {
+      "num": "B17",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "基础自拟题",
+      "refs": [
+        "02-042"
+      ],
+      "code": "基础 17",
+      "z": "朽坏木梁是否整根更换",
+      "q": "Must we replace a whole timber beam if one end is damaged?",
+      "a": "Not always. If the rest is sound, a local repair may be possible.",
+      "u": "What should you find out first?",
+      "v": "I would find out how far the decay extends and what caused it.",
+      "related": "Q31",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "beam end",
+            "梁端"
+          ],
+          [
+            "sound timber",
+            "完好木材"
+          ],
+          [
+            "local repair",
+            "局部修补"
+          ]
+        ],
+        "lead": [
+          "A local repair may be possible if …",
+          "如果……，就可能采用局部修复。"
+        ],
+        "follow": [
+          "First, I need to find out …",
+          "首先，我需要查明……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "木梁一端损坏，必须整根更换吗？"
+        ],
+        "a": [
+          "不一定。",
+          "如果其余部分完好，可能只需局部修复。"
+        ],
+        "u": [
+          "首先要查明什么？"
+        ],
+        "v": [
+          "我会查明腐朽的范围和原因。"
+        ]
+      }
+    },
+    {
+      "num": "B18",
+      "t": "传统木结构检测鉴定与加固技术",
+      "kind": "基础自拟题",
+      "refs": [
+        "02-018"
+      ],
+      "code": "基础 18",
+      "z": "外观完好的木材",
+      "q": "Can a timber column look sound but be damaged inside?",
+      "a": "Yes. The outside can hide decay or a hollow area.",
+      "u": "What simple test could help you check inside?",
+      "v": "Resistance drilling can help locate a weak area.",
+      "related": "Q34",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "hidden damage",
+            "隐蔽损伤"
+          ],
+          [
+            "hollow area",
+            "空洞"
+          ],
+          [
+            "resistance drilling",
+            "阻力微钻检测"
+          ]
+        ],
+        "lead": [
+          "The surface can hide …",
+          "表面可能掩盖……"
+        ],
+        "follow": [
+          "One way to check is to …",
+          "一种检查方法是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "木柱会不会外表完好、内部却已经受损？"
+        ],
+        "a": [
+          "会。",
+          "木柱外表可能遮住内部的腐朽或空洞。"
+        ],
+        "u": [
+          "有什么简便的检测方法能帮助检查内部？"
+        ],
+        "v": [
+          "阻力微钻检测可以帮助定位薄弱区域。"
+        ]
+      }
+    },
+    {
+      "num": "B19",
+      "t": "历史建筑整体移位技术",
+      "kind": "基础自拟题",
+      "refs": [
+        "09-005"
+      ],
+      "code": "基础 19",
+      "z": "为什么移位而不拆除",
+      "q": "Why move an old building instead of demolishing it?",
+      "a": "Moving it can save the original building when it cannot stay on its site.",
+      "u": "What might be lost in a move?",
+      "v": "It may lose part of its connection to its original surroundings.",
+      "related": "Q37",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "relocation",
+            "移位"
+          ],
+          [
+            "demolition",
+            "拆除"
+          ],
+          [
+            "surroundings",
+            "周边环境"
+          ]
+        ],
+        "lead": [
+          "The main benefit is …",
+          "主要好处是……"
+        ],
+        "follow": [
+          "One thing we may lose is …",
+          "我们可能失去的一点是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "为什么有时选择移走老建筑，而不把它拆掉？"
+        ],
+        "a": [
+          "当建筑无法原址保留时，移位可以保存建筑原物。"
+        ],
+        "u": [
+          "移位可能使建筑失去什么？"
+        ],
+        "v": [
+          "建筑与原有周边环境之间的联系可能部分丧失。"
+        ]
+      }
+    },
+    {
+      "num": "B20",
+      "t": "历史建筑整体移位技术",
+      "kind": "基础自拟题",
+      "refs": [
+        "09-027"
+      ],
+      "code": "基础 20",
+      "z": "移位时如何支承建筑",
+      "q": "What holds a building up during a move?",
+      "a": "A transfer platform takes the weight of the building and passes it to the moving supports.",
+      "u": "Why must the platform be stiff enough?",
+      "v": "Too much bending could crack the walls.",
+      "related": "Q42",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "transfer platform",
+            "托换平台"
+          ],
+          [
+            "weight",
+            "重量"
+          ],
+          [
+            "support",
+            "支承"
+          ]
+        ],
+        "lead": [
+          "The weight is carried by …",
+          "重量由……承担。"
+        ],
+        "follow": [
+          "Too much movement could …",
+          "位移过大可能会……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "建筑移位过程中靠什么支承？"
+        ],
+        "a": [
+          "托换平台承接建筑的重量，并将其传到行走支承上。"
+        ],
+        "u": [
+          "为什么平台要有足够的刚度？"
+        ],
+        "v": [
+          "弯曲变形过大可能使墙体开裂。"
+        ]
+      }
+    },
+    {
+      "num": "B21",
+      "t": "历史建筑整体移位技术",
+      "kind": "基础自拟题",
+      "refs": [
+        "09-030"
+      ],
+      "code": "基础 21",
+      "z": "什么是差异沉降",
+      "q": "What is differential settlement?",
+      "a": "It means that one part of a building settles more than another.",
+      "u": "What damage can it cause?",
+      "v": "It can distort the building and crack the walls.",
+      "related": "Q38",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "settlement",
+            "沉降"
+          ],
+          [
+            "uneven movement",
+            "不均匀位移"
+          ],
+          [
+            "distortion",
+            "变形"
+          ]
+        ],
+        "lead": [
+          "One side moves more than the other.",
+          "一侧的位移比另一侧大。"
+        ],
+        "follow": [
+          "This may lead to …",
+          "这可能导致……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么是差异沉降？"
+        ],
+        "a": [
+          "它是指建筑某一部分比另一部分下沉得更多。"
+        ],
+        "u": [
+          "可能造成什么损伤？"
+        ],
+        "v": [
+          "它可能使建筑变形、墙体开裂。"
+        ]
+      }
+    },
+    {
+      "num": "B22",
+      "t": "城市更新理论",
+      "kind": "基础自拟题",
+      "refs": [
+        "12-057"
+      ],
+      "code": "基础 22",
+      "z": "城市更新的含义",
+      "q": "What is urban renewal in simple words?",
+      "a": "It means improving existing parts of a city to meet current needs.",
+      "u": "Does it always mean rebuilding?",
+      "v": "No. We can also repair buildings and improve public spaces.",
+      "related": "Q45",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "urban renewal",
+            "城市更新"
+          ],
+          [
+            "existing neighbourhood",
+            "既有街区"
+          ],
+          [
+            "public space",
+            "公共空间"
+          ]
+        ],
+        "lead": [
+          "In simple terms, it means …",
+          "简单来说，它指……"
+        ],
+        "follow": [
+          "Another option is to …",
+          "另一种选择是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "用简单的话说，什么是城市更新？"
+        ],
+        "a": [
+          "它是指改善城市中的既有区域，使其满足当下的需求。"
+        ],
+        "u": [
+          "城市更新一定意味着重建吗？"
+        ],
+        "v": [
+          "不一定。",
+          "我们也可以修缮建筑、改善公共空间。"
+        ]
+      }
+    },
+    {
+      "num": "B23",
+      "t": "城市更新理论",
+      "kind": "基础自拟题",
+      "refs": [
+        "12-059"
+      ],
+      "code": "基础 23",
+      "z": "老建筑的新用途",
+      "q": "Can an old building have a new use?",
+      "a": "Yes. For example, an old factory can become a library.",
+      "u": "What would you check before changing its use?",
+      "v": "I would check whether the floors can carry the weight of the books.",
+      "related": "Q46",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "adaptive reuse",
+            "适应性再利用"
+          ],
+          [
+            "factory",
+            "厂房"
+          ],
+          [
+            "floor load",
+            "楼面荷载"
+          ]
+        ],
+        "lead": [
+          "It could be converted into …",
+          "它可以改建成……"
+        ],
+        "follow": [
+          "I would check whether …",
+          "我会检查是否……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "老建筑可以改作其他用途吗？"
+        ],
+        "a": [
+          "可以。",
+          "例如，老厂房可以改成图书馆。"
+        ],
+        "u": [
+          "改变用途前你会检查什么？"
+        ],
+        "v": [
+          "我会检查楼板能否承受书籍的重量。"
+        ]
+      }
+    },
+    {
+      "num": "B24",
+      "t": "城市更新理论",
+      "kind": "基础自拟题",
+      "refs": [
+        "12-048"
+      ],
+      "code": "基础 24",
+      "z": "保留建筑与节约资源",
+      "q": "How can keeping an old building save resources?",
+      "a": "We can reuse the walls and frame, so we need fewer new materials.",
+      "u": "What else can we reduce?",
+      "v": "We can reduce demolition waste.",
+      "related": "Q46",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "reuse",
+            "再利用"
+          ],
+          [
+            "material consumption",
+            "材料消耗"
+          ],
+          [
+            "demolition waste",
+            "拆除垃圾"
+          ]
+        ],
+        "lead": [
+          "By keeping …, we can reduce …",
+          "通过保留……，我们能减少……"
+        ],
+        "follow": [
+          "Another benefit is …",
+          "另一个好处是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "保留老建筑怎样节约资源？"
+        ],
+        "a": [
+          "我们可以继续使用原有墙体和框架，从而减少新材料用量。"
+        ],
+        "u": [
+          "还可以减少什么？"
+        ],
+        "v": [
+          "我们还可以减少拆除产生的垃圾。"
+        ]
+      }
+    },
+    {
+      "num": "B25",
+      "t": "城市更新、数字技术与数字孪生",
+      "kind": "基础自拟题",
+      "refs": [
+        "12-067"
+      ],
+      "code": "基础 25",
+      "z": "旧图纸能否直接用",
+      "q": "Can we rely on old drawings alone?",
+      "a": "No. The building may have changed since the drawings were made.",
+      "u": "How would you check the drawings?",
+      "v": "I would measure the building and compare the results with the drawings.",
+      "related": "Q50",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "drawing",
+            "图纸"
+          ],
+          [
+            "site survey",
+            "现场测绘"
+          ],
+          [
+            "alteration",
+            "改动"
+          ]
+        ],
+        "lead": [
+          "The actual building may differ from …",
+          "建筑现状可能与……不同。"
+        ],
+        "follow": [
+          "I would compare … with …",
+          "我会把……和……作比较。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "可以只依据旧图纸吗？"
+        ],
+        "a": [
+          "不能。",
+          "绘制图纸后，建筑可能已经发生改变。"
+        ],
+        "u": [
+          "你怎样核实图纸？"
+        ],
+        "v": [
+          "我会实测建筑，并把结果与图纸进行对照。"
+        ]
+      }
+    },
+    {
+      "num": "B26",
+      "t": "城市更新、数字技术与数字孪生",
+      "kind": "基础自拟题",
+      "refs": [
+        "12-077"
+      ],
+      "code": "基础 26",
+      "z": "什么是点云",
+      "q": "What is a point cloud?",
+      "a": "It is a collection of points in three dimensions that describes the shape of an object.",
+      "u": "How can we collect these points?",
+      "v": "We can use a laser scanner.",
+      "related": "Q51",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "point cloud",
+            "点云"
+          ],
+          [
+            "three-dimensional",
+            "三维的"
+          ],
+          [
+            "laser scanner",
+            "激光扫描仪"
+          ]
+        ],
+        "lead": [
+          "It shows the shape of …",
+          "它显示了……的形状。"
+        ],
+        "follow": [
+          "We can collect the data using …",
+          "我们可以用……采集数据。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么是点云？"
+        ],
+        "a": [
+          "它是描述物体形状的一组三维空间点。"
+        ],
+        "u": [
+          "怎样采集这些点？"
+        ],
+        "v": [
+          "可以使用激光扫描仪。"
+        ]
+      }
+    },
+    {
+      "num": "B27",
+      "t": "城市更新、数字技术与数字孪生",
+      "kind": "基础自拟题",
+      "refs": [
+        "13-073"
+      ],
+      "code": "基础 27",
+      "z": "为什么要持续监测",
+      "q": "Why do we monitor a historic building over time?",
+      "a": "Repeated measurements help us see whether its condition is changing.",
+      "u": "Can you give a simple example?",
+      "v": "We can check whether an existing crack is getting wider.",
+      "related": "Q54",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "monitoring",
+            "监测"
+          ],
+          [
+            "measurement",
+            "测量"
+          ],
+          [
+            "change over time",
+            "随时间的变化"
+          ]
+        ],
+        "lead": [
+          "We want to know whether …",
+          "我们想知道是否……"
+        ],
+        "follow": [
+          "A simple example is …",
+          "一个简单的例子是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "为什么需要持续监测历史建筑？"
+        ],
+        "a": [
+          "反复测量能帮助我们判断建筑状况是否正在变化。"
+        ],
+        "u": [
+          "能举一个简单的例子吗？"
+        ],
+        "v": [
+          "我们可以检查已有裂缝是否正在变宽。"
+        ]
+      }
+    },
+    {
+      "num": "B28",
+      "t": "建筑饰面材料保护",
+      "kind": "基础自拟题",
+      "refs": [
+        "10-043"
+      ],
+      "code": "基础 28",
+      "z": "什么是建筑饰面",
+      "q": "What is an architectural finish?",
+      "a": "It is the visible surface layer of a building element. It can protect the material beneath it and improve its appearance.",
+      "u": "Can you name two finishes?",
+      "v": "Paint and plaster are two common examples.",
+      "related": "Q55",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "finish",
+            "饰面"
+          ],
+          [
+            "surface layer",
+            "表层"
+          ],
+          [
+            "plaster",
+            "抹灰"
+          ]
+        ],
+        "lead": [
+          "It serves two purposes.",
+          "它有两个作用。"
+        ],
+        "follow": [
+          "Two common examples are …",
+          "两个常见例子是……"
+        ]
+      },
+      "zh": {
+        "q": [
+          "什么是建筑饰面？"
+        ],
+        "a": [
+          "它是建筑构件外露的表层。",
+          "它可以保护下层材料并改善外观。"
+        ],
+        "u": [
+          "能说出两种饰面吗？"
+        ],
+        "v": [
+          "涂料和抹灰是两种常见的例子。"
+        ]
+      }
+    },
+    {
+      "num": "B29",
+      "t": "建筑饰面材料保护",
+      "kind": "基础自拟题",
+      "refs": [
+        "10-045"
+      ],
+      "code": "基础 29",
+      "z": "清洗前为什么要试验",
+      "q": "Why test a cleaning method on a small area first?",
+      "a": "We need to see whether it removes dirt without damaging the original surface.",
+      "u": "What would you compare after the test?",
+      "v": "I would compare the colour and texture with the untreated area.",
+      "related": "Q56",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "trial area",
+            "试验区"
+          ],
+          [
+            "dirt",
+            "污垢"
+          ],
+          [
+            "texture",
+            "质感"
+          ]
+        ],
+        "lead": [
+          "The aim is to … without …",
+          "目的是在避免……的同时做到……"
+        ],
+        "follow": [
+          "I would look for changes in …",
+          "我会观察……有无变化。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "为什么清洗前要先做小面积试验？"
+        ],
+        "a": [
+          "我们要确认它能否去除污垢，同时不损伤原有表面。"
+        ],
+        "u": [
+          "试验后你会对比什么？"
+        ],
+        "v": [
+          "我会把试验区的颜色和质感与未处理区对比。"
+        ]
+      }
+    },
+    {
+      "num": "B30",
+      "t": "建筑饰面材料保护",
+      "kind": "基础自拟题",
+      "refs": [
+        "10-044"
+      ],
+      "code": "基础 30",
+      "z": "墙面出现水渍",
+      "q": "What would you do first if you saw a damp patch on a wall?",
+      "a": "I would find out where the water is coming from before repairing the finish.",
+      "u": "Why not just paint over it?",
+      "v": "If the wall stays damp, the stain may return and the paint may peel.",
+      "related": "Q55",
+      "h": "",
+      "language": {
+        "terms": [
+          [
+            "damp patch",
+            "湿斑"
+          ],
+          [
+            "leak",
+            "渗漏"
+          ],
+          [
+            "peeling paint",
+            "漆层剥落"
+          ]
+        ],
+        "lead": [
+          "The first step is to find …",
+          "第一步是找到……"
+        ],
+        "follow": [
+          "The problem may come back if …",
+          "如果……，问题可能再次出现。"
+        ]
+      },
+      "zh": {
+        "q": [
+          "看到墙面有一块水渍，你会先做什么？"
+        ],
+        "a": [
+          "修补饰面前，我会先找出水分的来源。"
+        ],
+        "u": [
+          "为什么不直接刷漆盖住它？"
+        ],
+        "v": [
+          "如果墙体一直潮湿，水渍可能重现，漆层也可能剥落。"
+        ]
+      }
+    }
   ]
 };
